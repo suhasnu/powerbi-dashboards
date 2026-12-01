@@ -3,9 +3,9 @@
   "name": "tableCustomers",
   "position": {
     "x": 16,
-    "y": 512,
+    "y": 500,
     "z": 60,
-    "height": 192,
+    "height": 216,
     "width": 616,
     "tabOrder": 600
   },

@@ -3,9 +3,9 @@
   "name": "barCategory",
   "position": {
     "x": 648,
-    "y": 512,
+    "y": 500,
     "z": 70,
-    "height": 200,
+    "height": 216,
     "width": 616,
     "tabOrder": 700
   },

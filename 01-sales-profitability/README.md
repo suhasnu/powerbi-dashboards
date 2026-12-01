@@ -3,6 +3,10 @@
 Two-page Power BI report for a fictional European wholesaler: where the revenue is,
 and where the margin leaks.
 
+![Overview](docs/overview.png)
+
+![Product profitability](docs/products.png)
+
 **The data is simulated.** Real transactional data is not public, so `generate.py`
 produces it: a star schema of 150,205 order lines over 2023 to 2025, seeded and
 reproducible. It carries deliberate awkwardness, Q4 seasonality, returns left inside

@@ -28,6 +28,7 @@
               },
               "queryRef": "dim_product.subcategory",
               "nativeQueryRef": "subcategory",
+              "active": true,
               "displayName": "Subcategory"
             }
           ]
