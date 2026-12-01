@@ -1,0 +1,2 @@
+# Keep generated CSVs byte-identical to what generate.py writes, on every OS.
+*.csv text eol=lf

@@ -1,0 +1,123 @@
+table _Measures
+	lineageTag: b31d61c6-f7fe-4f41-a21d-19ccc21798ae
+
+	/// Net revenue, returned lines excluded.
+	measure Revenue = CALCULATE ( SUM ( fct_sales[net_revenue] ), fct_sales[is_returned] = FALSE )
+		formatString: #,##0 "€"
+		lineageTag: ac42c4cb-6dec-413f-ac38-7b05ca6c9191
+
+	measure Cost = CALCULATE ( SUM ( fct_sales[cost_amount] ), fct_sales[is_returned] = FALSE )
+		formatString: #,##0 "€"
+		lineageTag: d50ccfdd-a181-4b9d-bf88-3f225f887f9a
+
+	measure 'Gross Margin' = [Revenue] - [Cost]
+		formatString: #,##0 "€"
+		lineageTag: 58078a55-8156-49ad-988e-46c98826f94b
+
+	measure 'Margin %' = DIVIDE ( [Gross Margin], [Revenue] )
+		formatString: 0.0%
+		lineageTag: bec3b1bf-240a-4417-9601-e615383b9c54
+
+	measure Units = CALCULATE ( SUM ( fct_sales[quantity] ), fct_sales[is_returned] = FALSE )
+		formatString: #,##0
+		lineageTag: 209339d5-43e0-4340-8018-6f625260543f
+
+	measure Orders = CALCULATE ( DISTINCTCOUNT ( fct_sales[order_id] ), fct_sales[is_returned] = FALSE )
+		formatString: #,##0
+		lineageTag: dc1373b0-d86a-4100-9947-8ada06b40a42
+
+	measure 'Average Order Value' = DIVIDE ( [Revenue], [Orders] )
+		formatString: #,##0 "€"
+		lineageTag: e1670b48-a818-4986-aabe-a55c7d977a1f
+
+	measure 'Discount Amount' = CALCULATE ( SUM ( fct_sales[discount_amount] ), fct_sales[is_returned] = FALSE )
+		formatString: #,##0 "€"
+		lineageTag: 49e8c9a0-9db5-4706-acae-39057dbcb2af
+
+	/// Discount against list value, which is revenue plus the discount given.
+	measure 'Discount %' = DIVIDE ( [Discount Amount], [Revenue] + [Discount Amount] )
+		formatString: 0.0%
+		lineageTag: a704bbb6-e44a-46cb-9116-4221a30a1fde
+
+	measure 'Returned Revenue' = CALCULATE ( SUM ( fct_sales[net_revenue] ), fct_sales[is_returned] = TRUE )
+		formatString: #,##0 "€"
+		lineageTag: fe848bfc-6744-4464-b42e-b281b41e397b
+
+	measure 'Return Rate %' = DIVIDE ( [Returned Revenue], [Revenue] + [Returned Revenue] )
+		formatString: 0.0%
+		lineageTag: 10d5fe3f-eea3-490d-b98b-8bce78652c33
+
+	measure 'Revenue PY' = CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+		formatString: #,##0 "€"
+		lineageTag: bc9a0f0b-661e-4c50-922b-2e7298cf97c6
+
+	/// Blank where there is no prior-year period, so a market that opened mid-period is not shown as infinite growth.
+	measure 'Revenue YoY' = IF ( NOT ISBLANK ( [Revenue PY] ), [Revenue] - [Revenue PY] )
+		formatString: #,##0 "€"
+		lineageTag: 62a92d3a-3e48-413f-9708-560ba4e5f7c1
+
+	measure 'Revenue YoY %' = DIVIDE ( [Revenue YoY], [Revenue PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: e33e089a-8ab7-4c9b-a9e7-0413e6c64868
+
+	measure 'Margin % PY' = CALCULATE ( [Margin %], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+		formatString: 0.0%
+		lineageTag: eeee6db6-bb55-4139-a562-5de420075870
+
+	measure 'Margin pp YoY' = IF ( NOT ISBLANK ( [Margin % PY] ), [Margin %] - [Margin % PY] )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: d58bdabe-c960-4b19-bcd5-af04223f25de
+
+	measure 'Revenue YTD' = TOTALYTD ( [Revenue], dim_date[date] )
+		formatString: #,##0 "€"
+		lineageTag: c6a8b46c-910e-4d7f-99c7-33faaef2e2e8
+
+	measure 'Revenue MTD' = TOTALMTD ( [Revenue], dim_date[date] )
+		formatString: #,##0 "€"
+		lineageTag: 9fc9a1c3-393b-47af-8600-ae14779ab831
+
+	measure 'Revenue Rank' = IF ( NOT ISBLANK ( [Revenue] ), RANKX ( ALLSELECTED ( dim_product[product_name] ), [Revenue],, DESC, DENSE ) )
+		formatString: 0
+		lineageTag: 89058615-e708-4208-ac19-583ba0f20237
+
+	/// Running share of revenue once products are ordered largest first: the Pareto curve.
+	measure 'Cumulative Revenue %' =
+			VAR Ranked = ADDCOLUMNS ( ALLSELECTED ( dim_product[product_name] ), "@rev", [Revenue] )
+			VAR Here = [Revenue]
+			VAR Running = SUMX ( FILTER ( Ranked, [@rev] >= Here ), [@rev] )
+			VAR Total = SUMX ( Ranked, [@rev] )
+			RETURN IF ( NOT ISBLANK ( Here ), DIVIDE ( Running, Total ) )
+		formatString: 0.0%
+		lineageTag: be675e14-9e1f-48bc-9e8c-f66617f7bcf8
+
+	measure 'Loss-making Products' = COUNTROWS ( FILTER ( VALUES ( dim_product[product_id] ), [Gross Margin] < 0 ) )
+		formatString: #,##0
+		lineageTag: 24c47eaa-a439-4575-a830-14e05d0d9a58
+
+	measure 'Loss from Loss-makers' = SUMX ( FILTER ( VALUES ( dim_product[product_id] ), [Gross Margin] < 0 ), [Gross Margin] )
+		formatString: #,##0 "€"
+		lineageTag: 2c8ea6fb-250e-461e-88a6-1e52dad59be6
+
+	/// Running share of total revenue once subcategories are ordered largest first.
+	measure 'Cumulative Revenue % by Subcategory' =
+			VAR Ranked = ADDCOLUMNS ( ALLSELECTED ( dim_product[subcategory] ), "@rev", [Revenue] )
+			VAR Here = [Revenue]
+			VAR Running = SUMX ( FILTER ( Ranked, [@rev] >= Here ), [@rev] )
+			VAR Total = SUMX ( Ranked, [@rev] )
+			RETURN IF ( NOT ISBLANK ( Here ), DIVIDE ( Running, Total ) )
+		formatString: 0.0%
+		lineageTag: c8e21620-9346-4856-88f8-9a816968f169
+
+	column dummy
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7d912152-f416-43a3-920d-2ca6176d642b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [dummy]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "dummy", 1 )
+

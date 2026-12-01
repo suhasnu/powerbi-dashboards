@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Power BI project (PBIP) local state
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Office lock and temp files
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

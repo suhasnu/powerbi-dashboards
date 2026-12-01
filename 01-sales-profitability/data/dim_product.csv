@@ -1,0 +1,301 @@
+product_id,sku,product_name,brand,category,subcategory,unit_cost,list_price,launch_date,discontinued_date,is_discontinued
+1,SKU-10007,Oakmere Soft Drinks H137,Oakmere,Beverages,Soft Drinks,2.61,3.71,2024-04-04,,False
+2,SKU-10014,Kestrel Juices O174,Kestrel,Beverages,Juices,2.25,2.85,2022-09-26,,False
+3,SKU-10021,Polaris Home Coffee & Tea V211,Polaris Home,Beverages,Coffee & Tea,3.82,5.38,2020-04-08,2025-09-06,True
+4,SKU-10028,Rivora Water C248,Rivora,Beverages,Water,0.77,1.03,2018-07-15,,False
+5,SKU-10035,Brightwell Soft Drinks J285,Brightwell,Beverages,Soft Drinks,1.21,1.67,2019-02-08,,False
+6,SKU-10042,Tidewater Juices Q322,Tidewater,Beverages,Juices,2.86,3.83,2017-03-27,,False
+7,SKU-10049,Alpenfeld Coffee & Tea X359,Alpenfeld,Beverages,Coffee & Tea,0.92,1.16,2022-07-20,,False
+8,SKU-10056,Maison Brune Water E396,Maison Brune,Beverages,Water,2.88,3.96,2021-12-05,2025-01-23,True
+9,SKU-10063,Polaris Home Soft Drinks L433,Polaris Home,Beverages,Soft Drinks,2.53,3.65,2021-12-22,,False
+10,SKU-10070,Verano Juices S470,Verano,Beverages,Juices,3.27,4.6,2018-04-18,,False
+11,SKU-10077,Verano Coffee & Tea Z507,Verano,Beverages,Coffee & Tea,0.87,1.1,2018-04-03,,False
+12,SKU-10084,Kestrel Water G544,Kestrel,Beverages,Water,0.8,1.11,2021-12-29,,False
+13,SKU-10091,Verano Soft Drinks N581,Verano,Beverages,Soft Drinks,2.46,3.24,2019-10-23,,False
+14,SKU-10098,Tidewater Juices U618,Tidewater,Beverages,Juices,1.21,1.63,2020-12-06,,False
+15,SKU-10105,Kestrel Coffee & Tea B655,Kestrel,Beverages,Coffee & Tea,0.86,1.16,2019-06-05,,False
+16,SKU-10112,Alpenfeld Water I692,Alpenfeld,Beverages,Water,0.92,1.27,2025-03-07,,False
+17,SKU-10119,Alpenfeld Soft Drinks P729,Alpenfeld,Beverages,Soft Drinks,1.38,1.92,2020-06-03,,False
+18,SKU-10126,Rivora Juices W766,Rivora,Beverages,Juices,1.09,1.54,2021-09-08,,False
+19,SKU-10133,Sundale Coffee & Tea D803,Sundale,Beverages,Coffee & Tea,2.76,3.61,2018-05-03,,False
+20,SKU-10140,Verano Water K840,Verano,Beverages,Water,2.19,2.8,2021-08-30,,False
+21,SKU-10147,Rivora Soft Drinks R877,Rivora,Beverages,Soft Drinks,0.88,1.24,2017-09-16,,False
+22,SKU-10154,Nordhaven Juices Y914,Nordhaven,Beverages,Juices,2.12,2.95,2024-09-08,,False
+23,SKU-10161,Maison Brune Coffee & Tea F951,Maison Brune,Beverages,Coffee & Tea,2.64,3.6,2022-05-21,,False
+24,SKU-10168,Kestrel Water M988,Kestrel,Beverages,Water,0.78,0.99,2022-09-05,2024-03-05,True
+25,SKU-10175,Oakmere Soft Drinks T125,Oakmere,Beverages,Soft Drinks,2.13,2.9,2022-06-19,,False
+26,SKU-10182,Kestrel Juices A162,Kestrel,Beverages,Juices,2.56,3.52,2018-03-18,,False
+27,SKU-10189,Alpenfeld Coffee & Tea H199,Alpenfeld,Beverages,Coffee & Tea,1.71,2.24,2024-07-04,,False
+28,SKU-10196,Maison Brune Water O236,Maison Brune,Beverages,Water,0.64,0.86,2022-07-20,,False
+29,SKU-10203,Casa Lumo Soft Drinks V273,Casa Lumo,Beverages,Soft Drinks,0.9,1.28,2024-11-12,,False
+30,SKU-10210,Verano Juices C310,Verano,Beverages,Juices,0.94,1.19,2016-02-23,,False
+31,SKU-10217,Tidewater Coffee & Tea J347,Tidewater,Beverages,Coffee & Tea,1.02,1.41,2021-03-19,,False
+32,SKU-10224,Casa Lumo Water Q384,Casa Lumo,Beverages,Water,1.73,1.82,2022-12-22,,False
+33,SKU-10231,Verano Soft Drinks X421,Verano,Beverages,Soft Drinks,2.12,3.0,2021-05-08,,False
+34,SKU-10238,Verano Juices E458,Verano,Beverages,Juices,0.82,1.03,2017-08-18,,False
+35,SKU-10245,Rivora Coffee & Tea L495,Rivora,Beverages,Coffee & Tea,0.71,0.95,2021-05-03,,False
+36,SKU-10252,Polaris Home Water S532,Polaris Home,Beverages,Water,0.81,1.09,2016-09-26,,False
+37,SKU-10259,Kestrel Soft Drinks Z569,Kestrel,Beverages,Soft Drinks,0.8,1.07,2019-05-13,,False
+38,SKU-10266,Polaris Home Juices G606,Polaris Home,Beverages,Juices,1.24,1.62,2020-05-19,,False
+39,SKU-10273,Oakmere Coffee & Tea N643,Oakmere,Beverages,Coffee & Tea,1.98,2.51,2025-05-03,,False
+40,SKU-10280,Verano Water U680,Verano,Beverages,Water,0.75,1.08,2020-11-23,,False
+41,SKU-10287,Kestrel Soft Drinks B717,Kestrel,Beverages,Soft Drinks,3.36,4.38,2017-09-06,,False
+42,SKU-10294,Polaris Home Juices I754,Polaris Home,Beverages,Juices,3.77,5.3,2020-03-29,,False
+43,SKU-10301,Rivora Coffee & Tea P791,Rivora,Beverages,Coffee & Tea,2.34,3.05,2020-07-06,,False
+44,SKU-10308,Kestrel Water W828,Kestrel,Beverages,Water,0.72,0.76,2020-06-07,,False
+45,SKU-10315,Polaris Home Soft Drinks D865,Polaris Home,Beverages,Soft Drinks,1.42,1.86,2023-08-12,,False
+46,SKU-10322,Brightwell Juices K902,Brightwell,Beverages,Juices,1.8,2.31,2018-02-19,,False
+47,SKU-10329,Nordhaven Coffee & Tea R939,Nordhaven,Beverages,Coffee & Tea,3.05,4.25,2017-10-20,,False
+48,SKU-10336,Rivora Water Y976,Rivora,Beverages,Water,1.36,1.87,2019-03-26,,False
+49,SKU-10343,Alpenfeld Soft Drinks F113,Alpenfeld,Beverages,Soft Drinks,1.82,2.31,2020-02-06,,False
+50,SKU-10350,Oakmere Juices M150,Oakmere,Beverages,Juices,1.32,1.66,2018-07-15,,False
+51,SKU-10357,Brightwell Coffee & Tea T187,Brightwell,Beverages,Coffee & Tea,1.53,1.96,2018-11-13,2024-09-02,True
+52,SKU-10364,Casa Lumo Water A224,Casa Lumo,Beverages,Water,0.73,1.0,2018-01-02,,False
+53,SKU-10371,Casa Lumo Soft Drinks H261,Casa Lumo,Beverages,Soft Drinks,0.83,1.13,2024-07-15,,False
+54,SKU-10378,Tidewater Juices O298,Tidewater,Beverages,Juices,1.16,1.59,2020-08-07,2024-10-23,True
+55,SKU-10385,Alpenfeld Coffee & Tea V335,Alpenfeld,Beverages,Coffee & Tea,0.63,0.85,2021-09-16,,False
+56,SKU-10392,Tidewater Water C372,Tidewater,Beverages,Water,2.65,3.36,2018-01-13,,False
+57,SKU-10399,Polaris Home Soft Drinks J409,Polaris Home,Beverages,Soft Drinks,1.51,2.17,2022-01-08,,False
+58,SKU-10406,Kestrel Juices Q446,Kestrel,Beverages,Juices,1.78,2.39,2025-04-28,,False
+59,SKU-10413,Tidewater Coffee & Tea X483,Tidewater,Beverages,Coffee & Tea,1.0,1.35,2017-03-04,2024-11-08,True
+60,SKU-10420,Casa Lumo Water E520,Casa Lumo,Beverages,Water,1.38,1.73,2024-09-19,,False
+61,SKU-10427,Nordhaven Chips & Crisps L557,Nordhaven,Snacks & Confectionery,Chips & Crisps,2.5,3.32,2016-01-20,,False
+62,SKU-10434,Sundale Chocolate S594,Sundale,Snacks & Confectionery,Chocolate,1.47,1.94,2016-04-10,,False
+63,SKU-10441,Alpenfeld Biscuits Z631,Alpenfeld,Snacks & Confectionery,Biscuits,1.85,2.65,2018-05-09,,False
+64,SKU-10448,Casa Lumo Nuts G668,Casa Lumo,Snacks & Confectionery,Nuts,2.06,2.99,2019-03-07,,False
+65,SKU-10455,Oakmere Chips & Crisps N705,Oakmere,Snacks & Confectionery,Chips & Crisps,0.62,0.83,2021-07-31,,False
+66,SKU-10462,Sundale Chocolate U742,Sundale,Snacks & Confectionery,Chocolate,0.54,0.76,2016-12-09,,False
+67,SKU-10469,Casa Lumo Biscuits B779,Casa Lumo,Snacks & Confectionery,Biscuits,1.03,1.51,2021-11-14,,False
+68,SKU-10476,Rivora Nuts I816,Rivora,Snacks & Confectionery,Nuts,0.93,1.39,2017-08-22,,False
+69,SKU-10483,Oakmere Chips & Crisps P853,Oakmere,Snacks & Confectionery,Chips & Crisps,0.88,1.19,2016-12-19,,False
+70,SKU-10490,Maison Brune Chocolate W890,Maison Brune,Snacks & Confectionery,Chocolate,3.09,4.12,2020-11-23,,False
+71,SKU-10497,Casa Lumo Biscuits D927,Casa Lumo,Snacks & Confectionery,Biscuits,0.55,0.82,2021-06-02,,False
+72,SKU-10504,Kestrel Nuts K964,Kestrel,Snacks & Confectionery,Nuts,2.83,4.1,2020-03-26,2024-05-22,True
+73,SKU-10511,Brightwell Chips & Crisps R101,Brightwell,Snacks & Confectionery,Chips & Crisps,2.83,3.97,2016-10-22,,False
+74,SKU-10518,Sundale Chocolate Y138,Sundale,Snacks & Confectionery,Chocolate,0.92,1.34,2016-10-21,,False
+75,SKU-10525,Verano Biscuits F175,Verano,Snacks & Confectionery,Biscuits,1.81,2.39,2018-09-23,,False
+76,SKU-10532,Verano Nuts M212,Verano,Snacks & Confectionery,Nuts,2.14,2.89,2019-02-25,,False
+77,SKU-10539,Tidewater Chips & Crisps T249,Tidewater,Snacks & Confectionery,Chips & Crisps,3.1,4.11,2022-12-27,,False
+78,SKU-10546,Brightwell Chocolate A286,Brightwell,Snacks & Confectionery,Chocolate,2.52,3.35,2018-01-02,,False
+79,SKU-10553,Verano Biscuits H323,Verano,Snacks & Confectionery,Biscuits,0.71,1.05,2023-12-06,,False
+80,SKU-10560,Oakmere Nuts O360,Oakmere,Snacks & Confectionery,Nuts,0.73,0.99,2022-08-14,,False
+81,SKU-10567,Casa Lumo Chips & Crisps V397,Casa Lumo,Snacks & Confectionery,Chips & Crisps,2.27,3.18,2017-01-28,,False
+82,SKU-10574,Tidewater Chocolate C434,Tidewater,Snacks & Confectionery,Chocolate,0.66,0.86,2025-01-12,,False
+83,SKU-10581,Casa Lumo Biscuits J471,Casa Lumo,Snacks & Confectionery,Biscuits,0.78,1.12,2018-12-16,,False
+84,SKU-10588,Alpenfeld Nuts Q508,Alpenfeld,Snacks & Confectionery,Nuts,0.63,0.88,2018-10-22,,False
+85,SKU-10595,Rivora Chips & Crisps X545,Rivora,Snacks & Confectionery,Chips & Crisps,1.93,2.59,2020-05-02,,False
+86,SKU-10602,Maison Brune Chocolate E582,Maison Brune,Snacks & Confectionery,Chocolate,2.39,3.45,2022-02-21,,False
+87,SKU-10609,Rivora Biscuits L619,Rivora,Snacks & Confectionery,Biscuits,2.11,2.19,2022-07-12,,False
+88,SKU-10616,Alpenfeld Nuts S656,Alpenfeld,Snacks & Confectionery,Nuts,3.04,4.19,2018-01-10,,False
+89,SKU-10623,Alpenfeld Chips & Crisps Z693,Alpenfeld,Snacks & Confectionery,Chips & Crisps,0.9,1.29,2022-11-11,,False
+90,SKU-10630,Kestrel Chocolate G730,Kestrel,Snacks & Confectionery,Chocolate,3.21,4.36,2020-06-05,,False
+91,SKU-10637,Kestrel Biscuits N767,Kestrel,Snacks & Confectionery,Biscuits,3.02,4.26,2016-06-27,2023-11-21,True
+92,SKU-10644,Nordhaven Nuts U804,Nordhaven,Snacks & Confectionery,Nuts,1.72,2.27,2022-07-26,,False
+93,SKU-10651,Polaris Home Chips & Crisps B841,Polaris Home,Snacks & Confectionery,Chips & Crisps,0.66,0.99,2016-12-18,,False
+94,SKU-10658,Kestrel Chocolate I878,Kestrel,Snacks & Confectionery,Chocolate,1.59,2.36,2020-02-13,2025-06-22,True
+95,SKU-10665,Kestrel Biscuits P915,Kestrel,Snacks & Confectionery,Biscuits,2.39,3.48,2021-07-14,,False
+96,SKU-10672,Kestrel Nuts W952,Kestrel,Snacks & Confectionery,Nuts,0.52,0.69,2017-09-29,,False
+97,SKU-10679,Casa Lumo Chips & Crisps D989,Casa Lumo,Snacks & Confectionery,Chips & Crisps,2.51,3.38,2017-11-22,,False
+98,SKU-10686,Rivora Chocolate K126,Rivora,Snacks & Confectionery,Chocolate,1.4,1.99,2019-05-02,,False
+99,SKU-10693,Rivora Biscuits R163,Rivora,Snacks & Confectionery,Biscuits,2.71,3.75,2022-03-11,,False
+100,SKU-10700,Oakmere Nuts Y200,Oakmere,Snacks & Confectionery,Nuts,1.04,1.44,2024-12-18,,False
+101,SKU-10707,Tidewater Chips & Crisps F237,Tidewater,Snacks & Confectionery,Chips & Crisps,1.78,2.48,2020-08-22,,False
+102,SKU-10714,Sundale Chocolate M274,Sundale,Snacks & Confectionery,Chocolate,0.81,1.09,2019-03-02,2024-06-12,True
+103,SKU-10721,Sundale Biscuits T311,Sundale,Snacks & Confectionery,Biscuits,2.14,2.83,2016-10-12,,False
+104,SKU-10728,Rivora Nuts A348,Rivora,Snacks & Confectionery,Nuts,0.57,0.61,2020-12-22,,False
+105,SKU-10735,Brightwell Chips & Crisps H385,Brightwell,Snacks & Confectionery,Chips & Crisps,0.66,0.9,2021-10-28,,False
+106,SKU-10742,Rivora Chocolate O422,Rivora,Snacks & Confectionery,Chocolate,0.66,0.98,2020-01-11,,False
+107,SKU-10749,Alpenfeld Biscuits V459,Alpenfeld,Snacks & Confectionery,Biscuits,0.69,0.92,2024-02-12,,False
+108,SKU-10756,Casa Lumo Nuts C496,Casa Lumo,Snacks & Confectionery,Nuts,0.63,0.82,2017-02-02,,False
+109,SKU-10763,Brightwell Chips & Crisps J533,Brightwell,Snacks & Confectionery,Chips & Crisps,0.56,0.73,2018-12-18,,False
+110,SKU-10770,Brightwell Chocolate Q570,Brightwell,Snacks & Confectionery,Chocolate,1.58,2.27,2019-07-18,,False
+111,SKU-10777,Rivora Biscuits X607,Rivora,Snacks & Confectionery,Biscuits,1.08,1.51,2019-11-12,,False
+112,SKU-10784,Casa Lumo Nuts E644,Casa Lumo,Snacks & Confectionery,Nuts,2.74,4.03,2017-09-14,,False
+113,SKU-10791,Kestrel Chips & Crisps L681,Kestrel,Snacks & Confectionery,Chips & Crisps,0.54,0.73,2019-07-03,,False
+114,SKU-10798,Brightwell Chocolate S718,Brightwell,Snacks & Confectionery,Chocolate,0.81,1.15,2018-01-24,,False
+115,SKU-10805,Casa Lumo Biscuits Z755,Casa Lumo,Snacks & Confectionery,Biscuits,1.12,1.54,2020-10-19,,False
+116,SKU-10812,Nordhaven Detergents G792,Nordhaven,Household Cleaning,Detergents,2.56,3.52,2025-01-09,,False
+117,SKU-10819,Alpenfeld Surface Cleaners N829,Alpenfeld,Household Cleaning,Surface Cleaners,4.45,4.73,2020-07-26,,False
+118,SKU-10826,Nordhaven Paper Goods U866,Nordhaven,Household Cleaning,Paper Goods,1.19,1.86,2016-01-04,,False
+119,SKU-10833,Brightwell Detergents B903,Brightwell,Household Cleaning,Detergents,5.04,7.81,2022-12-10,,False
+120,SKU-10840,Tidewater Surface Cleaners I940,Tidewater,Household Cleaning,Surface Cleaners,4.04,6.1,2016-03-01,,False
+121,SKU-10847,Polaris Home Paper Goods P977,Polaris Home,Household Cleaning,Paper Goods,4.04,6.0,2022-12-29,2024-09-30,True
+122,SKU-10854,Alpenfeld Detergents W114,Alpenfeld,Household Cleaning,Detergents,2.51,3.93,2016-03-22,,False
+123,SKU-10861,Rivora Surface Cleaners D151,Rivora,Household Cleaning,Surface Cleaners,2.29,3.46,2023-10-17,,False
+124,SKU-10868,Verano Paper Goods K188,Verano,Household Cleaning,Paper Goods,1.61,2.23,2016-09-27,,False
+125,SKU-10875,Alpenfeld Detergents R225,Alpenfeld,Household Cleaning,Detergents,2.35,3.31,2016-08-31,,False
+126,SKU-10882,Kestrel Surface Cleaners Y262,Kestrel,Household Cleaning,Surface Cleaners,1.93,2.78,2024-03-02,,False
+127,SKU-10889,Kestrel Paper Goods F299,Kestrel,Household Cleaning,Paper Goods,1.8,2.74,2025-01-11,,False
+128,SKU-10896,Verano Detergents M336,Verano,Household Cleaning,Detergents,1.7,2.7,2024-08-21,,False
+129,SKU-10903,Sundale Surface Cleaners T373,Sundale,Household Cleaning,Surface Cleaners,5.16,7.39,2023-11-29,,False
+130,SKU-10910,Kestrel Paper Goods A410,Kestrel,Household Cleaning,Paper Goods,2.61,4.08,2018-03-30,,False
+131,SKU-10917,Brightwell Detergents H447,Brightwell,Household Cleaning,Detergents,3.22,4.78,2018-03-24,,False
+132,SKU-10924,Rivora Surface Cleaners O484,Rivora,Household Cleaning,Surface Cleaners,3.11,4.42,2018-01-29,,False
+133,SKU-10931,Nordhaven Paper Goods V521,Nordhaven,Household Cleaning,Paper Goods,3.73,5.68,2019-03-24,,False
+134,SKU-10938,Brightwell Detergents C558,Brightwell,Household Cleaning,Detergents,4.67,6.46,2017-03-30,,False
+135,SKU-10945,Oakmere Surface Cleaners J595,Oakmere,Household Cleaning,Surface Cleaners,3.01,4.61,2018-12-21,,False
+136,SKU-10952,Alpenfeld Paper Goods Q632,Alpenfeld,Household Cleaning,Paper Goods,1.16,1.84,2017-06-20,,False
+137,SKU-10959,Tidewater Detergents X669,Tidewater,Household Cleaning,Detergents,1.28,1.98,2016-05-11,,False
+138,SKU-10966,Tidewater Surface Cleaners E706,Tidewater,Household Cleaning,Surface Cleaners,2.9,4.48,2018-07-31,,False
+139,SKU-10973,Tidewater Paper Goods L743,Tidewater,Household Cleaning,Paper Goods,4.16,5.88,2020-09-14,,False
+140,SKU-10980,Tidewater Detergents S780,Tidewater,Household Cleaning,Detergents,2.88,3.96,2021-05-04,,False
+141,SKU-10987,Brightwell Surface Cleaners Z817,Brightwell,Household Cleaning,Surface Cleaners,3.02,4.5,2018-06-22,,False
+142,SKU-10994,Brightwell Paper Goods G854,Brightwell,Household Cleaning,Paper Goods,2.79,2.9,2018-04-07,,False
+143,SKU-11001,Polaris Home Detergents N891,Polaris Home,Household Cleaning,Detergents,2.55,2.64,2021-07-05,,False
+144,SKU-11008,Rivora Surface Cleaners U928,Rivora,Household Cleaning,Surface Cleaners,2.42,3.63,2020-10-07,,False
+145,SKU-11015,Sundale Paper Goods B965,Sundale,Household Cleaning,Paper Goods,5.3,7.31,2021-10-27,,False
+146,SKU-11022,Alpenfeld Detergents I102,Alpenfeld,Household Cleaning,Detergents,1.17,1.77,2022-05-04,,False
+147,SKU-11029,Tidewater Surface Cleaners P139,Tidewater,Household Cleaning,Surface Cleaners,2.12,3.22,2021-09-30,,False
+148,SKU-11036,Rivora Paper Goods W176,Rivora,Household Cleaning,Paper Goods,1.82,2.87,2022-07-21,,False
+149,SKU-11043,Oakmere Detergents D213,Oakmere,Household Cleaning,Detergents,3.92,5.65,2018-11-30,,False
+150,SKU-11050,Casa Lumo Surface Cleaners K250,Casa Lumo,Household Cleaning,Surface Cleaners,1.76,2.45,2018-10-05,2024-05-11,True
+151,SKU-11057,Alpenfeld Paper Goods R287,Alpenfeld,Household Cleaning,Paper Goods,1.3,1.9,2018-04-01,,False
+152,SKU-11064,Tidewater Detergents Y324,Tidewater,Household Cleaning,Detergents,1.99,3.05,2017-08-24,2024-04-30,True
+153,SKU-11071,Tidewater Surface Cleaners F361,Tidewater,Household Cleaning,Surface Cleaners,2.69,2.75,2021-03-28,,False
+154,SKU-11078,Tidewater Paper Goods M398,Tidewater,Household Cleaning,Paper Goods,2.36,3.41,2020-12-31,,False
+155,SKU-11085,Nordhaven Detergents T435,Nordhaven,Household Cleaning,Detergents,5.86,9.3,2021-08-10,,False
+156,SKU-11092,Polaris Home Surface Cleaners A472,Polaris Home,Household Cleaning,Surface Cleaners,1.24,1.94,2017-03-03,,False
+157,SKU-11099,Alpenfeld Paper Goods H509,Alpenfeld,Household Cleaning,Paper Goods,3.13,4.69,2019-06-09,,False
+158,SKU-11106,Alpenfeld Detergents O546,Alpenfeld,Household Cleaning,Detergents,3.42,4.63,2017-07-21,,False
+159,SKU-11113,Polaris Home Surface Cleaners V583,Polaris Home,Household Cleaning,Surface Cleaners,2.26,3.22,2022-04-01,2023-12-09,True
+160,SKU-11120,Rivora Paper Goods C620,Rivora,Household Cleaning,Paper Goods,2.27,3.32,2017-11-14,,False
+161,SKU-11127,Maison Brune Hair Care J657,Maison Brune,Personal Care,Hair Care,2.49,4.17,2017-01-02,2024-07-07,True
+162,SKU-11134,Tidewater Oral Care Q694,Tidewater,Personal Care,Oral Care,1.81,3.17,2019-12-27,,False
+163,SKU-11141,Polaris Home Skin Care X731,Polaris Home,Personal Care,Skin Care,6.54,11.07,2022-02-24,,False
+164,SKU-11148,Casa Lumo Body Wash E768,Casa Lumo,Personal Care,Body Wash,1.79,3.13,2022-05-29,,False
+165,SKU-11155,Alpenfeld Hair Care L805,Alpenfeld,Personal Care,Hair Care,4.57,6.54,2016-09-02,,False
+166,SKU-11162,Oakmere Oral Care S842,Oakmere,Personal Care,Oral Care,6.73,9.49,2018-04-12,,False
+167,SKU-11169,Kestrel Skin Care Z879,Kestrel,Personal Care,Skin Care,2.24,3.74,2025-06-14,,False
+168,SKU-11176,Alpenfeld Body Wash G916,Alpenfeld,Personal Care,Body Wash,2.09,3.59,2018-02-25,,False
+169,SKU-11183,Sundale Hair Care N953,Sundale,Personal Care,Hair Care,4.5,6.31,2019-09-26,,False
+170,SKU-11190,Nordhaven Oral Care U990,Nordhaven,Personal Care,Oral Care,1.64,2.64,2017-12-18,,False
+171,SKU-11197,Tidewater Skin Care B127,Tidewater,Personal Care,Skin Care,5.74,9.74,2016-06-21,,False
+172,SKU-11204,Brightwell Body Wash I164,Brightwell,Personal Care,Body Wash,1.65,2.77,2019-07-27,,False
+173,SKU-11211,Alpenfeld Hair Care P201,Alpenfeld,Personal Care,Hair Care,7.09,11.66,2016-05-14,,False
+174,SKU-11218,Rivora Oral Care W238,Rivora,Personal Care,Oral Care,6.1,8.63,2017-08-02,,False
+175,SKU-11225,Alpenfeld Skin Care D275,Alpenfeld,Personal Care,Skin Care,2.1,3.31,2016-01-02,,False
+176,SKU-11232,Alpenfeld Body Wash K312,Alpenfeld,Personal Care,Body Wash,5.22,8.46,2016-08-09,,False
+177,SKU-11239,Kestrel Hair Care R349,Kestrel,Personal Care,Hair Care,6.24,10.34,2019-01-20,,False
+178,SKU-11246,Alpenfeld Oral Care Y386,Alpenfeld,Personal Care,Oral Care,2.07,3.09,2021-12-14,,False
+179,SKU-11253,Maison Brune Skin Care F423,Maison Brune,Personal Care,Skin Care,4.92,7.94,2021-06-02,,False
+180,SKU-11260,Tidewater Body Wash M460,Tidewater,Personal Care,Body Wash,1.64,2.65,2016-09-09,,False
+181,SKU-11267,Brightwell Hair Care T497,Brightwell,Personal Care,Hair Care,1.61,2.65,2016-03-30,,False
+182,SKU-11274,Sundale Oral Care A534,Sundale,Personal Care,Oral Care,2.0,2.86,2018-05-14,,False
+183,SKU-11281,Verano Skin Care H571,Verano,Personal Care,Skin Care,2.04,3.18,2020-07-25,,False
+184,SKU-11288,Tidewater Body Wash O608,Tidewater,Personal Care,Body Wash,5.57,9.04,2021-03-23,,False
+185,SKU-11295,Kestrel Hair Care V645,Kestrel,Personal Care,Hair Care,3.91,6.77,2021-10-04,,False
+186,SKU-11302,Alpenfeld Oral Care C682,Alpenfeld,Personal Care,Oral Care,2.48,3.97,2023-03-27,,False
+187,SKU-11309,Casa Lumo Skin Care J719,Casa Lumo,Personal Care,Skin Care,4.84,8.37,2017-03-05,,False
+188,SKU-11316,Oakmere Body Wash Q756,Oakmere,Personal Care,Body Wash,1.92,3.03,2016-03-08,,False
+189,SKU-11323,Sundale Hair Care X793,Sundale,Personal Care,Hair Care,2.95,4.25,2017-01-10,2024-06-09,True
+190,SKU-11330,Kestrel Oral Care E830,Kestrel,Personal Care,Oral Care,1.88,2.81,2016-06-15,2025-09-07,True
+191,SKU-11337,Oakmere Skin Care L867,Oakmere,Personal Care,Skin Care,2.5,4.03,2022-01-09,,False
+192,SKU-11344,Kestrel Body Wash S904,Kestrel,Personal Care,Body Wash,4.34,6.7,2017-11-17,,False
+193,SKU-11351,Sundale Hair Care Z941,Sundale,Personal Care,Hair Care,2.97,4.77,2021-10-04,,False
+194,SKU-11358,Brightwell Oral Care G978,Brightwell,Personal Care,Oral Care,2.55,3.6,2019-11-14,,False
+195,SKU-11365,Kestrel Skin Care N115,Kestrel,Personal Care,Skin Care,3.02,4.47,2019-10-09,,False
+196,SKU-11372,Kestrel Body Wash U152,Kestrel,Personal Care,Body Wash,3.91,6.25,2019-03-08,,False
+197,SKU-11379,Maison Brune Hair Care B189,Maison Brune,Personal Care,Hair Care,4.86,7.91,2021-09-24,2024-07-03,True
+198,SKU-11386,Oakmere Oral Care I226,Oakmere,Personal Care,Oral Care,2.55,4.27,2016-04-21,,False
+199,SKU-11393,Brightwell Skin Care P263,Brightwell,Personal Care,Skin Care,3.76,6.09,2016-08-25,,False
+200,SKU-11400,Kestrel Body Wash W300,Kestrel,Personal Care,Body Wash,2.74,4.33,2018-12-18,2024-06-26,True
+201,SKU-11407,Maison Brune Hair Care D337,Maison Brune,Personal Care,Hair Care,5.15,8.87,2018-10-05,,False
+202,SKU-11414,Sundale Oral Care K374,Sundale,Personal Care,Oral Care,3.49,5.52,2019-10-26,,False
+203,SKU-11421,Brightwell Skin Care R411,Brightwell,Personal Care,Skin Care,5.72,9.68,2021-02-28,,False
+204,SKU-11428,Casa Lumo Body Wash Y448,Casa Lumo,Personal Care,Body Wash,3.43,4.94,2020-02-10,,False
+205,SKU-11435,Sundale Hair Care F485,Sundale,Personal Care,Hair Care,1.69,2.4,2017-10-20,,False
+206,SKU-11442,Sundale Oral Care M522,Sundale,Personal Care,Oral Care,2.4,3.64,2018-04-16,,False
+207,SKU-11449,Polaris Home Skin Care T559,Polaris Home,Personal Care,Skin Care,2.0,3.32,2021-04-06,,False
+208,SKU-11456,Casa Lumo Body Wash A596,Casa Lumo,Personal Care,Body Wash,1.54,2.6,2017-05-29,,False
+209,SKU-11463,Verano Hair Care H633,Verano,Personal Care,Hair Care,6.29,9.14,2019-07-12,,False
+210,SKU-11470,Verano Oral Care O670,Verano,Personal Care,Oral Care,4.1,5.91,2019-10-09,,False
+211,SKU-11477,Maison Brune Kettles V707,Maison Brune,Small Electricals,Kettles,21.59,33.44,2021-04-01,,False
+212,SKU-11484,Tidewater Toasters C744,Tidewater,Small Electricals,Toasters,41.58,57.29,2020-12-30,,False
+213,SKU-11491,Alpenfeld Blenders J781,Alpenfeld,Small Electricals,Blenders,36.29,50.7,2019-04-02,,False
+214,SKU-11498,Polaris Home Coffee Makers Q818,Polaris Home,Small Electricals,Coffee Makers,33.66,43.85,2018-03-01,,False
+215,SKU-11505,Rivora Kettles X855,Rivora,Small Electricals,Kettles,16.8,22.53,2018-07-29,,False
+216,SKU-11512,Maison Brune Toasters E892,Maison Brune,Small Electricals,Toasters,15.67,23.65,2018-11-18,,False
+217,SKU-11519,Tidewater Blenders L929,Tidewater,Small Electricals,Blenders,58.96,89.02,2023-09-01,,False
+218,SKU-11526,Maison Brune Coffee Makers S966,Maison Brune,Small Electricals,Coffee Makers,59.07,78.88,2023-12-31,,False
+219,SKU-11533,Sundale Kettles Z103,Sundale,Small Electricals,Kettles,24.69,32.59,2017-06-16,,False
+220,SKU-11540,Verano Toasters G140,Verano,Small Electricals,Toasters,40.47,57.0,2020-07-16,,False
+221,SKU-11547,Tidewater Blenders N177,Tidewater,Small Electricals,Blenders,25.54,34.36,2021-04-04,,False
+222,SKU-11554,Alpenfeld Coffee Makers U214,Alpenfeld,Small Electricals,Coffee Makers,51.67,67.75,2024-03-09,,False
+223,SKU-11561,Brightwell Kettles B251,Brightwell,Small Electricals,Kettles,17.46,24.84,2016-10-30,,False
+224,SKU-11568,Casa Lumo Toasters I288,Casa Lumo,Small Electricals,Toasters,30.84,43.9,2021-04-25,,False
+225,SKU-11575,Casa Lumo Blenders P325,Casa Lumo,Small Electricals,Blenders,13.74,20.76,2016-08-07,,False
+226,SKU-11582,Brightwell Coffee Makers W362,Brightwell,Small Electricals,Coffee Makers,33.48,48.96,2018-05-12,2024-01-30,True
+227,SKU-11589,Rivora Kettles D399,Rivora,Small Electricals,Kettles,35.29,46.39,2017-03-26,,False
+228,SKU-11596,Rivora Toasters K436,Rivora,Small Electricals,Toasters,21.65,31.07,2017-02-18,,False
+229,SKU-11603,Tidewater Blenders R473,Tidewater,Small Electricals,Blenders,20.69,29.39,2017-03-24,,False
+230,SKU-11610,Sundale Coffee Makers Y510,Sundale,Small Electricals,Coffee Makers,41.35,62.56,2024-01-28,,False
+231,SKU-11617,Kestrel Kettles F547,Kestrel,Small Electricals,Kettles,27.04,39.12,2021-10-04,,False
+232,SKU-11624,Sundale Toasters M584,Sundale,Small Electricals,Toasters,47.15,65.31,2016-06-05,,False
+233,SKU-11631,Sundale Blenders T621,Sundale,Small Electricals,Blenders,26.78,35.52,2018-10-15,,False
+234,SKU-11638,Maison Brune Coffee Makers A658,Maison Brune,Small Electricals,Coffee Makers,22.79,34.85,2020-11-22,,False
+235,SKU-11645,Verano Kettles H695,Verano,Small Electricals,Kettles,33.12,45.86,2022-12-06,,False
+236,SKU-11652,Brightwell Toasters O732,Brightwell,Small Electricals,Toasters,16.33,21.33,2021-12-22,,False
+237,SKU-11659,Polaris Home Blenders V769,Polaris Home,Small Electricals,Blenders,53.39,73.51,2016-12-16,,False
+238,SKU-11666,Kestrel Coffee Makers C806,Kestrel,Small Electricals,Coffee Makers,31.44,40.93,2022-11-29,,False
+239,SKU-11673,Brightwell Kettles J843,Brightwell,Small Electricals,Kettles,18.77,27.37,2020-07-28,,False
+240,SKU-11680,Polaris Home Toasters Q880,Polaris Home,Small Electricals,Toasters,58.27,84.79,2017-04-03,,False
+241,SKU-11687,Tidewater Blenders X917,Tidewater,Small Electricals,Blenders,25.88,39.49,2019-02-20,,False
+242,SKU-11694,Rivora Coffee Makers E954,Rivora,Small Electricals,Coffee Makers,38.28,58.98,2022-06-04,,False
+243,SKU-11701,Kestrel Kettles L991,Kestrel,Small Electricals,Kettles,42.25,56.13,2018-10-01,,False
+244,SKU-11708,Sundale Toasters S128,Sundale,Small Electricals,Toasters,39.0,54.99,2017-04-14,,False
+245,SKU-11715,Tidewater Blenders Z165,Tidewater,Small Electricals,Blenders,29.23,45.09,2022-02-14,,False
+246,SKU-11722,Oakmere Coffee Makers G202,Oakmere,Small Electricals,Coffee Makers,58.53,80.31,2022-09-01,,False
+247,SKU-11729,Tidewater Kettles N239,Tidewater,Small Electricals,Kettles,39.09,54.2,2022-10-29,2025-09-08,True
+248,SKU-11736,Polaris Home Toasters U276,Polaris Home,Small Electricals,Toasters,14.65,19.19,2024-03-19,,False
+249,SKU-11743,Tidewater Blenders B313,Tidewater,Small Electricals,Blenders,41.93,64.84,2022-02-09,2024-11-18,True
+250,SKU-11750,Kestrel Coffee Makers I350,Kestrel,Small Electricals,Coffee Makers,25.36,39.17,2019-03-07,,False
+251,SKU-11757,Nordhaven Cookware P387,Nordhaven,Kitchenware,Cookware,7.74,11.45,2017-05-06,,False
+252,SKU-11764,Rivora Utensils W424,Rivora,Kitchenware,Utensils,10.78,18.66,2020-04-26,,False
+253,SKU-11771,Kestrel Storage D461,Kestrel,Kitchenware,Storage,25.22,36.9,2017-07-18,,False
+254,SKU-11778,Rivora Tableware K498,Rivora,Kitchenware,Tableware,7.08,10.39,2019-04-24,,False
+255,SKU-11785,Tidewater Cookware R535,Tidewater,Kitchenware,Cookware,3.86,6.56,2020-08-03,,False
+256,SKU-11792,Polaris Home Utensils Y572,Polaris Home,Kitchenware,Utensils,17.82,31.24,2022-08-16,,False
+257,SKU-11799,Verano Storage F609,Verano,Kitchenware,Storage,16.46,24.15,2018-01-08,,False
+258,SKU-11806,Rivora Tableware M646,Rivora,Kitchenware,Tableware,5.15,8.59,2017-10-05,,False
+259,SKU-11813,Kestrel Cookware T683,Kestrel,Kitchenware,Cookware,21.64,35.28,2021-02-20,,False
+260,SKU-11820,Nordhaven Utensils A720,Nordhaven,Kitchenware,Utensils,14.27,20.84,2016-01-17,,False
+261,SKU-11827,Polaris Home Storage H757,Polaris Home,Kitchenware,Storage,7.56,12.74,2019-12-18,,False
+262,SKU-11834,Sundale Tableware O794,Sundale,Kitchenware,Tableware,5.19,9.07,2021-03-21,,False
+263,SKU-11841,Rivora Cookware V831,Rivora,Kitchenware,Cookware,6.69,10.4,2019-11-09,,False
+264,SKU-11848,Sundale Utensils C868,Sundale,Kitchenware,Utensils,11.68,18.56,2018-09-08,,False
+265,SKU-11855,Maison Brune Storage J905,Maison Brune,Kitchenware,Storage,5.65,8.56,2021-10-18,,False
+266,SKU-11862,Sundale Tableware Q942,Sundale,Kitchenware,Tableware,3.65,5.73,2018-08-06,,False
+267,SKU-11869,Kestrel Cookware X979,Kestrel,Kitchenware,Cookware,15.66,28.18,2020-12-21,,False
+268,SKU-11876,Rivora Utensils E116,Rivora,Kitchenware,Utensils,5.94,9.46,2019-04-01,,False
+269,SKU-11883,Alpenfeld Storage L153,Alpenfeld,Kitchenware,Storage,4.11,7.39,2016-03-08,,False
+270,SKU-11890,Maison Brune Tableware S190,Maison Brune,Kitchenware,Tableware,15.07,24.99,2023-05-27,,False
+271,SKU-11897,Kestrel Cookware Z227,Kestrel,Kitchenware,Cookware,7.4,12.02,2024-01-17,,False
+272,SKU-11904,Sundale Utensils G264,Sundale,Kitchenware,Utensils,4.09,6.45,2022-07-07,,False
+273,SKU-11911,Verano Storage N301,Verano,Kitchenware,Storage,3.5,5.1,2020-03-17,,False
+274,SKU-11918,Brightwell Tableware U338,Brightwell,Kitchenware,Tableware,8.52,14.25,2018-08-08,,False
+275,SKU-11925,Kestrel Cookware B375,Kestrel,Kitchenware,Cookware,6.61,11.8,2019-05-27,,False
+276,SKU-11932,Kestrel Utensils I412,Kestrel,Kitchenware,Utensils,16.95,27.79,2020-05-01,,False
+277,SKU-11939,Verano Storage P449,Verano,Kitchenware,Storage,5.78,8.86,2017-10-27,,False
+278,SKU-11946,Sundale Tableware W486,Sundale,Kitchenware,Tableware,6.35,11.23,2018-01-07,2025-03-11,True
+279,SKU-11953,Tidewater Cookware D523,Tidewater,Kitchenware,Cookware,10.15,16.82,2018-12-06,,False
+280,SKU-11960,Polaris Home Utensils K560,Polaris Home,Kitchenware,Utensils,13.51,21.01,2017-10-22,,False
+281,SKU-11967,Casa Lumo Storage R597,Casa Lumo,Kitchenware,Storage,5.23,7.87,2021-04-21,,False
+282,SKU-11974,Casa Lumo Tableware Y634,Casa Lumo,Kitchenware,Tableware,22.46,34.79,2016-09-22,,False
+283,SKU-11981,Casa Lumo Cookware F671,Casa Lumo,Kitchenware,Cookware,10.93,18.85,2021-10-13,,False
+284,SKU-11988,Rivora Utensils M708,Rivora,Kitchenware,Utensils,8.23,13.31,2018-06-09,,False
+285,SKU-11995,Oakmere Storage T745,Oakmere,Kitchenware,Storage,29.64,51.43,2019-12-05,,False
+286,SKU-12002,Polaris Home Tableware A782,Polaris Home,Kitchenware,Tableware,23.97,41.36,2017-02-07,,False
+287,SKU-12009,Brightwell Cookware H819,Brightwell,Kitchenware,Cookware,4.6,6.83,2018-09-12,,False
+288,SKU-12016,Maison Brune Utensils O856,Maison Brune,Kitchenware,Utensils,13.49,24.07,2021-04-12,,False
+289,SKU-12023,Tidewater Storage V893,Tidewater,Kitchenware,Storage,9.77,14.29,2017-11-22,,False
+290,SKU-12030,Kestrel Tableware C930,Kestrel,Kitchenware,Tableware,27.35,40.64,2016-12-04,,False
+291,SKU-12037,Nordhaven Cookware J967,Nordhaven,Kitchenware,Cookware,3.3,4.86,2019-08-27,,False
+292,SKU-12044,Brightwell Utensils Q104,Brightwell,Kitchenware,Utensils,8.56,13.96,2017-02-19,,False
+293,SKU-12051,Nordhaven Storage X141,Nordhaven,Kitchenware,Storage,6.16,9.17,2018-03-15,2024-07-11,True
+294,SKU-12058,Nordhaven Tableware E178,Nordhaven,Kitchenware,Tableware,7.27,10.7,2019-02-25,,False
+295,SKU-12065,Kestrel Cookware L215,Kestrel,Kitchenware,Cookware,14.97,23.29,2023-06-18,,False
+296,SKU-12072,Brightwell Utensils S252,Brightwell,Kitchenware,Utensils,7.43,11.86,2020-06-22,,False
+297,SKU-12079,Casa Lumo Storage Z289,Casa Lumo,Kitchenware,Storage,3.01,5.27,2020-09-25,,False
+298,SKU-12086,Alpenfeld Tableware G326,Alpenfeld,Kitchenware,Tableware,3.01,4.9,2021-11-27,,False
+299,SKU-12093,Nordhaven Cookware N363,Nordhaven,Kitchenware,Cookware,9.26,14.82,2016-06-17,,False
+300,SKU-12100,Casa Lumo Utensils U400,Casa Lumo,Kitchenware,Utensils,18.1,31.57,2018-07-15,,False

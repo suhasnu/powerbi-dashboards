@@ -1,0 +1,7 @@
+expression DataFolder = "C:\Users\suhas\powerbi-dashboards\01-sales-profitability\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 27545742-28cf-45de-a250-8d8ffc75bb3f
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

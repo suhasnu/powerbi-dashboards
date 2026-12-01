@@ -1,0 +1,401 @@
+customer_id,customer_code,customer_name,segment,country_code,country,city,first_order_date
+1,R-0001,Becker Warenhaus,Independent,DE,Germany,München,2016-04-29
+2,R-0002,Braun Frischmarkt,Online retailer,DE,Germany,Berlin,2018-03-30
+3,R-0003,Krüger Warenhaus,Independent,DE,Germany,Düsseldorf,2024-06-17
+4,R-0004,Schwarz Warenhaus,Large chain,DE,Germany,München,2017-11-12
+5,R-0005,Krüger Markt,Independent,DE,Germany,Düsseldorf,2015-08-19
+6,R-0006,Schulz Markt,Independent,DE,Germany,Düsseldorf,2013-09-14
+7,R-0007,Schwarz Handel,Large chain,DE,Germany,Berlin,2021-08-25
+8,R-0008,Schulz Kaufhaus,Independent,DE,Germany,Köln,2012-05-18
+9,R-0009,Koch Markt,Independent,DE,Germany,Berlin,2018-02-06
+10,R-0010,Becker Handel,Independent,DE,Germany,Stuttgart,2023-02-08
+11,R-0011,Krüger Warenhaus Hamburg,Large chain,DE,Germany,Hamburg,2018-08-22
+12,R-0012,Hartmann Handel,Independent,DE,Germany,Frankfurt am Main,2012-08-28
+13,R-0013,Koch Markt Stuttgart,Independent,DE,Germany,Stuttgart,2016-07-12
+14,R-0014,Koch Warenhaus,Regional chain,DE,Germany,München,2018-06-20
+15,R-0015,Braun Handel,Independent,DE,Germany,Berlin,2017-08-28
+16,R-0016,Braun Frischmarkt Hamburg,Independent,DE,Germany,Hamburg,2024-09-02
+17,R-0017,Schulz Kaufhaus Leipzig,Online retailer,DE,Germany,Leipzig,2019-11-24
+18,R-0018,Richter Markt,Regional chain,DE,Germany,Stuttgart,2021-09-12
+19,R-0019,Hartmann Kaufhaus,Online retailer,DE,Germany,München,2020-02-11
+20,R-0020,Becker Kaufhaus,Regional chain,DE,Germany,Hamburg,2023-12-11
+21,R-0021,Hartmann Kaufhaus Frankfurt am Main,Independent,DE,Germany,Frankfurt am Main,2019-03-22
+22,R-0022,Schulz Frischmarkt,Online retailer,DE,Germany,München,2012-02-14
+23,R-0023,Wolf Frischmarkt,Independent,DE,Germany,München,2013-06-09
+24,R-0024,Neumann Frischmarkt,Independent,DE,Germany,Hamburg,2025-04-03
+25,R-0025,Wolf Frischmarkt Berlin,Independent,DE,Germany,Berlin,2020-03-09
+26,R-0026,Wolf Markt,Regional chain,DE,Germany,Frankfurt am Main,2016-08-07
+27,R-0027,Becker Kaufhaus Berlin,Online retailer,DE,Germany,Berlin,2012-03-25
+28,R-0028,Krüger Warenhaus Berlin,Independent,DE,Germany,Berlin,2022-07-14
+29,R-0029,Hoffmann Frischmarkt,Independent,DE,Germany,Hamburg,2023-05-03
+30,R-0030,Wagner Handel,Independent,DE,Germany,Berlin,2025-02-24
+31,R-0031,Schulz Markt Hamburg,Independent,DE,Germany,Hamburg,2020-09-30
+32,R-0032,Braun Warenhaus,Independent,DE,Germany,Berlin,2017-09-11
+33,R-0033,Schulz Warenhaus,Regional chain,DE,Germany,Hamburg,2024-06-24
+34,R-0034,Becker Warenhaus Berlin,Regional chain,DE,Germany,Berlin,2012-02-17
+35,R-0035,Wolf Handel,Regional chain,DE,Germany,Berlin,2013-08-11
+36,R-0036,Braun Handel Düsseldorf,Independent,DE,Germany,Düsseldorf,2020-10-07
+37,R-0037,Wagner Warenhaus,Online retailer,DE,Germany,Frankfurt am Main,2025-01-23
+38,R-0038,Krüger Handel,Independent,DE,Germany,Berlin,2018-07-06
+39,R-0039,Becker Kaufhaus Stuttgart,Independent,DE,Germany,Stuttgart,2015-09-21
+40,R-0040,Richter Markt Hamburg,Independent,DE,Germany,Hamburg,2015-07-11
+41,R-0041,Neumann Handel,Independent,DE,Germany,Berlin,2022-11-30
+42,R-0042,Hartmann Handel Leipzig,Online retailer,DE,Germany,Leipzig,2014-01-06
+43,R-0043,Wolf Warenhaus,Independent,DE,Germany,Berlin,2014-10-15
+44,R-0044,Hoffmann Warenhaus,Online retailer,DE,Germany,Berlin,2013-05-29
+45,R-0045,Wagner Frischmarkt,Online retailer,DE,Germany,Berlin,2016-05-27
+46,R-0046,Braun Kaufhaus,Regional chain,DE,Germany,Frankfurt am Main,2021-01-05
+47,R-0047,Schulz Handel,Online retailer,DE,Germany,Berlin,2014-05-25
+48,R-0048,Wolf Frischmarkt Berlin 2,Independent,DE,Germany,Berlin,2019-11-16
+49,R-0049,Hartmann Markt,Independent,DE,Germany,Düsseldorf,2021-02-14
+50,R-0050,Hoffmann Handel,Independent,DE,Germany,Hamburg,2023-10-30
+51,R-0051,Schulz Warenhaus Berlin,Online retailer,DE,Germany,Berlin,2014-02-12
+52,R-0052,Krüger Markt Berlin,Regional chain,DE,Germany,Berlin,2012-09-23
+53,R-0053,Braun Frischmarkt Berlin,Online retailer,DE,Germany,Berlin,2025-08-25
+54,R-0054,Neumann Frischmarkt Berlin,Online retailer,DE,Germany,Berlin,2024-07-18
+55,R-0055,Wagner Frischmarkt Köln,Online retailer,DE,Germany,Köln,2018-08-25
+56,R-0056,Hoffmann Warenhaus Leipzig,Online retailer,DE,Germany,Leipzig,2020-09-11
+57,R-0057,Schwarz Frischmarkt,Regional chain,DE,Germany,Düsseldorf,2022-01-18
+58,R-0058,Schulz Handel Frankfurt am Main,Independent,DE,Germany,Frankfurt am Main,2018-01-14
+59,R-0059,Richter Markt Hamburg 2,Online retailer,DE,Germany,Hamburg,2021-01-25
+60,R-0060,Schwarz Markt,Independent,DE,Germany,Leipzig,2024-10-29
+61,R-0061,Richter Frischmarkt,Independent,DE,Germany,Hamburg,2020-04-12
+62,R-0062,Becker Kaufhaus Hamburg,Independent,DE,Germany,Hamburg,2013-01-28
+63,R-0063,Koch Markt Hamburg,Regional chain,DE,Germany,Hamburg,2017-02-20
+64,R-0064,Neumann Warenhaus,Independent,DE,Germany,Berlin,2014-09-10
+65,R-0065,Neumann Frischmarkt Hamburg,Online retailer,DE,Germany,Hamburg,2024-02-21
+66,R-0066,Richter Kaufhaus,Large chain,DE,Germany,München,2020-07-07
+67,R-0067,Koch Warenhaus Berlin,Regional chain,DE,Germany,Berlin,2023-12-20
+68,R-0068,Wagner Frischmarkt Leipzig,Regional chain,DE,Germany,Leipzig,2012-11-15
+69,R-0069,Schulz Frischmarkt Hamburg,Online retailer,DE,Germany,Hamburg,2015-06-29
+70,R-0070,Braun Kaufhaus Leipzig,Regional chain,DE,Germany,Leipzig,2021-10-12
+71,R-0071,Hartmann Markt Berlin,Regional chain,DE,Germany,Berlin,2017-10-23
+72,R-0072,Wagner Kaufhaus,Regional chain,DE,Germany,Berlin,2015-01-24
+73,R-0073,Koch Markt München,Online retailer,DE,Germany,München,2014-09-26
+74,R-0074,Schulz Kaufhaus Hamburg,Independent,DE,Germany,Hamburg,2013-01-02
+75,R-0075,Koch Markt Berlin,Online retailer,DE,Germany,Berlin,2016-05-19
+76,R-0076,Schwarz Markt München,Online retailer,DE,Germany,München,2016-04-28
+77,R-0077,Koch Markt Düsseldorf,Independent,DE,Germany,Düsseldorf,2013-03-28
+78,R-0078,Neumann Warenhaus Berlin,Regional chain,DE,Germany,Berlin,2018-04-11
+79,R-0079,Krüger Handel Hamburg,Online retailer,DE,Germany,Hamburg,2024-02-14
+80,R-0080,Hoffmann Markt,Independent,DE,Germany,Hamburg,2014-12-08
+81,R-0081,Hoffmann Warenhaus Hamburg,Regional chain,DE,Germany,Hamburg,2019-01-17
+82,R-0082,Wagner Warenhaus Berlin,Independent,DE,Germany,Berlin,2016-02-27
+83,R-0083,Krüger Frischmarkt,Independent,DE,Germany,München,2024-01-29
+84,R-0084,Neumann Kaufhaus,Independent,DE,Germany,Berlin,2014-10-16
+85,R-0085,Braun Frischmarkt Berlin 2,Online retailer,DE,Germany,Berlin,2013-06-01
+86,R-0086,Krüger Markt Berlin 2,Regional chain,DE,Germany,Berlin,2019-10-07
+87,R-0087,Braun Handel Hamburg,Independent,DE,Germany,Hamburg,2023-11-21
+88,R-0088,Schwarz Kaufhaus,Independent,DE,Germany,Hamburg,2014-01-10
+89,R-0089,Richter Markt Leipzig,Independent,DE,Germany,Leipzig,2014-08-05
+90,R-0090,Koch Warenhaus Hamburg,Independent,DE,Germany,Hamburg,2022-03-01
+91,R-0091,Hartmann Kaufhaus Berlin,Independent,DE,Germany,Berlin,2016-04-11
+92,R-0092,Wolf Kaufhaus,Independent,DE,Germany,Berlin,2020-03-29
+93,R-0093,Richter Warenhaus,Online retailer,DE,Germany,Berlin,2015-06-17
+94,R-0094,Krüger Frischmarkt Hamburg,Online retailer,DE,Germany,Hamburg,2019-01-25
+95,R-0095,Wolf Warenhaus Hamburg,Large chain,DE,Germany,Hamburg,2014-04-10
+96,R-0096,Schwarz Frischmarkt Frankfurt am Main,Independent,DE,Germany,Frankfurt am Main,2025-06-11
+97,R-0097,Richter Markt Frankfurt am Main,Independent,DE,Germany,Frankfurt am Main,2012-04-12
+98,R-0098,Wagner Markt,Online retailer,DE,Germany,München,2020-08-10
+99,R-0099,Richter Frischmarkt München,Independent,DE,Germany,München,2017-01-26
+100,R-0100,Braun Handel München,Independent,DE,Germany,München,2024-09-23
+101,R-0101,Braun Frischmarkt Leipzig,Independent,DE,Germany,Leipzig,2024-06-05
+102,R-0102,Becker Handel Hamburg,Online retailer,DE,Germany,Hamburg,2014-12-20
+103,R-0103,Schulz Kaufhaus Hamburg 2,Independent,DE,Germany,Hamburg,2013-07-11
+104,R-0104,Hartmann Kaufhaus Hamburg,Regional chain,DE,Germany,Hamburg,2014-09-09
+105,R-0105,Wolf Warenhaus Köln,Regional chain,DE,Germany,Köln,2012-10-12
+106,R-0106,Schulz Frischmarkt Berlin,Independent,DE,Germany,Berlin,2016-11-26
+107,R-0107,Wagner Handel Köln,Online retailer,DE,Germany,Köln,2023-06-19
+108,R-0108,Wagner Warenhaus Berlin 2,Regional chain,DE,Germany,Berlin,2020-01-17
+109,R-0109,Schulz Markt Leipzig,Regional chain,DE,Germany,Leipzig,2024-07-01
+110,R-0110,Koch Kaufhaus,Regional chain,DE,Germany,Berlin,2022-08-08
+111,R-0111,Girard Magasins,Online retailer,FR,France,Lyon,2013-01-22
+112,R-0112,Fontaine Magasins,Independent,FR,France,Toulouse,2021-07-23
+113,R-0113,Moreau Magasins,Independent,FR,France,Paris,2012-01-29
+114,R-0114,Fontaine Magasins Lyon,Regional chain,FR,France,Lyon,2018-09-20
+115,R-0115,Moreau Distribution,Independent,FR,France,Paris,2014-08-16
+116,R-0116,Girard Magasins Paris,Independent,FR,France,Paris,2023-09-04
+117,R-0117,Fontaine Épicerie,Large chain,FR,France,Marseille,2015-04-30
+118,R-0118,Bernard Épicerie,Independent,FR,France,Lyon,2020-08-02
+119,R-0119,Fournier Épicerie,Online retailer,FR,France,Toulouse,2022-03-24
+120,R-0120,Moreau Distribution Lyon,Online retailer,FR,France,Lyon,2014-04-04
+121,R-0121,Martin Distribution,Independent,FR,France,Paris,2020-10-16
+122,R-0122,Roux Distribution,Independent,FR,France,Paris,2022-02-08
+123,R-0123,Fontaine Marché,Regional chain,FR,France,Lyon,2013-12-15
+124,R-0124,Girard Épicerie,Independent,FR,France,Toulouse,2021-05-08
+125,R-0125,Lambert Magasins,Regional chain,FR,France,Paris,2021-12-01
+126,R-0126,Girard Commerce,Independent,FR,France,Lyon,2023-03-20
+127,R-0127,Roux Épicerie,Regional chain,FR,France,Paris,2018-10-22
+128,R-0128,Bernard Épicerie Toulouse,Online retailer,FR,France,Toulouse,2023-10-09
+129,R-0129,Dubois Épicerie,Independent,FR,France,Lyon,2014-06-08
+130,R-0130,Roux Distribution Lille,Online retailer,FR,France,Lille,2014-02-24
+131,R-0131,Dubois Magasins,Online retailer,FR,France,Marseille,2015-03-13
+132,R-0132,Moreau Marché,Independent,FR,France,Bordeaux,2019-01-18
+133,R-0133,Fournier Commerce,Regional chain,FR,France,Lyon,2019-10-24
+134,R-0134,Lambert Commerce,Independent,FR,France,Paris,2024-10-21
+135,R-0135,Fontaine Épicerie Lyon,Independent,FR,France,Lyon,2015-02-04
+136,R-0136,Dubois Magasins Lyon,Independent,FR,France,Lyon,2015-04-27
+137,R-0137,Dubois Distribution,Regional chain,FR,France,Lille,2018-07-19
+138,R-0138,Lambert Magasins Paris,Independent,FR,France,Paris,2019-03-21
+139,R-0139,Moreau Commerce,Online retailer,FR,France,Lille,2013-08-31
+140,R-0140,Fontaine Commerce,Online retailer,FR,France,Lille,2013-10-02
+141,R-0141,Martin Commerce,Independent,FR,France,Paris,2022-12-21
+142,R-0142,Bernard Magasins,Independent,FR,France,Paris,2023-10-24
+143,R-0143,Martin Magasins,Independent,FR,France,Bordeaux,2020-10-28
+144,R-0144,Bernard Épicerie Lyon,Regional chain,FR,France,Lyon,2015-08-23
+145,R-0145,Dubois Magasins Paris,Regional chain,FR,France,Paris,2024-11-26
+146,R-0146,Moreau Commerce Paris,Online retailer,FR,France,Paris,2014-02-14
+147,R-0147,Martin Épicerie,Online retailer,FR,France,Lyon,2024-09-30
+148,R-0148,Fontaine Magasins Marseille,Regional chain,FR,France,Marseille,2019-07-30
+149,R-0149,Dubois Distribution Paris,Online retailer,FR,France,Paris,2014-07-28
+150,R-0150,Laurent Épicerie,Online retailer,FR,France,Paris,2025-06-25
+151,R-0151,Girard Marché,Independent,FR,France,Paris,2023-10-25
+152,R-0152,Fournier Distribution,Regional chain,FR,France,Lille,2019-12-07
+153,R-0153,Moreau Magasins Paris,Online retailer,FR,France,Paris,2018-03-09
+154,R-0154,Roux Distribution Paris,Independent,FR,France,Paris,2012-08-16
+155,R-0155,Fontaine Distribution,Regional chain,FR,France,Lyon,2012-03-05
+156,R-0156,Girard Distribution,Independent,FR,France,Toulouse,2023-11-22
+157,R-0157,Bernard Épicerie Paris,Online retailer,FR,France,Paris,2012-10-10
+158,R-0158,Girard Magasins Paris 2,Large chain,FR,France,Paris,2012-09-12
+159,R-0159,Moreau Magasins Lyon,Online retailer,FR,France,Lyon,2012-05-16
+160,R-0160,Roux Marché,Regional chain,FR,France,Paris,2020-01-31
+161,R-0161,Fournier Épicerie Lyon,Online retailer,FR,France,Lyon,2015-04-04
+162,R-0162,Moreau Épicerie,Independent,FR,France,Paris,2023-07-31
+163,R-0163,Moreau Commerce Toulouse,Independent,FR,France,Toulouse,2015-04-23
+164,R-0164,Girard Épicerie Paris,Regional chain,FR,France,Paris,2024-01-10
+165,R-0165,Dubois Distribution Lyon,Independent,FR,France,Lyon,2024-05-15
+166,R-0166,Laurent Épicerie Lille,Independent,FR,France,Lille,2023-12-20
+167,R-0167,Moreau Épicerie Marseille,Online retailer,FR,France,Marseille,2025-03-03
+168,R-0168,Dubois Épicerie Lyon,Independent,FR,France,Lyon,2022-01-27
+169,R-0169,Bernard Épicerie Bordeaux,Regional chain,FR,France,Bordeaux,2013-04-28
+170,R-0170,Fournier Magasins,Independent,FR,France,Toulouse,2025-08-26
+171,R-0171,Roux Commerce,Independent,FR,France,Paris,2012-11-07
+172,R-0172,Martin Distribution Paris,Regional chain,FR,France,Paris,2018-08-10
+173,R-0173,Roux Magasins,Regional chain,FR,France,Lyon,2023-04-06
+174,R-0174,Girard Magasins Toulouse,Online retailer,FR,France,Toulouse,2023-08-03
+175,R-0175,Dubois Marché,Regional chain,FR,France,Toulouse,2015-04-09
+176,R-0176,Martin Épicerie Paris,Regional chain,FR,France,Paris,2022-11-07
+177,R-0177,Roux Distribution Paris 2,Online retailer,FR,France,Paris,2018-02-24
+178,R-0178,Fournier Commerce Lyon,Regional chain,FR,France,Lyon,2022-10-30
+179,R-0179,Moreau Distribution Lille,Independent,FR,France,Lille,2023-06-05
+180,R-0180,Fournier Commerce Paris,Regional chain,FR,France,Paris,2021-07-14
+181,R-0181,Bernard Distribution,Independent,FR,France,Marseille,2023-03-09
+182,R-0182,Laurent Épicerie Paris,Online retailer,FR,France,Paris,2017-07-30
+183,R-0183,Bernard Magasins Lille,Online retailer,FR,France,Lille,2020-12-18
+184,R-0184,Moreau Distribution Paris,Large chain,FR,France,Paris,2024-05-23
+185,R-0185,Martin Magasins Lille,Independent,FR,France,Lille,2025-09-22
+186,R-0186,Dubois Magasins Marseille,Independent,FR,France,Marseille,2012-11-19
+187,R-0187,Laurent Magasins,Independent,FR,France,Paris,2013-08-02
+188,R-0188,Bernard Marché,Independent,FR,France,Bordeaux,2013-07-29
+189,R-0189,Lambert Magasins Lyon,Online retailer,FR,France,Lyon,2024-09-13
+190,R-0190,Girard Marché Lyon,Independent,FR,France,Lyon,2012-04-17
+191,R-0191,Peters Winkels,Independent,NL,Netherlands,Utrecht,2014-05-18
+192,R-0192,Peters Groothandel,Regional chain,NL,Netherlands,Amsterdam,2019-02-15
+193,R-0193,Vos Supermarkt,Independent,NL,Netherlands,Amsterdam,2018-05-14
+194,R-0194,de Boer Handel,Independent,NL,Netherlands,Rotterdam,2023-05-03
+195,R-0195,de Vries Winkels,Independent,NL,Netherlands,Amsterdam,2017-11-27
+196,R-0196,Bos Groothandel,Regional chain,NL,Netherlands,Eindhoven,2020-05-16
+197,R-0197,Mulder Supermarkt,Independent,NL,Netherlands,Den Haag,2020-02-26
+198,R-0198,de Vries Handel,Regional chain,NL,Netherlands,Rotterdam,2019-02-21
+199,R-0199,Mulder Groothandel,Online retailer,NL,Netherlands,Utrecht,2012-12-10
+200,R-0200,Visser Winkels,Online retailer,NL,Netherlands,Den Haag,2023-02-06
+201,R-0201,Visser Markt,Independent,NL,Netherlands,Groningen,2025-09-11
+202,R-0202,Mulder Supermarkt Den Haag,Independent,NL,Netherlands,Den Haag,2013-01-18
+203,R-0203,Vos Groothandel,Regional chain,NL,Netherlands,Groningen,2022-09-03
+204,R-0204,de Vries Winkels Rotterdam,Online retailer,NL,Netherlands,Rotterdam,2020-09-11
+205,R-0205,Visser Winkels Amsterdam,Independent,NL,Netherlands,Amsterdam,2025-05-09
+206,R-0206,Vos Markt,Online retailer,NL,Netherlands,Amsterdam,2020-03-23
+207,R-0207,de Vries Groothandel,Independent,NL,Netherlands,Eindhoven,2025-04-07
+208,R-0208,Peters Winkels Utrecht,Independent,NL,Netherlands,Utrecht,2015-02-01
+209,R-0209,Visser Handel,Independent,NL,Netherlands,Rotterdam,2017-12-05
+210,R-0210,Mulder Groothandel Utrecht,Large chain,NL,Netherlands,Utrecht,2020-12-05
+211,R-0211,Smit Markt,Independent,NL,Netherlands,Amsterdam,2014-01-25
+212,R-0212,Smit Handel,Independent,NL,Netherlands,Rotterdam,2013-07-12
+213,R-0213,Mulder Handel,Independent,NL,Netherlands,Amsterdam,2017-02-14
+214,R-0214,Peters Groothandel Eindhoven,Large chain,NL,Netherlands,Eindhoven,2014-02-21
+215,R-0215,Bakker Winkels,Online retailer,NL,Netherlands,Amsterdam,2013-11-06
+216,R-0216,de Boer Handel Amsterdam,Independent,NL,Netherlands,Amsterdam,2024-04-03
+217,R-0217,Smit Markt Amsterdam,Online retailer,NL,Netherlands,Amsterdam,2016-01-11
+218,R-0218,Bakker Supermarkt,Online retailer,NL,Netherlands,Den Haag,2023-05-09
+219,R-0219,Vos Supermarkt Amsterdam,Independent,NL,Netherlands,Amsterdam,2024-04-11
+220,R-0220,Visser Markt Utrecht,Regional chain,NL,Netherlands,Utrecht,2022-06-29
+221,R-0221,Jansen Winkels,Large chain,NL,Netherlands,Amsterdam,2019-11-21
+222,R-0222,Mulder Groothandel Groningen,Independent,NL,Netherlands,Groningen,2015-07-17
+223,R-0223,Vos Markt Den Haag,Independent,NL,Netherlands,Den Haag,2019-11-05
+224,R-0224,Bos Winkels,Independent,NL,Netherlands,Rotterdam,2022-02-09
+225,R-0225,Jansen Handel,Independent,NL,Netherlands,Rotterdam,2025-06-10
+226,R-0226,de Vries Winkels Amsterdam,Online retailer,NL,Netherlands,Amsterdam,2018-02-12
+227,R-0227,Mulder Winkels,Independent,NL,Netherlands,Utrecht,2018-09-26
+228,R-0228,Mulder Handel Rotterdam,Regional chain,NL,Netherlands,Rotterdam,2021-09-02
+229,R-0229,Bos Markt,Online retailer,NL,Netherlands,Groningen,2017-08-18
+230,R-0230,de Vries Handel Eindhoven,Independent,NL,Netherlands,Eindhoven,2018-01-30
+231,R-0231,Bakker Supermarkt Amsterdam,Regional chain,NL,Netherlands,Amsterdam,2019-06-03
+232,R-0232,de Vries Handel Amsterdam,Regional chain,NL,Netherlands,Amsterdam,2012-05-29
+233,R-0233,Peters Markt,Online retailer,NL,Netherlands,Amsterdam,2025-03-31
+234,R-0234,Visser Groothandel,Regional chain,NL,Netherlands,Amsterdam,2015-05-25
+235,R-0235,Mulder Markt,Independent,NL,Netherlands,Utrecht,2023-02-06
+236,R-0236,Bakker Supermarkt Utrecht,Independent,NL,Netherlands,Utrecht,2012-11-14
+237,R-0237,Vos Winkels,Independent,NL,Netherlands,Eindhoven,2023-02-15
+238,R-0238,Smit Supermarkt,Independent,NL,Netherlands,Rotterdam,2017-03-31
+239,R-0239,Jansen Winkels Rotterdam,Independent,NL,Netherlands,Rotterdam,2017-06-28
+240,R-0240,Bos Markt Rotterdam,Regional chain,NL,Netherlands,Rotterdam,2014-01-28
+241,R-0241,Bos Handel,Regional chain,NL,Netherlands,Utrecht,2015-07-29
+242,R-0242,Peters Markt Amsterdam,Regional chain,NL,Netherlands,Amsterdam,2013-07-17
+243,R-0243,Peters Winkels Utrecht 2,Independent,NL,Netherlands,Utrecht,2013-11-27
+244,R-0244,de Vries Supermarkt,Online retailer,NL,Netherlands,Den Haag,2019-01-21
+245,R-0245,Mulder Groothandel Amsterdam,Independent,NL,Netherlands,Amsterdam,2018-02-07
+246,R-0246,Jansen Markt,Regional chain,NL,Netherlands,Amsterdam,2021-01-06
+247,R-0247,Mulder Groothandel Den Haag,Online retailer,NL,Netherlands,Den Haag,2013-07-24
+248,R-0248,Smit Supermarkt Amsterdam,Independent,NL,Netherlands,Amsterdam,2023-12-12
+249,R-0249,Peters Groothandel Amsterdam,Independent,NL,Netherlands,Amsterdam,2017-03-21
+250,R-0250,Mulder Supermarkt Den Haag 2,Independent,NL,Netherlands,Den Haag,2012-05-15
+251,R-0251,Goossens Handel,Regional chain,BE,Belgium,Antwerpen,2023-07-06
+252,R-0252,Goossens Winkels,Independent,BE,Belgium,Gent,2014-02-05
+253,R-0253,Claes Handel,Large chain,BE,Belgium,Gent,2013-07-03
+254,R-0254,Dupont Marché,Independent,BE,Belgium,Antwerpen,2024-03-18
+255,R-0255,Goossens Markt,Regional chain,BE,Belgium,Brussel,2017-02-03
+256,R-0256,Goossens Distribution,Independent,BE,Belgium,Antwerpen,2015-11-17
+257,R-0257,Peeters Markt,Online retailer,BE,Belgium,Brussel,2017-12-31
+258,R-0258,Goossens Marché,Independent,BE,Belgium,Antwerpen,2017-05-28
+259,R-0259,Goossens Winkels Antwerpen,Independent,BE,Belgium,Antwerpen,2016-01-26
+260,R-0260,Peeters Handel,Online retailer,BE,Belgium,Antwerpen,2020-04-26
+261,R-0261,Peeters Marché,Independent,BE,Belgium,Antwerpen,2013-06-15
+262,R-0262,Dupont Marché Antwerpen,Independent,BE,Belgium,Antwerpen,2012-04-16
+263,R-0263,Maes Markt,Independent,BE,Belgium,Brussel,2016-11-26
+264,R-0264,Maes Handel,Online retailer,BE,Belgium,Antwerpen,2014-10-25
+265,R-0265,Janssens Marché,Independent,BE,Belgium,Antwerpen,2015-09-10
+266,R-0266,Janssens Markt,Independent,BE,Belgium,Charleroi,2023-03-20
+267,R-0267,Janssens Handel,Regional chain,BE,Belgium,Brussel,2024-05-06
+268,R-0268,Goossens Distribution Brussel,Large chain,BE,Belgium,Brussel,2024-09-05
+269,R-0269,Wouters Handel,Independent,BE,Belgium,Brussel,2020-11-11
+270,R-0270,Goossens Winkels Gent,Large chain,BE,Belgium,Gent,2022-04-21
+271,R-0271,Peeters Distribution,Regional chain,BE,Belgium,Antwerpen,2016-10-19
+272,R-0272,Goossens Markt Charleroi,Regional chain,BE,Belgium,Charleroi,2023-11-13
+273,R-0273,Claes Markt,Independent,BE,Belgium,Antwerpen,2021-07-18
+274,R-0274,Dupont Markt,Independent,BE,Belgium,Antwerpen,2023-05-10
+275,R-0275,Peeters Handel Gent,Regional chain,BE,Belgium,Gent,2015-08-05
+276,R-0276,Janssens Distribution,Independent,BE,Belgium,Liège,2012-02-20
+277,R-0277,Maes Distribution,Online retailer,BE,Belgium,Gent,2013-07-23
+278,R-0278,Dupont Handel,Regional chain,BE,Belgium,Charleroi,2020-10-24
+279,R-0279,Janssens Handel Brussel,Regional chain,BE,Belgium,Brussel,2022-03-31
+280,R-0280,Wouters Winkels,Independent,BE,Belgium,Brussel,2016-06-20
+281,R-0281,Goossens Marché Charleroi,Online retailer,BE,Belgium,Charleroi,2018-05-15
+282,R-0282,Claes Distribution,Independent,BE,Belgium,Antwerpen,2014-06-14
+283,R-0283,Goossens Marché Liège,Online retailer,BE,Belgium,Liège,2019-08-16
+284,R-0284,Wouters Markt,Independent,BE,Belgium,Brussel,2012-04-15
+285,R-0285,Claes Handel Liège,Independent,BE,Belgium,Liège,2014-01-22
+286,R-0286,Janssens Marché Antwerpen,Online retailer,BE,Belgium,Antwerpen,2015-11-12
+287,R-0287,Dupont Marché Charleroi,Online retailer,BE,Belgium,Charleroi,2020-11-14
+288,R-0288,Peeters Winkels,Regional chain,BE,Belgium,Gent,2015-03-20
+289,R-0289,Goossens Handel Brussel,Independent,BE,Belgium,Brussel,2020-02-27
+290,R-0290,Dupont Distribution,Independent,BE,Belgium,Antwerpen,2025-04-09
+291,R-0291,Steiner Nahversorger,Independent,AT,Austria,Graz,2024-12-11
+292,R-0292,Mayer Nahversorger,Independent,AT,Austria,Linz,2017-07-13
+293,R-0293,Pichler Warenhaus,Regional chain,AT,Austria,Wien,2013-07-04
+294,R-0294,Gruber Kaufhaus,Online retailer,AT,Austria,Wien,2018-06-26
+295,R-0295,Moser Markt,Regional chain,AT,Austria,Graz,2021-10-15
+296,R-0296,Steiner Kaufhaus,Independent,AT,Austria,Linz,2023-03-06
+297,R-0297,Moser Markt Wien,Independent,AT,Austria,Wien,2023-02-23
+298,R-0298,Bauer Handel,Independent,AT,Austria,Wien,2015-08-14
+299,R-0299,Moser Handel,Large chain,AT,Austria,Wien,2018-03-19
+300,R-0300,Moser Nahversorger,Independent,AT,Austria,Wien,2018-03-01
+301,R-0301,Hofer Markt,Online retailer,AT,Austria,Wien,2013-11-30
+302,R-0302,Leitner Markt,Independent,AT,Austria,Wien,2019-05-03
+303,R-0303,Gruber Markt,Independent,AT,Austria,Graz,2015-01-09
+304,R-0304,Huber Warenhaus,Online retailer,AT,Austria,Wien,2018-06-08
+305,R-0305,Huber Nahversorger,Large chain,AT,Austria,Salzburg,2019-07-31
+306,R-0306,Pichler Markt,Online retailer,AT,Austria,Wien,2015-08-19
+307,R-0307,Pichler Markt Graz,Regional chain,AT,Austria,Graz,2016-05-18
+308,R-0308,Steiner Kaufhaus Wien,Independent,AT,Austria,Wien,2013-06-26
+309,R-0309,Steiner Handel,Independent,AT,Austria,Linz,2017-10-21
+310,R-0310,Mayer Kaufhaus,Independent,AT,Austria,Innsbruck,2012-05-25
+311,R-0311,Bauer Kaufhaus,Independent,AT,Austria,Wien,2024-01-22
+312,R-0312,Gruber Warenhaus,Regional chain,AT,Austria,Wien,2017-07-30
+313,R-0313,Mayer Handel,Independent,AT,Austria,Wien,2024-11-04
+314,R-0314,Mayer Nahversorger Linz,Large chain,AT,Austria,Linz,2022-01-25
+315,R-0315,Moser Markt Graz,Independent,AT,Austria,Graz,2012-05-13
+316,R-0316,Hofer Warenhaus,Independent,AT,Austria,Graz,2015-02-25
+317,R-0317,Leitner Warenhaus,Independent,AT,Austria,Salzburg,2019-04-25
+318,R-0318,Leitner Nahversorger,Independent,AT,Austria,Wien,2024-07-26
+319,R-0319,Gruber Kaufhaus Graz,Regional chain,AT,Austria,Graz,2022-08-13
+320,R-0320,Bauer Handel Wien,Regional chain,AT,Austria,Wien,2018-01-14
+321,R-0321,Hofer Warenhaus Graz,Independent,AT,Austria,Graz,2013-07-27
+322,R-0322,Steiner Nahversorger Wien,Online retailer,AT,Austria,Wien,2023-10-19
+323,R-0323,Huber Handel,Regional chain,AT,Austria,Innsbruck,2014-08-24
+324,R-0324,Hofer Kaufhaus,Large chain,AT,Austria,Innsbruck,2025-09-04
+325,R-0325,Steiner Kaufhaus Innsbruck,Online retailer,AT,Austria,Innsbruck,2021-06-29
+326,R-0326,Huber Warenhaus Wien,Independent,AT,Austria,Wien,2025-07-21
+327,R-0327,Mayer Nahversorger Innsbruck,Online retailer,AT,Austria,Innsbruck,2023-04-17
+328,R-0328,Pichler Nahversorger,Independent,AT,Austria,Innsbruck,2019-08-11
+329,R-0329,Leitner Nahversorger Wien,Online retailer,AT,Austria,Wien,2024-06-27
+330,R-0330,Steiner Handel Graz,Independent,AT,Austria,Graz,2021-03-05
+331,R-0331,Steiner Handel Wien,Independent,AT,Austria,Wien,2012-07-19
+332,R-0332,Moser Markt Wien 2,Independent,AT,Austria,Wien,2021-08-27
+333,R-0333,Huber Nahversorger Wien,Independent,AT,Austria,Wien,2016-01-22
+334,R-0334,Pichler Kaufhaus,Independent,AT,Austria,Salzburg,2014-10-08
+335,R-0335,Steiner Kaufhaus Graz,Independent,AT,Austria,Graz,2025-03-10
+336,R-0336,Mayer Handel Innsbruck,Independent,AT,Austria,Innsbruck,2024-11-04
+337,R-0337,Mayer Handel Wien,Regional chain,AT,Austria,Wien,2017-12-02
+338,R-0338,Pichler Kaufhaus Wien,Independent,AT,Austria,Wien,2012-08-06
+339,R-0339,Hofer Handel,Independent,AT,Austria,Innsbruck,2016-10-13
+340,R-0340,Moser Markt Wien 3,Online retailer,AT,Austria,Wien,2018-10-26
+341,R-0341,Gruber Nahversorger,Online retailer,AT,Austria,Wien,2023-04-04
+342,R-0342,Mayer Handel Wien 2,Independent,AT,Austria,Wien,2021-05-08
+343,R-0343,Moser Handel Innsbruck,Regional chain,AT,Austria,Innsbruck,2015-01-03
+344,R-0344,Bauer Kaufhaus Linz,Online retailer,AT,Austria,Linz,2019-04-01
+345,R-0345,Bauer Warenhaus,Regional chain,AT,Austria,Wien,2024-01-09
+346,R-0346,Wójcik Handel,Independent,PL,Poland,Wrocław,2024-08-19
+347,R-0347,Kamiński Hurt,Independent,PL,Poland,Warszawa,2025-05-12
+348,R-0348,Wiśniewski Dom Handlowy,Regional chain,PL,Poland,Poznań,2025-08-26
+349,R-0349,Wójcik Hurt,Online retailer,PL,Poland,Warszawa,2024-09-20
+350,R-0350,Szymański Sklepy,Online retailer,PL,Poland,Kraków,2025-03-12
+351,R-0351,Kowalski Hurt,Online retailer,PL,Poland,Kraków,2024-09-09
+352,R-0352,Nowak Sklepy,Regional chain,PL,Poland,Wrocław,2024-08-05
+353,R-0353,Szymański Sklepy Gdańsk,Independent,PL,Poland,Gdańsk,2024-08-12
+354,R-0354,Lewandowski Sklepy,Regional chain,PL,Poland,Warszawa,2024-07-30
+355,R-0355,Kowalski Handel,Large chain,PL,Poland,Wrocław,2024-11-21
+356,R-0356,Kamiński Market,Regional chain,PL,Poland,Warszawa,2024-07-25
+357,R-0357,Wójcik Sklepy,Independent,PL,Poland,Kraków,2024-09-19
+358,R-0358,Zieliński Market,Regional chain,PL,Poland,Kraków,2024-12-16
+359,R-0359,Zieliński Sklepy,Independent,PL,Poland,Warszawa,2024-07-02
+360,R-0360,Lewandowski Sklepy Warszawa,Independent,PL,Poland,Warszawa,2025-05-06
+361,R-0361,Wiśniewski Dom Handlowy Warszawa,Large chain,PL,Poland,Warszawa,2024-09-24
+362,R-0362,Kowalski Market,Independent,PL,Poland,Warszawa,2025-07-10
+363,R-0363,Zieliński Hurt,Online retailer,PL,Poland,Warszawa,2025-04-22
+364,R-0364,Szymański Sklepy Warszawa,Independent,PL,Poland,Warszawa,2024-07-01
+365,R-0365,Nowak Market,Large chain,PL,Poland,Kraków,2025-04-16
+366,R-0366,Wójcik Handel Kraków,Independent,PL,Poland,Kraków,2025-06-23
+367,R-0367,Szymański Market,Regional chain,PL,Poland,Kraków,2024-07-15
+368,R-0368,Szymański Handel,Online retailer,PL,Poland,Poznań,2024-07-10
+369,R-0369,Nowak Handel,Independent,PL,Poland,Warszawa,2025-01-31
+370,R-0370,Kowalski Sklepy,Regional chain,PL,Poland,Poznań,2024-09-10
+371,R-0371,Wiśniewski Sklepy,Independent,PL,Poland,Poznań,2024-09-05
+372,R-0372,Kamiński Market Gdańsk,Online retailer,PL,Poland,Gdańsk,2025-06-10
+373,R-0373,Nowak Market Warszawa,Independent,PL,Poland,Warszawa,2024-12-27
+374,R-0374,Kowalski Market Kraków,Regional chain,PL,Poland,Kraków,2024-07-29
+375,R-0375,Wiśniewski Sklepy Warszawa,Online retailer,PL,Poland,Warszawa,2025-07-08
+376,R-0376,Wiśniewski Handel,Independent,PL,Poland,Warszawa,2025-01-17
+377,R-0377,Wójcik Sklepy Poznań,Independent,PL,Poland,Poznań,2025-01-30
+378,R-0378,Wiśniewski Handel Kraków,Online retailer,PL,Poland,Kraków,2025-01-03
+379,R-0379,Wójcik Market,Regional chain,PL,Poland,Kraków,2025-07-03
+380,R-0380,Wójcik Dom Handlowy,Online retailer,PL,Poland,Warszawa,2025-07-14
+381,R-0381,Wójcik Market Warszawa,Independent,PL,Poland,Warszawa,2024-11-12
+382,R-0382,Lewandowski Market,Independent,PL,Poland,Warszawa,2025-03-17
+383,R-0383,Kowalski Market Gdańsk,Independent,PL,Poland,Gdańsk,2024-08-07
+384,R-0384,Szymański Dom Handlowy,Regional chain,PL,Poland,Łódź,2025-07-18
+385,R-0385,Kamiński Hurt Kraków,Online retailer,PL,Poland,Kraków,2024-09-30
+386,R-0386,Lewandowski Hurt,Regional chain,PL,Poland,Kraków,2025-06-10
+387,R-0387,Kamiński Dom Handlowy,Independent,PL,Poland,Gdańsk,2025-06-26
+388,R-0388,Lewandowski Market Kraków,Online retailer,PL,Poland,Kraków,2024-10-04
+389,R-0389,Wójcik Dom Handlowy Warszawa,Independent,PL,Poland,Warszawa,2025-09-26
+390,R-0390,Wójcik Handel Warszawa,Independent,PL,Poland,Warszawa,2024-07-02
+391,R-0391,Zieliński Hurt Warszawa,Independent,PL,Poland,Warszawa,2024-12-16
+392,R-0392,Kamiński Sklepy,Independent,PL,Poland,Warszawa,2024-08-28
+393,R-0393,Nowak Handel Warszawa,Independent,PL,Poland,Warszawa,2025-06-10
+394,R-0394,Wójcik Dom Handlowy Warszawa 2,Independent,PL,Poland,Warszawa,2024-09-09
+395,R-0395,Wiśniewski Market,Independent,PL,Poland,Kraków,2025-08-15
+396,R-0396,Wójcik Dom Handlowy Gdańsk,Independent,PL,Poland,Gdańsk,2025-01-06
+397,R-0397,Wójcik Handel Warszawa 2,Online retailer,PL,Poland,Warszawa,2024-08-26
+398,R-0398,Lewandowski Hurt Warszawa,Large chain,PL,Poland,Warszawa,2025-04-22
+399,R-0399,Wiśniewski Dom Handlowy Kraków,Regional chain,PL,Poland,Kraków,2025-06-04
+400,R-0400,Kamiński Market Warszawa,Independent,PL,Poland,Warszawa,2025-02-12

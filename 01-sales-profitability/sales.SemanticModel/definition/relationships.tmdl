@@ -1,0 +1,16 @@
+relationship AutoDetected_20132d08-c2fe-4321-b960-e16dace5f183
+	fromColumn: fct_sales.channel_id
+	toColumn: dim_channel.channel_id
+
+relationship AutoDetected_ae225b37-ff03-4b3e-84fa-1fa70afbdd45
+	fromColumn: fct_sales.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship 4653ec4f-66fc-8663-355e-1f284a9daa62
+	fromColumn: fct_sales.order_date
+	toColumn: dim_date.date
+
+relationship 1997ad1c-5847-11b8-da37-3d5473c5e98d
+	fromColumn: fct_sales.product_id
+	toColumn: dim_product.product_id
+

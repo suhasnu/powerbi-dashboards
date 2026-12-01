@@ -1,0 +1,4 @@
+channel_id,channel_name,channel_type,description
+1,Direct sales,Owned,Key-account managers selling straight to the retailer
+2,Distributor,Partner,Third-party distributors who resell to smaller retailers
+3,Online,Owned,Self-service B2B web shop

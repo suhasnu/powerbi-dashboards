@@ -1,0 +1,117 @@
+table dim_product
+	lineageTag: 2e391500-dea7-4b8c-a24c-16dca661c0fd
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 411667ea-95e3-468e-b7a5-a8efa5b24dfd
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column sku
+		dataType: string
+		lineageTag: 50996685-f988-4dea-b75b-8d755758bdb2
+		summarizeBy: none
+		sourceColumn: sku
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_name
+		dataType: string
+		lineageTag: 8aba7a60-7bc3-4c4e-86f0-4f2f70cbe6f1
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: 3c0765da-831e-4462-9918-868dcb7765a0
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: e30e118a-c5ec-4018-99ab-17ebe079a2a2
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column subcategory
+		dataType: string
+		lineageTag: 40757d65-a5c1-46c8-889b-cfb7e2957983
+		summarizeBy: none
+		sourceColumn: subcategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit_cost
+		dataType: double
+		lineageTag: 345449ac-f4eb-4a4a-a5c4-e71c1ff075e3
+		summarizeBy: sum
+		sourceColumn: unit_cost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column list_price
+		dataType: double
+		lineageTag: de2beb72-98e0-4a03-8c56-91128c92226e
+		summarizeBy: sum
+		sourceColumn: list_price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column launch_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 08d581b3-6951-4f67-90a6-4c60bb2466ea
+		summarizeBy: none
+		sourceColumn: launch_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column discontinued_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: fbd6f002-8652-467c-8e80-e48b47a378e4
+		summarizeBy: none
+		sourceColumn: discontinued_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column is_discontinued
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 8a8086e9-31f0-40d4-9ded-a6356c5edb72
+		summarizeBy: none
+		sourceColumn: is_discontinued
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_product.csv"),[Delimiter=",", Columns=11, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"product_id", Int64.Type}, {"sku", type text}, {"product_name", type text}, {"brand", type text}, {"category", type text}, {"subcategory", type text}, {"unit_cost", type number}, {"list_price", type number}, {"launch_date", type date}, {"discontinued_date", type date}, {"is_discontinued", type logical}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

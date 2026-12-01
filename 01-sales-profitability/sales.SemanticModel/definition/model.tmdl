@@ -1,0 +1,23 @@
+model Model
+	culture: de-DE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: de-DE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","dim_channel","dim_customer","dim_date","dim_product","fct_sales"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_channel
+ref table dim_customer
+ref table dim_date
+ref table dim_product
+ref table fct_sales
+ref table _Measures
+
+ref cultureInfo de-DE
+
