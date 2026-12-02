@@ -191,6 +191,27 @@ cultureInfo de-DE
 			          }
 			        }
 			      ]
+			    },
+			    "dim_account.account_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_account",
+			          "ConceptualProperty": "account_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Account": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
 			    }
 			  }
 			}
