@@ -19,8 +19,9 @@ table _Measures
 					"@actual", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Actual", dim_account[account_type] = "Cost" ),
 					"@budget", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Budget", dim_account[account_type] = "Cost" )
 				)
+			VAR Hits = COUNTROWS ( FILTER ( Summary, NOT ISBLANK ( [@budget] ) && [@actual] > [@budget] ) )
 			RETURN
-				COUNTROWS ( FILTER ( Summary, NOT ISBLANK ( [@budget] ) && [@actual] > [@budget] ) )
+				IF ( ISBLANK ( Hits ), 0, Hits )
 		formatString: #,##0
 		lineageTag: 5c47e2f8-6b19-4a73-bc50-9e2817d4f6ab
 
@@ -32,8 +33,9 @@ table _Measures
 					"@actual", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Actual" ),
 					"@budget", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Budget" )
 				)
+			VAR Gaps = COUNTROWS ( FILTER ( Checked, NOT ISBLANK ( [@actual] ) && ISBLANK ( [@budget] ) ) )
 			RETURN
-				COUNTROWS ( FILTER ( Checked, NOT ISBLANK ( [@actual] ) && ISBLANK ( [@budget] ) ) )
+				IF ( ISBLANK ( Gaps ), 0, Gaps )
 		formatString: #,##0
 		lineageTag: 8d30f6c1-2e85-4b97-a641-7fb52c0e9318
 

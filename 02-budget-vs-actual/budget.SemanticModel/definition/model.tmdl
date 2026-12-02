@@ -22,3 +22,5 @@ ref table fct_postings
 ref table _Measures
 ref table Scenario
 
+ref cultureInfo de-DE
+
