@@ -1,0 +1,23 @@
+model Model
+	culture: de-DE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: de-DE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","dim_date","dim_department","dim_employee","dim_security","fct_headcount"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_date
+ref table dim_department
+ref table dim_employee
+ref table dim_security
+ref table fct_headcount
+ref table _Measures
+
+ref role Abteilungsleitung
+

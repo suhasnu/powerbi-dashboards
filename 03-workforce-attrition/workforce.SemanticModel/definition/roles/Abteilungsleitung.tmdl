@@ -1,0 +1,12 @@
+role Abteilungsleitung
+	modelPermission: read
+
+	tablePermission dim_department =
+			dim_department[department] IN
+			    SELECTCOLUMNS (
+			        FILTER ( dim_security, dim_security[email] = USERPRINCIPALNAME() ),
+			        "d", dim_security[department]
+			    )
+
+	annotation PBI_Id = a4d3b1deb8d84e9bb2b6d3006055a36c
+

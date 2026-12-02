@@ -1,0 +1,52 @@
+table dim_department
+	lineageTag: 25049bf1-0294-4719-8aae-257aecdddada
+
+	column department
+		dataType: string
+		lineageTag: f408e608-6342-44b4-804a-9d622a216fa9
+		summarizeBy: none
+		sourceColumn: department
+
+		annotation SummarizationSetBy = Automatic
+
+	column division
+		dataType: string
+		lineageTag: 8c42050c-ca95-4d62-91f2-83460a6c6368
+		summarizeBy: none
+		sourceColumn: division
+
+		annotation SummarizationSetBy = Automatic
+
+	column head_of_department
+		dataType: string
+		lineageTag: 8ab4399a-cc6b-4db7-ac9e-709934f064b8
+		summarizeBy: none
+		sourceColumn: head_of_department
+
+		annotation SummarizationSetBy = Automatic
+
+	column head_email
+		dataType: string
+		isHidden
+		lineageTag: 69ab7b94-5d2f-4564-87bf-5dd9abc43c32
+		summarizeBy: none
+		sourceColumn: head_email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_department = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_department.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"department", type text}, {"division", type text}, {"head_of_department", type text}, {"head_email", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

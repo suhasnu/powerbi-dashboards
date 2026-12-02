@@ -1,0 +1,12 @@
+relationship c8e4e199-4066-4eac-a22e-ae203a1cf628
+	fromColumn: fct_headcount.month_start
+	toColumn: dim_date.date
+
+relationship d0e32f69-5630-40ca-8713-dfcafd435d5a
+	fromColumn: fct_headcount.employee_id
+	toColumn: dim_employee.employee_id
+
+relationship 5213c676-a6ab-4a4c-9a88-ef09bbf6d734
+	fromColumn: dim_employee.department
+	toColumn: dim_department.department
+

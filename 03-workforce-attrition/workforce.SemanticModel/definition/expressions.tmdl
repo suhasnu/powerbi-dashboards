@@ -1,0 +1,7 @@
+expression DataFolder = "C:\Users\suhas\powerbi-dashboards\03-workforce-attrition\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: ab8b72c4-ac53-4bb1-8751-0350ae32907d
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

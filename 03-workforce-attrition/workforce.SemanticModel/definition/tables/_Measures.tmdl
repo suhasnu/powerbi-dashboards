@@ -1,0 +1,129 @@
+table _Measures
+	lineageTag: 3dc6d0ff-2453-47ea-b919-c1ecfc42dfb5
+
+	/// People employed at the end of the latest month in view. Leavers are excluded in the month they go.
+	measure Headcount =
+			VAR LastMonth = MAX ( fct_headcount[month_start] )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( fct_headcount ),
+					fct_headcount[month_start] = LastMonth,
+					fct_headcount[is_leaver] = FALSE
+				)
+		formatString: #,##0
+		lineageTag: 578e5326-667e-4a1d-a9ce-3e74c9c40800
+
+	/// Headcount averaged across the months in view. Attrition is measured against this, not against a single month.
+	measure 'Average Headcount' =
+			AVERAGEX (
+				VALUES ( fct_headcount[month_start] ),
+				CALCULATE ( COUNTROWS ( fct_headcount ), fct_headcount[is_leaver] = FALSE )
+			)
+		formatString: #,##0
+		lineageTag: a7f3b219-6c48-4e05-91d7-2fb6c8043e51
+
+	measure Joiners = CALCULATE ( COUNTROWS ( fct_headcount ), fct_headcount[is_joiner] = TRUE )
+		formatString: #,##0
+		lineageTag: 4d2e87b0-91ca-4f35-ae68-0c7b35192fad
+
+	measure Leavers = CALCULATE ( COUNTROWS ( fct_headcount ), fct_headcount[is_leaver] = TRUE )
+		formatString: #,##0
+		lineageTag: 6b05da39-7e81-4c92-bd43-58e1f0a7362c
+
+	/// Full time equivalents at the end of the latest month in view. Teilzeit counts 0.6, Werkstudent 0.5.
+	measure FTE =
+			VAR LastMonth = MAX ( fct_headcount[month_start] )
+			RETURN
+				CALCULATE (
+					SUM ( fct_headcount[fte] ),
+					fct_headcount[month_start] = LastMonth,
+					fct_headcount[is_leaver] = FALSE
+				)
+		formatString: #,##0.0
+		lineageTag: c1908e75-3b42-4a6d-8f10-6e2d5b7a9c34
+
+	/// Joiners less leavers over the period in view.
+	measure 'Net Change' = [Joiners] - [Leavers]
+		formatString: +#,##0;-#,##0;0
+		lineageTag: 90c7e4a1-2d53-4b86-a07f-1e9b5c3d8f20
+
+	/// Annualised: leavers over average headcount, scaled to twelve months. A full year is unchanged; any other period becomes comparable to one.
+	measure 'Attrition %' =
+			VAR MonthsInView = COUNTROWS ( VALUES ( fct_headcount[month_start] ) )
+			RETURN
+				DIVIDE ( [Leavers], [Average Headcount] ) * DIVIDE ( 12, MonthsInView )
+		formatString: 0.0%
+		lineageTag: 2f81b6c4-5a09-4e37-9c15-7db30e984a16
+
+	/// Annualised, and only people who chose to go. Expiring fixed term contracts and redundancies are left out, because they are not a retention problem.
+	measure 'Voluntary Attrition %' =
+			VAR Voluntary =
+				CALCULATE (
+					[Leavers],
+					dim_employee[leaver_reason] IN { "Kündigung Arbeitnehmer", "Aufhebungsvertrag" }
+				)
+			VAR MonthsInView = COUNTROWS ( VALUES ( fct_headcount[month_start] ) )
+			RETURN
+				DIVIDE ( Voluntary, [Average Headcount] ) * DIVIDE ( 12, MonthsInView )
+		formatString: 0.0%
+		lineageTag: 7e34c0d8-6b15-4a92-83f7-c05e1b9d4273
+
+	/// Average age of the people employed at the end of the latest month in view.
+	measure 'Average Age' =
+			VAR LastMonth = MAX ( fct_headcount[month_start] )
+			RETURN
+				CALCULATE (
+					AVERAGEX ( fct_headcount, YEAR ( LastMonth ) - RELATED ( dim_employee[birth_year] ) ),
+					fct_headcount[month_start] = LastMonth,
+					fct_headcount[is_leaver] = FALSE
+				)
+		formatString: 0.0
+		lineageTag: 8a1f57e2-93b0-4c64-a5d8-2e76b041c9f5
+
+	/// Average years of service of the people employed at the end of the latest month in view.
+	measure 'Average Tenure' =
+			VAR LastMonth = MAX ( fct_headcount[month_start] )
+			RETURN
+				CALCULATE (
+					AVERAGEX ( fct_headcount, DATEDIFF ( RELATED ( dim_employee[hire_date] ), LastMonth, DAY ) / 365.25 ),
+					fct_headcount[month_start] = LastMonth,
+					fct_headcount[is_leaver] = FALSE
+				)
+		formatString: 0.0
+		lineageTag: b5d02934-7f61-48ae-9c23-0a4e81627d3b
+
+	/// People aged 60 or over, who reach 65 within five years. Workforce planning rather than attrition.
+	measure 'Approaching Retirement' =
+			VAR LastMonth = MAX ( fct_headcount[month_start] )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( fct_headcount ),
+					fct_headcount[month_start] = LastMonth,
+					fct_headcount[is_leaver] = FALSE,
+					FILTER (
+						ALL ( dim_employee[birth_year] ),
+						YEAR ( LastMonth ) - dim_employee[birth_year] >= 60
+					)
+				)
+		formatString: #,##0
+		lineageTag: e9273c51-04b8-4d37-86fa-15c0d9b4721e
+
+	column dummy
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1c84f0a7-52d6-4b39-9e05-7a3b2c618d4f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [dummy]
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "dummy", 1 )
+
+	annotation PBI_Id = 7b2e4a91c6d05a38
+

@@ -1,0 +1,125 @@
+table dim_employee
+	lineageTag: 2a752136-f542-446e-b982-f566a3fcefd9
+
+	column employee_id
+		dataType: string
+		isHidden
+		lineageTag: 9d3b2507-687e-4287-8ae3-8d94168c2053
+		summarizeBy: none
+		sourceColumn: employee_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column employee_name
+		dataType: string
+		lineageTag: 06b054eb-49cc-41f9-a6a2-f9171d254e42
+		summarizeBy: none
+		sourceColumn: employee_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column department
+		dataType: string
+		isHidden
+		lineageTag: 9c50df36-fd66-4e6e-a390-84601ebf27ff
+		summarizeBy: none
+		sourceColumn: department
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column location
+		dataType: string
+		lineageTag: 642dbbbd-c051-48a3-9b92-92aa00aec89c
+		summarizeBy: none
+		sourceColumn: location
+
+		annotation SummarizationSetBy = Automatic
+
+	column job_level
+		dataType: string
+		lineageTag: 035a853f-4cd2-45a3-8e4d-d403b498d4c1
+		summarizeBy: none
+		sourceColumn: job_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column contract_type
+		dataType: string
+		lineageTag: 389698f0-8be7-4730-899c-1ad474ce7041
+		summarizeBy: none
+		sourceColumn: contract_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column fte
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: 0c1871f1-4495-4cf9-b2e4-392afb84b6e4
+		summarizeBy: none
+		sourceColumn: fte
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column birth_year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 22961f4d-584e-458d-b0cb-0e98f9be2c93
+		summarizeBy: none
+		sourceColumn: birth_year
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column hire_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 796aaf65-5e27-4643-9239-bef322dbedea
+		summarizeBy: none
+		sourceColumn: hire_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column termination_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 074177f5-55ca-4227-85bf-b51a735af505
+		summarizeBy: none
+		sourceColumn: termination_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column leaver_reason
+		dataType: string
+		lineageTag: b7962ade-016b-4613-8470-fdc75583abcf
+		summarizeBy: none
+		sourceColumn: leaver_reason
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_employee = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_employee.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"employee_id", type text}, {"employee_name", type text}, {"department", type text}, {"location", type text}, {"job_level", type text}, {"contract_type", type text}, {"fte", type number}, {"birth_year", Int64.Type}, {"hire_date", type date}, {"termination_date", type date}, {"leaver_reason", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
