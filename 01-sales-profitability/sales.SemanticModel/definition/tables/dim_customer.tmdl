@@ -75,7 +75,7 @@ table dim_customer
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\dim_customer.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"customer_id", Int64.Type}, {"customer_code", type text}, {"customer_name", type text}, {"segment", type text}, {"country_code", type text}, {"country", type text}, {"city", type text}, {"first_order_date", type date}})
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"customer_id", Int64.Type}, {"customer_code", type text}, {"customer_name", type text}, {"segment", type text}, {"country_code", type text}, {"country", type text}, {"city", type text}, {"first_order_date", type date}}, "en-US")
 				in
 				    #"Changed Type"
 

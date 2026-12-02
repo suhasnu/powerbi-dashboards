@@ -168,7 +168,7 @@ table fct_sales
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\fct_sales.csv"),[Delimiter=",", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"order_line_id", Int64.Type}, {"order_id", Int64.Type}, {"line_number", Int64.Type}, {"order_date", type date}, {"customer_id", Int64.Type}, {"product_id", Int64.Type}, {"channel_id", Int64.Type}, {"quantity", Int64.Type}, {"unit_list_price", type number}, {"discount_pct", type number}, {"unit_price", type number}, {"net_revenue", type number}, {"discount_amount", type number}, {"cost_amount", type number}, {"is_returned", type logical}})
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"order_line_id", Int64.Type}, {"order_id", Int64.Type}, {"line_number", Int64.Type}, {"order_date", type date}, {"customer_id", Int64.Type}, {"product_id", Int64.Type}, {"channel_id", Int64.Type}, {"quantity", Int64.Type}, {"unit_list_price", type number}, {"discount_pct", type number}, {"unit_price", type number}, {"net_revenue", type number}, {"discount_amount", type number}, {"cost_amount", type number}, {"is_returned", type logical}}, "en-US")
 				in
 				    #"Changed Type"
 
