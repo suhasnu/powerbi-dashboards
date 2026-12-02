@@ -60,7 +60,7 @@ table _Measures
 			VAR Voluntary =
 				CALCULATE (
 					[Leavers],
-					dim_employee[leaver_reason] IN { "Kündigung Arbeitnehmer", "Aufhebungsvertrag" }
+					dim_employee[leaver_reason] IN { "Eigenkündigung", "Aufhebungsvertrag" }
 				)
 			VAR MonthsInView = COUNTROWS ( VALUES ( fct_headcount[month_start] ) )
 			RETURN
