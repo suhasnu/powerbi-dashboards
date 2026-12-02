@@ -4,5 +4,10 @@
   "displayName": "Who is leaving",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "pageBinding": {
+    "name": "e84a5d0fe674d431c6f7",
+    "type": "Default",
+    "parameters": []
+  }
 }

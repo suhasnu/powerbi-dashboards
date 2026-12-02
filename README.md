@@ -7,7 +7,7 @@ short README. One shared theme in `theme/`.
 |---|---|---|
 | 01 | [Sales and profitability](01-sales-profitability/) | Star schema, time intelligence, Pareto |
 | 02 | [Budget versus actual](02-budget-vs-actual/) | Variance, calculation groups |
-| 03 | Workforce and attrition | Cohorts, row-level security |
+| 03 | [Workforce and attrition](03-workforce-attrition/) | Snapshots, annualised rates, row level security |
 | 04 | Logistics and delivery | What-if parameters |
 
 All data is simulated by the scripts in each folder, and each README says so. Real
