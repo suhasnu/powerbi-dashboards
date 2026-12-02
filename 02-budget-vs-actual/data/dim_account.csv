@@ -1,0 +1,27 @@
+account_id,account_name,account_group,account_type,favourable_when,group_sort
+8400,Umsatzerlöse Inland,Umsatzerlöse,Revenue,higher,1
+8120,Umsatzerlöse EU,Umsatzerlöse,Revenue,higher,1
+8300,Erlöse Dienstleistungen,Umsatzerlöse,Revenue,higher,1
+6020,Gehälter,Personalkosten,Cost,lower,2
+6030,Löhne,Personalkosten,Cost,lower,2
+6110,Sozialabgaben,Personalkosten,Cost,lower,2
+6180,Weiterbildung,Personalkosten,Cost,lower,2
+3400,Rohstoffe,Materialkosten,Cost,lower,3
+3800,Hilfsstoffe,Materialkosten,Cost,lower,3
+3960,Verpackungsmaterial,Materialkosten,Cost,lower,3
+6300,Fremdleistungen,Fremdleistungen,Cost,lower,4
+6815,Beratungskosten,Fremdleistungen,Cost,lower,4
+6827,Abschluss- und Prüfungskosten,Fremdleistungen,Cost,lower,4
+6310,Miete,Raumkosten,Cost,lower,5
+6325,"Heizung, Strom, Wasser",Raumkosten,Cost,lower,5
+6335,Reinigung,Raumkosten,Cost,lower,5
+6837,EDV-Kosten,IT und Lizenzen,Cost,lower,6
+6840,Softwarelizenzen,IT und Lizenzen,Cost,lower,6
+6845,Telekommunikation,IT und Lizenzen,Cost,lower,6
+6650,Reisekosten,Reisekosten,Cost,lower,7
+6663,Bewirtungskosten,Reisekosten,Cost,lower,7
+6600,Werbekosten,Marketing,Cost,lower,8
+6610,Messekosten,Marketing,Cost,lower,8
+6400,Versicherungen,Sonstige Kosten,Cost,lower,9
+6855,Bürobedarf,Sonstige Kosten,Cost,lower,9
+6950,Sonstige betriebliche Aufwendungen,Sonstige Kosten,Cost,lower,9
