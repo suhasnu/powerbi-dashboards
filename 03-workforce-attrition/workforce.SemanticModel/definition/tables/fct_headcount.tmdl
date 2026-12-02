@@ -1,0 +1,73 @@
+table fct_headcount
+	lineageTag: 49d74e7a-d899-4813-a5fc-a9d2f4814a72
+
+	column month_start
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 8e772a4d-44ae-4351-907d-28bc681bc71c
+		summarizeBy: none
+		sourceColumn: month_start
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column employee_id
+		dataType: string
+		lineageTag: 0a647674-15b4-477a-8236-17462cce593a
+		summarizeBy: none
+		sourceColumn: employee_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fte
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3743b9a7-47e4-4223-9c6b-cc1c7c4f91fd
+		summarizeBy: none
+		sourceColumn: fte
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_joiner
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: a0ba18d5-fc5b-4d97-99d9-e3c3d63874e9
+		summarizeBy: none
+		sourceColumn: is_joiner
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_leaver
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 93a46fb8-19b2-4cba-b771-97e55016e0dd
+		summarizeBy: none
+		sourceColumn: is_leaver
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fct_headcount = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fct_headcount.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"month_start", type date}, {"employee_id", type text}, {"fte", type number}, {"is_joiner", type logical}, {"is_leaver", type logical}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

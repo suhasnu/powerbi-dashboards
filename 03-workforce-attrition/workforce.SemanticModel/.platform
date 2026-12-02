@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "workforce"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "dfb45e09-2723-4029-99f9-a3ae3dbac413"
+  }
+}
