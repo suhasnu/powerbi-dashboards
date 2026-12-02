@@ -8,7 +8,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["DataFolder","dim_date","dim_department","dim_employee","dim_security","fct_headcount"]
+annotation PBI_QueryOrder = ["DataFolder","dim_date","dim_tenure_band","dim_age_band","dim_department","dim_employee","dim_security","fct_headcount"]
 
 annotation PBI_ProTooling = ["DevMode"]
 
@@ -18,6 +18,8 @@ ref table dim_employee
 ref table dim_security
 ref table fct_headcount
 ref table _Measures
+ref table dim_tenure_band
+ref table dim_age_band
 
 ref role Abteilungsleitung
 

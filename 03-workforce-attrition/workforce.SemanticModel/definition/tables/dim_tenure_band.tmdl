@@ -1,0 +1,38 @@
+table dim_tenure_band
+	lineageTag: 8a50250d-0017-495a-8357-2ac920de36f3
+
+	column tenure_band
+		dataType: string
+		lineageTag: 5909d43c-bc9a-407d-aaa2-e279c07e1283
+		summarizeBy: none
+		sourceColumn: tenure_band
+		sortByColumn: tenure_band_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column tenure_band_sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 159c0501-a33d-4f24-936e-6439a6eed317
+		summarizeBy: none
+		sourceColumn: tenure_band_sort
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_tenure_band = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_tenure_band.csv"),[Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"tenure_band", type text}, {"tenure_band_sort", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

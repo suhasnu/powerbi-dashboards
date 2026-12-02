@@ -1,0 +1,38 @@
+table dim_age_band
+	lineageTag: 80c99573-a718-4332-97a7-4ee765e46325
+
+	column age_band
+		dataType: string
+		lineageTag: d54825ea-4016-49bf-b6b2-c60d8c557e68
+		summarizeBy: none
+		sourceColumn: age_band
+		sortByColumn: age_band_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_band_sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: aed10a71-2eb0-489e-be47-84b97cd15d65
+		summarizeBy: none
+		sourceColumn: age_band_sort
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_age_band = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_age_band.csv"),[Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"age_band", type text}, {"age_band_sort", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -85,6 +85,32 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1654.6221629171368,
+            "y": 155.87007394886379
+          },
+          "nodeIndex": "dim_age_band",
+          "nodeLineageTag": "80c99573-a718-4332-97a7-4ee765e46325",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1938.6221629171368,
+            "y": 155.87007394886379
+          },
+          "nodeIndex": "dim_tenure_band",
+          "nodeLineageTag": "8a50250d-0017-495a-8357-2ac920de36f3",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",

@@ -9,7 +9,8 @@ import pytest
 
 import generate
 
-TABLES = ["dim_date", "dim_employee", "dim_department", "dim_security", "fct_headcount"]
+TABLES = ["dim_date", "dim_tenure_band", "dim_age_band", "dim_employee", "dim_department",
+          "dim_security", "fct_headcount"]
 
 
 @pytest.fixture(scope="module")
@@ -48,6 +49,32 @@ def test_keys_resolve(t, staff, snap):
     assert set(snap["employee_id"]) <= set(staff["employee_id"])
     assert set(staff["department"]) <= set(t["dim_department"]["department"])
     assert set(snap["month_start"].dt.date) <= set(t["dim_date"]["date"])
+
+
+def test_band_keys_resolve(t, snap):
+    assert set(snap["tenure_band"]) <= set(t["dim_tenure_band"]["tenure_band"])
+    assert set(snap["age_band"]) <= set(t["dim_age_band"]["age_band"])
+    assert set(t["dim_tenure_band"]["tenure_band_sort"]) == set(range(1, len(generate.TENURE_BANDS) + 1))
+    assert set(t["dim_age_band"]["age_band_sort"]) == set(range(1, len(generate.AGE_BANDS) + 1))
+
+
+def test_bands_are_measured_at_the_snapshot_not_today(staff, snap):
+    """Tenure must grow month by month, otherwise the band is the employee's tenure now."""
+    j = snap.merge(staff[["employee_id", "hire_date"]], on="employee_id")
+    long_serving = j[j["hire_date"] < pd.Timestamp("2000-01-01")]
+    assert len(long_serving) > 0
+    assert (long_serving["tenure_band"] == "über 20 Jahre").all()
+    first_year = j[j["hire_date"] >= pd.Timestamp("2025-07-01")]
+    assert (first_year["tenure_band"] == "unter 1 Jahr").all()
+
+
+def test_people_leave_most_in_their_first_years(snap):
+    def rate(df):
+        return df["is_leaver"].sum() / df.groupby("month_start").size().mean()
+
+    early = rate(snap[snap["tenure_band"] == "unter 1 Jahr"])
+    settled = rate(snap[snap["tenure_band"] == "10 bis 20 Jahre"])
+    assert early > 2 * settled
 
 
 def test_one_row_per_employee_per_month(snap):

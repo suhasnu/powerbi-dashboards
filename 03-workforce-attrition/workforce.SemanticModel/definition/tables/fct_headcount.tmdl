@@ -1,10 +1,11 @@
 table fct_headcount
-	lineageTag: 49d74e7a-d899-4813-a5fc-a9d2f4814a72
+	lineageTag: 80354108-cd68-4e47-8aa3-36dc6e3aff82
 
 	column month_start
 		dataType: dateTime
+		isHidden
 		formatString: Short Date
-		lineageTag: 8e772a4d-44ae-4351-907d-28bc681bc71c
+		lineageTag: a2113355-9a8c-4476-b4a1-cbe61e3690db
 		summarizeBy: none
 		sourceColumn: month_start
 
@@ -16,7 +17,8 @@ table fct_headcount
 
 	column employee_id
 		dataType: string
-		lineageTag: 0a647674-15b4-477a-8236-17462cce593a
+		isHidden
+		lineageTag: 1eb7efda-7112-403e-9d7e-95d70ad97b77
 		summarizeBy: none
 		sourceColumn: employee_id
 
@@ -26,8 +28,9 @@ table fct_headcount
 
 	column fte
 		dataType: double
+		isHidden
 		formatString: 0.0
-		lineageTag: 3743b9a7-47e4-4223-9c6b-cc1c7c4f91fd
+		lineageTag: a60b4c81-50cf-4632-886a-153a56cd9191
 		summarizeBy: none
 		sourceColumn: fte
 
@@ -37,8 +40,9 @@ table fct_headcount
 
 	column is_joiner
 		dataType: boolean
+		isHidden
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: a0ba18d5-fc5b-4d97-99d9-e3c3d63874e9
+		lineageTag: e7631ccf-6406-4786-b99f-410d59012b1c
 		summarizeBy: none
 		sourceColumn: is_joiner
 
@@ -48,10 +52,33 @@ table fct_headcount
 
 	column is_leaver
 		dataType: boolean
+		isHidden
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: 93a46fb8-19b2-4cba-b771-97e55016e0dd
+		lineageTag: 9a9e3a63-7fa8-4af0-95b4-309ac0f67dba
 		summarizeBy: none
 		sourceColumn: is_leaver
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column tenure_band
+		dataType: string
+		isHidden
+		lineageTag: 152fdab7-dc86-4727-9c6a-35f803b2367b
+		summarizeBy: none
+		sourceColumn: tenure_band
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_band
+		dataType: string
+		isHidden
+		lineageTag: 0f452de6-9b67-4f41-a386-b6f5ee47b52b
+		summarizeBy: none
+		sourceColumn: age_band
 
 		changedProperty = IsHidden
 
@@ -61,9 +88,9 @@ table fct_headcount
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents(DataFolder & "\fct_headcount.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Source = Csv.Document(File.Contents(DataFolder & "\fct_headcount.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"month_start", type date}, {"employee_id", type text}, {"fte", type number}, {"is_joiner", type logical}, {"is_leaver", type logical}}, "en-US")
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"month_start", type date}, {"employee_id", type text}, {"tenure_band", type text}, {"age_band", type text}, {"fte", type number}, {"is_joiner", type logical}, {"is_leaver", type logical}}, "en-US")
 				in
 				    #"Changed Type"
 
