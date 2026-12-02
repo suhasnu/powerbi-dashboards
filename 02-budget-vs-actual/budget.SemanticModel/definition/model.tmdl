@@ -1,6 +1,7 @@
 model Model
 	culture: de-DE
 	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
 	sourceQueryCulture: de-DE
 	dataAccessOptions
 		legacyRedirects
@@ -12,9 +13,12 @@ annotation PBI_QueryOrder = ["DataFolder","dim_account","dim_cost_center","dim_d
 
 annotation PBI_ProTooling = ["DevMode"]
 
+annotation __TEdtr = 1
+
 ref table dim_account
 ref table dim_cost_center
 ref table dim_date
 ref table fct_postings
 ref table _Measures
+ref table Scenario
 

@@ -1,0 +1,45 @@
+/// Pick a scenario, or the variance between two, for whichever measure is in the visual.
+table Scenario
+	lineageTag: a155f302-a7cd-4afe-8a30-bde1d8ddf289
+
+	calculationGroup
+
+		calculationItem Actual = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Actual" )
+
+		calculationItem Budget = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Budget" )
+
+		calculationItem Forecast = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Forecast" )
+
+		calculationItem Variance =
+				VAR Act = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Actual" )
+				VAR Bud = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Budget" )
+				RETURN IF ( NOT ISBLANK ( Bud ), Act - Bud )
+
+		calculationItem 'Variance %' =
+				VAR Act = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Actual" )
+				VAR Bud = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Budget" )
+				RETURN DIVIDE ( Act - Bud, Bud )
+
+			formatStringDefinition = "0.0%"
+
+		calculationItem 'Variance (fav.)' =
+				VAR ActRev = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Actual", dim_account[account_type] = "Revenue" )
+				VAR BudRev = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Budget", dim_account[account_type] = "Revenue" )
+				VAR ActCost = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Actual", dim_account[account_type] = "Cost" )
+				VAR BudCost = CALCULATE ( SELECTEDMEASURE (), fct_postings[scenario] = "Budget", dim_account[account_type] = "Cost" )
+				VAR Rev = IF ( NOT ISBLANK ( BudRev ), ActRev - BudRev )
+				VAR Cost = IF ( NOT ISBLANK ( BudCost ), ActCost - BudCost )
+				RETURN IF ( NOT ( ISBLANK ( Rev ) && ISBLANK ( Cost ) ), Rev - Cost )
+
+	column Scenario
+		dataType: string
+		lineageTag: 97fa7e50-c139-459c-a3c5-d5362554f6f3
+		sourceColumn: Name
+		sortByColumn: Ordinal
+
+	column Ordinal
+		dataType: int64
+		isHidden
+		lineageTag: 96bdb99d-061b-4a6a-8679-2445fb920071
+		sourceColumn: Ordinal
+

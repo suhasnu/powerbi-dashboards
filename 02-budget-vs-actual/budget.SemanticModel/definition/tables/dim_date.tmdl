@@ -107,7 +107,7 @@ table dim_date
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\dim_date.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"quarter_label", type text}, {"month", Int64.Type}, {"month_label", type text}, {"year_month", type text}, {"month_start", type date}, {"day_of_month", Int64.Type}, {"is_weekend", type logical}})
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"quarter_label", type text}, {"month", Int64.Type}, {"month_label", type text}, {"year_month", type text}, {"month_start", type date}, {"day_of_month", Int64.Type}, {"is_weekend", type logical}}, "en-US")
 				in
 				    #"Changed Type"
 
