@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "Dashboards_Green7066004696465893.json",
+      "name": "Dashboards_Violet5820147739106284.json",
       "reportVersionAtImport": {
         "visual": "2.5.0",
         "report": "3.1.0",
@@ -65,8 +65,8 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "Dashboards_Green7066004696465893.json",
-          "path": "Dashboards_Green7066004696465893.json",
+          "name": "Dashboards_Violet5820147739106284.json",
+          "path": "Dashboards_Violet5820147739106284.json",
           "type": "CustomTheme"
         }
       ]
