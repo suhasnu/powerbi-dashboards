@@ -1,0 +1,94 @@
+table dim_cost_center
+	lineageTag: 16ebf1ae-d82c-4937-ab6d-a1aea72de434
+
+	column cost_center_id
+		dataType: string
+		lineageTag: 716340a4-e81c-4e33-8edc-e9e74b1aff9a
+		summarizeBy: none
+		sourceColumn: cost_center_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column cost_center_name
+		dataType: string
+		lineageTag: 62cb0e90-8a20-4750-9637-fbdc0282677e
+		summarizeBy: none
+		sourceColumn: cost_center_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column division_code
+		dataType: string
+		isHidden
+		lineageTag: 9a9c4558-681c-4f21-94c3-9b9511ca1f81
+		summarizeBy: none
+		sourceColumn: division_code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column division
+		dataType: string
+		lineageTag: 67b69232-a8f5-4800-a6c3-302ea31a8d4c
+		summarizeBy: none
+		sourceColumn: division
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsible
+		dataType: string
+		lineageTag: d1d168fd-f99b-4e6a-a933-c3beb3eda7df
+		summarizeBy: none
+		sourceColumn: responsible
+
+		annotation SummarizationSetBy = Automatic
+
+	column size
+		dataType: double
+		isHidden
+		formatString: 0.000
+		lineageTag: 487a2724-75d2-4fee-b020-190594b45cb7
+		summarizeBy: none
+		sourceColumn: size
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column opened_on
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 8967fc13-c2c0-4ffc-9fa0-5ee468b57984
+		summarizeBy: none
+		sourceColumn: opened_on
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column closed_on
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 150500ff-e446-4f38-b850-63c5cf7e0dd2
+		summarizeBy: none
+		sourceColumn: closed_on
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_cost_center = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_cost_center.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"cost_center_id", type text}, {"cost_center_name", type text}, {"division_code", type text}, {"division", type text}, {"responsible", type text}, {"size", type number}, {"opened_on", type date}, {"closed_on", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

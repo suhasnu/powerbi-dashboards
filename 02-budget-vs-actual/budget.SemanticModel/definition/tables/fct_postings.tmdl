@@ -1,0 +1,86 @@
+table fct_postings
+	lineageTag: f04f2a26-4ddd-49af-a40f-89933f78c5e9
+
+	column document_no
+		dataType: string
+		lineageTag: 36605b15-6aff-4a43-aaca-2435e6f03cd0
+		summarizeBy: none
+		sourceColumn: document_no
+
+		annotation SummarizationSetBy = Automatic
+
+	column posting_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 1b7d098a-511c-4d61-ab63-76792a3f68b5
+		summarizeBy: none
+		sourceColumn: posting_date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column scenario
+		dataType: string
+		lineageTag: 9af1a14d-a785-420c-bcc5-18214e3c3590
+		summarizeBy: none
+		sourceColumn: scenario
+
+		annotation SummarizationSetBy = Automatic
+
+	column posting_type
+		dataType: string
+		lineageTag: c331fe2e-2dbb-480e-bf5b-212a5b166ce8
+		summarizeBy: none
+		sourceColumn: posting_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column cost_center_id
+		dataType: string
+		isHidden
+		lineageTag: ee2db18e-bad3-4a1b-9874-da79ce8951f6
+		summarizeBy: none
+		sourceColumn: cost_center_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_id
+		dataType: string
+		isHidden
+		lineageTag: 772cbeba-63d7-4073-81e8-8e07e42dfd4c
+		summarizeBy: none
+		sourceColumn: account_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 8c1d303d-85af-4b67-b840-a77d514f54c6
+		summarizeBy: sum
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fct_postings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fct_postings.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"document_no", type text}, {"posting_date", type date}, {"scenario", type text}, {"posting_type", type text}, {"cost_center_id", type text}, {"account_id", type text}, {"amount", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

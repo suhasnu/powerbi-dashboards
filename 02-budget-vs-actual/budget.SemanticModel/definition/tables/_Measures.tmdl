@@ -1,0 +1,36 @@
+table _Measures
+	lineageTag: 887be0ef-29ee-4c19-944a-e65ab7306379
+
+	measure Amount = SUM ( fct_postings[amount] )
+		formatString: #,##0
+		isHidden
+		lineageTag: 4dbd0565-2b32-4852-9edb-5259195acdec
+
+		changedProperty = IsHidden
+
+	measure Actual = CALCULATE ( [Amount], fct_postings[scenario] = "Actual" )
+		formatString: #,##0
+		lineageTag: cef6053f-2ba6-4ea1-94c9-6259e7865611
+
+	measure 'Posting Count' = CALCULATE ( COUNTROWS ( fct_postings ), fct_postings[scenario] = "Actual" )
+		formatString: #,##0
+		lineageTag: 2a545cb6-10cf-4374-92f7-0a5ca069a65f
+
+	column dummy
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4f097d41-d641-4733-b9ca-6042f79f562e
+		summarizeBy: none
+		sourceColumn: [dummy]
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "dummy", 1 )
+
+	annotation PBI_Id = 50d92ce9b75046b3
+
