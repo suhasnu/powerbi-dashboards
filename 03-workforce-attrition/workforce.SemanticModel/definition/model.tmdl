@@ -23,3 +23,5 @@ ref table dim_age_band
 
 ref role Abteilungsleitung
 
+ref cultureInfo de-DE
+

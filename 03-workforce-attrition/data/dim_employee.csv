@@ -3,20 +3,20 @@ E00001,Andreas Köhler,Entwicklung,Erfurt,Bereichsleitung,Vollzeit,1.0,1971,2014
 E00002,Jan Schulz,Finanzen,Fulda,Senior,Vollzeit,1.0,1981,2019-05-05,,
 E00003,Jan Nowak,Entwicklung,Kassel,Professional,Teilzeit,0.6,1977,2013-09-18,,
 E00004,Sarah Horvath,Produktion,Fulda,Senior,Vollzeit,1.0,1961,2009-06-20,2025-06-30,Ruhestand
-E00005,Katharina Lehmann,Produktion,Fulda,Professional,Vollzeit,1.0,1998,2022-03-03,2023-08-31,Kündigung Arbeitnehmer
+E00005,Katharina Lehmann,Produktion,Fulda,Professional,Vollzeit,1.0,1998,2022-03-03,2023-08-31,Eigenkündigung
 E00006,Markus Schäfer,Logistik,Kassel,Senior,Teilzeit,0.6,1982,2018-02-18,,
 E00007,Lena Köhler,Produktion,Fulda,Senior,Teilzeit,0.6,1979,2005-06-09,,
 E00008,Jonas Köhler,Produktion,Fulda,Professional,Vollzeit,1.0,2002,2021-08-11,,
 E00009,Lena Wolf,Logistik,Fulda,Professional,Vollzeit,1.0,1968,2002-11-25,,
 E00010,Nele Köhler,Produktion,Fulda,Senior,Vollzeit,1.0,1982,2014-12-08,,
 E00011,Melanie Neumann,Produktion,Kassel,Einstieg,Vollzeit,1.0,1990,2009-03-02,,
-E00012,Melanie Krause,Entwicklung,Fulda,Professional,Vollzeit,1.0,1993,2019-09-24,2024-05-31,Kündigung Arbeitnehmer
-E00013,Thomas Horvath,Personal,Fulda,Senior,Befristet,1.0,1989,2022-09-27,2024-05-31,Kündigung Arbeitnehmer
+E00012,Melanie Krause,Entwicklung,Fulda,Professional,Vollzeit,1.0,1993,2019-09-24,2024-05-31,Eigenkündigung
+E00013,Thomas Horvath,Personal,Fulda,Senior,Befristet,1.0,1989,2022-09-27,2024-05-31,Eigenkündigung
 E00014,Melanie Becker,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1958,2001-11-03,2023-02-28,Ruhestand
 E00015,Tim Krause,IT,Fulda,Senior,Teilzeit,0.6,1983,2019-08-14,,
 E00016,Sebastian Meyer,Logistik,Fulda,Professional,Vollzeit,1.0,1974,2008-09-04,,
 E00017,Lena Müller,Finanzen,Fulda,Professional,Vollzeit,1.0,1980,2013-06-13,,
-E00018,Felix Lange,Produktion,Erfurt,Professional,Vollzeit,1.0,1983,2014-02-10,2025-02-28,Kündigung Arbeitnehmer
+E00018,Felix Lange,Produktion,Erfurt,Professional,Vollzeit,1.0,1983,2014-02-10,2025-02-28,Eigenkündigung
 E00019,Anna Kowalski,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1989,2021-02-25,,
 E00020,Mehmet Köhler,Entwicklung,Fulda,Professional,Vollzeit,1.0,1971,2011-02-02,,
 E00021,Marie Herrmann,Produktion,Fulda,Professional,Vollzeit,1.0,1994,2018-04-21,,
@@ -24,8 +24,8 @@ E00022,Tobias Schmidt,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1980,2021-10-06,,
 E00023,Julia Lehmann,Finanzen,Erfurt,Professional,Vollzeit,1.0,1988,2018-01-15,,
 E00024,Mia Walter,Produktion,Kassel,Einstieg,Befristet,1.0,1986,2022-09-07,2024-07-31,Befristung ausgelaufen
 E00025,Julia Horvath,Finanzen,Kassel,Professional,Vollzeit,1.0,1989,2022-08-07,,
-E00026,Tim Werner,Produktion,Fulda,Senior,Vollzeit,1.0,1999,2022-04-24,2023-01-31,Kündigung Arbeitnehmer
-E00027,Jan Weber,IT,Fulda,Senior,Teilzeit,0.6,1980,2015-07-15,2025-06-30,Kündigung Arbeitnehmer
+E00026,Tim Werner,Produktion,Fulda,Senior,Vollzeit,1.0,1999,2022-04-24,2023-01-31,Eigenkündigung
+E00027,Jan Weber,IT,Fulda,Senior,Teilzeit,0.6,1980,2015-07-15,2025-06-30,Eigenkündigung
 E00028,Elena Popescu,Qualitätssicherung,Fulda,Teamleitung,Vollzeit,1.0,1973,2010-05-23,,
 E00029,Felix Schmitt,Produktion,Kassel,Professional,Vollzeit,1.0,1973,2017-09-26,,
 E00030,Max Herrmann,IT,Fulda,Einstieg,Vollzeit,1.0,1987,2009-01-05,,
@@ -34,8 +34,8 @@ E00032,Sandra Schneider,Produktion,Fulda,Senior,Teilzeit,0.6,1965,2017-01-01,,
 E00033,Hannah Schäfer,Logistik,Kassel,Teamleitung,Vollzeit,1.0,1963,2004-08-11,,
 E00034,Nele Lehmann,Produktion,Fulda,Einstieg,Vollzeit,1.0,1992,2021-03-22,,
 E00035,Laura Hoffmann,Finanzen,Kassel,Einstieg,Teilzeit,0.6,1994,2019-12-18,,
-E00036,Emma Schmidt,Logistik,Fulda,Einstieg,Vollzeit,1.0,1971,2004-04-20,2025-01-31,Kündigung Arbeitnehmer
-E00037,Florian Köhler,Finanzen,Erfurt,Einstieg,Werkstudent,0.5,1995,2017-01-01,2024-04-30,Kündigung Arbeitnehmer
+E00036,Emma Schmidt,Logistik,Fulda,Einstieg,Vollzeit,1.0,1971,2004-04-20,2025-01-31,Eigenkündigung
+E00037,Florian Köhler,Finanzen,Erfurt,Einstieg,Werkstudent,0.5,1995,2017-01-01,2024-04-30,Eigenkündigung
 E00038,Claudia Klein,Vertrieb,Fulda,Senior,Vollzeit,1.0,1989,2009-01-18,,
 E00039,Nele Richter,Qualitätssicherung,Fulda,Einstieg,Vollzeit,1.0,1986,2004-12-06,,
 E00040,Thomas Bauer,Produktion,Kassel,Teamleitung,Befristet,1.0,1972,2020-12-28,2023-07-31,Befristung ausgelaufen
@@ -44,10 +44,10 @@ E00042,Florian Fischer,Produktion,Erfurt,Einstieg,Vollzeit,1.0,1985,2022-03-05,,
 E00043,Ayse Popescu,IT,Kassel,Senior,Vollzeit,1.0,1976,2007-06-22,,
 E00044,Marie Neumann,Vertrieb,Fulda,Professional,Vollzeit,1.0,1980,2013-05-28,,
 E00045,Claudia Weber,Vertrieb,Erfurt,Teamleitung,Vollzeit,1.0,1973,2015-09-12,,
-E00046,Michael Maier,Entwicklung,Fulda,Professional,Vollzeit,1.0,1986,2016-02-07,2023-01-31,Kündigung Arbeitnehmer
+E00046,Michael Maier,Entwicklung,Fulda,Professional,Vollzeit,1.0,1986,2016-02-07,2023-01-31,Eigenkündigung
 E00047,Nadine Klein,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1989,2021-04-12,2024-09-30,Aufhebungsvertrag
-E00048,Anna Schulze,IT,Kassel,Professional,Vollzeit,1.0,1975,2012-03-17,2025-07-31,Kündigung Arbeitnehmer
-E00049,Tobias Müller,Entwicklung,Kassel,Professional,Vollzeit,1.0,1977,2003-02-15,2023-01-31,Kündigung Arbeitnehmer
+E00048,Anna Schulze,IT,Kassel,Professional,Vollzeit,1.0,1975,2012-03-17,2025-07-31,Eigenkündigung
+E00049,Tobias Müller,Entwicklung,Kassel,Professional,Vollzeit,1.0,1977,2003-02-15,2023-01-31,Eigenkündigung
 E00050,Nadine Köhler,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1986,2018-04-14,,
 E00051,Hannah Meier,Produktion,Erfurt,Einstieg,Werkstudent,0.5,1999,2021-07-02,2023-01-31,Befristung ausgelaufen
 E00052,Anna Kowalski,Produktion,Fulda,Senior,Vollzeit,1.0,1979,2019-08-26,,
@@ -55,51 +55,51 @@ E00053,Lena Yilmaz,Produktion,Fulda,Senior,Vollzeit,1.0,1982,2008-11-11,,
 E00054,Leon Weber,Entwicklung,Erfurt,Senior,Vollzeit,1.0,1982,2017-07-15,,
 E00055,Anna Schäfer,IT,Kassel,Senior,Vollzeit,1.0,1985,2015-03-09,,
 E00056,Marie Schmid,Produktion,Fulda,Einstieg,Vollzeit,1.0,1969,1994-12-16,,
-E00057,Sandra Lange,Personal,Fulda,Senior,Vollzeit,1.0,1988,2022-04-22,2023-03-31,Kündigung Arbeitgeber
+E00057,Sandra Lange,Personal,Fulda,Senior,Vollzeit,1.0,1988,2022-04-22,2023-03-31,Arbeitgeberkündigung
 E00058,Hannah Meyer,Vertrieb,Fulda,Professional,Vollzeit,1.0,1975,2011-09-05,,
-E00059,Daniel Schröder,Produktion,Fulda,Professional,Vollzeit,1.0,1986,2021-06-07,2023-12-31,Kündigung Arbeitnehmer
+E00059,Daniel Schröder,Produktion,Fulda,Professional,Vollzeit,1.0,1986,2021-06-07,2023-12-31,Eigenkündigung
 E00060,Ayse Schmidt,Logistik,Fulda,Professional,Vollzeit,1.0,1985,2007-03-09,,
 E00061,Florian Meier,Vertrieb,Fulda,Senior,Vollzeit,1.0,1989,2022-02-04,,
 E00062,Michael Schulze,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1982,2012-01-19,,
 E00063,Sarah Braun,Vertrieb,Fulda,Professional,Teilzeit,0.6,1978,2002-12-09,,
-E00064,Nadine Koch,Produktion,Erfurt,Professional,Vollzeit,1.0,1995,2022-12-03,2024-03-31,Kündigung Arbeitnehmer
+E00064,Nadine Koch,Produktion,Erfurt,Professional,Vollzeit,1.0,1995,2022-12-03,2024-03-31,Eigenkündigung
 E00065,Sebastian Weber,IT,Kassel,Einstieg,Vollzeit,1.0,1987,2009-05-09,,
 E00066,Thomas Klein,Entwicklung,Erfurt,Senior,Vollzeit,1.0,1989,2015-10-06,,
-E00067,Ayse Dimitrov,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1976,2007-08-10,2023-04-30,Kündigung Arbeitnehmer
+E00067,Ayse Dimitrov,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1976,2007-08-10,2023-04-30,Eigenkündigung
 E00068,Petra Maier,Produktion,Kassel,Professional,Vollzeit,1.0,1975,2013-03-20,,
 E00069,Sophie Koch,Produktion,Fulda,Einstieg,Befristet,1.0,1999,2017-07-20,2023-01-31,Befristung ausgelaufen
-E00070,Katharina Meier,Produktion,Fulda,Senior,Vollzeit,1.0,1980,2016-07-26,2023-11-30,Kündigung Arbeitnehmer
+E00070,Katharina Meier,Produktion,Fulda,Senior,Vollzeit,1.0,1980,2016-07-26,2023-11-30,Eigenkündigung
 E00071,Julia Braun,Logistik,Fulda,Professional,Vollzeit,1.0,1977,2008-02-12,,
 E00072,Florian Braun,Finanzen,Fulda,Senior,Vollzeit,1.0,1964,1992-10-03,,
-E00073,Tim Becker,Finanzen,Fulda,Einstieg,Vollzeit,1.0,1991,2022-07-01,2023-06-30,Kündigung Arbeitnehmer
+E00073,Tim Becker,Finanzen,Fulda,Einstieg,Vollzeit,1.0,1991,2022-07-01,2023-06-30,Eigenkündigung
 E00074,Felix Schmid,Logistik,Fulda,Einstieg,Vollzeit,1.0,1983,2011-01-01,,
 E00075,Lena Horvath,Qualitätssicherung,Kassel,Teamleitung,Teilzeit,0.6,1993,2017-01-01,,
 E00076,Lisa Horvath,Entwicklung,Fulda,Professional,Vollzeit,1.0,1984,2014-07-05,,
 E00077,Nele Köhler,Entwicklung,Kassel,Einstieg,Vollzeit,1.0,1987,2005-04-05,,
-E00078,Paul Lange,Personal,Fulda,Senior,Vollzeit,1.0,1970,2013-05-05,2023-02-28,Kündigung Arbeitnehmer
+E00078,Paul Lange,Personal,Fulda,Senior,Vollzeit,1.0,1970,2013-05-05,2023-02-28,Eigenkündigung
 E00079,Ayse Lehmann,Produktion,Kassel,Einstieg,Vollzeit,1.0,1983,2003-03-20,,
 E00080,Emma Krause,Entwicklung,Kassel,Einstieg,Teilzeit,0.6,1981,2003-11-17,,
-E00081,Johanna Lehmann,Entwicklung,Fulda,Professional,Vollzeit,1.0,1979,2006-10-11,2025-02-28,Kündigung Arbeitnehmer
-E00082,Leon Schäfer,IT,Fulda,Professional,Vollzeit,1.0,1991,2018-02-03,2023-10-31,Kündigung Arbeitnehmer
+E00081,Johanna Lehmann,Entwicklung,Fulda,Professional,Vollzeit,1.0,1979,2006-10-11,2025-02-28,Eigenkündigung
+E00082,Leon Schäfer,IT,Fulda,Professional,Vollzeit,1.0,1991,2018-02-03,2023-10-31,Eigenkündigung
 E00083,Christina Koch,Logistik,Fulda,Senior,Teilzeit,0.6,1967,2014-10-18,,
 E00084,Simon Kowalski,Personal,Kassel,Professional,Teilzeit,0.6,1992,2022-04-20,,
 E00085,Elena Meier,Produktion,Fulda,Einstieg,Vollzeit,1.0,2000,2021-10-15,2024-08-31,Aufhebungsvertrag
 E00086,Sarah Schulz,Entwicklung,Erfurt,Professional,Vollzeit,1.0,1993,2022-01-21,,
 E00087,Stefan Hoffmann,Entwicklung,Fulda,Professional,Vollzeit,1.0,1987,2012-11-03,,
 E00088,Daniel Schröder,Produktion,Erfurt,Senior,Vollzeit,1.0,1988,2022-05-28,,
-E00089,Lisa Meier,IT,Erfurt,Professional,Vollzeit,1.0,1982,2020-04-17,2023-10-31,Kündigung Arbeitnehmer
+E00089,Lisa Meier,IT,Erfurt,Professional,Vollzeit,1.0,1982,2020-04-17,2023-10-31,Eigenkündigung
 E00090,Lena Schmidt,Produktion,Fulda,Einstieg,Werkstudent,0.5,1983,2004-10-20,2023-01-31,Befristung ausgelaufen
 E00091,Daniel Klein,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,2002,2022-10-24,,
 E00092,Lena Weber,Logistik,Fulda,Professional,Vollzeit,1.0,1988,2017-02-08,,
 E00093,Marie Walter,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1980,2007-02-01,,
-E00094,Laura Popescu,Qualitätssicherung,Fulda,Einstieg,Vollzeit,1.0,1994,2022-06-22,2025-02-28,Kündigung Arbeitnehmer
+E00094,Laura Popescu,Qualitätssicherung,Fulda,Einstieg,Vollzeit,1.0,1994,2022-06-22,2025-02-28,Eigenkündigung
 E00095,Jonas Müller,Produktion,Kassel,Einstieg,Vollzeit,1.0,1987,2015-08-26,,
 E00096,Melanie Yilmaz,Vertrieb,Fulda,Professional,Vollzeit,1.0,1999,2022-08-12,,
 E00097,Laura Kowalski,Produktion,Kassel,Senior,Teilzeit,0.6,1987,2022-03-28,,
 E00098,Emma Schmitt,Logistik,Erfurt,Professional,Teilzeit,0.6,1987,2020-05-11,,
-E00099,Melanie Wagner,Produktion,Fulda,Professional,Vollzeit,1.0,1991,2021-04-02,2024-07-31,Kündigung Arbeitgeber
+E00099,Melanie Wagner,Produktion,Fulda,Professional,Vollzeit,1.0,1991,2021-04-02,2024-07-31,Arbeitgeberkündigung
 E00100,Claudia Meyer,Logistik,Kassel,Professional,Befristet,1.0,1966,1995-03-26,,
-E00101,Florian Schmitt,Personal,Fulda,Einstieg,Vollzeit,1.0,1967,2004-03-22,2025-08-31,Kündigung Arbeitnehmer
+E00101,Florian Schmitt,Personal,Fulda,Einstieg,Vollzeit,1.0,1967,2004-03-22,2025-08-31,Eigenkündigung
 E00102,Jan Schmitt,Vertrieb,Kassel,Professional,Vollzeit,1.0,1988,2013-08-03,,
 E00103,Petra Hoffmann,Produktion,Erfurt,Einstieg,Vollzeit,1.0,1990,2022-04-15,,
 E00104,Andreas Dimitrov,Entwicklung,Fulda,Professional,Teilzeit,0.6,1986,2014-08-03,,
@@ -107,7 +107,7 @@ E00105,Thomas Nowak,IT,Fulda,Professional,Vollzeit,1.0,1992,2017-03-13,,
 E00106,Niklas Neumann,Personal,Fulda,Einstieg,Vollzeit,1.0,2001,2020-09-15,2023-02-28,Aufhebungsvertrag
 E00107,Mehmet Lange,Vertrieb,Fulda,Senior,Teilzeit,0.6,1969,2006-10-19,,
 E00108,Marie Müller,IT,Erfurt,Einstieg,Vollzeit,1.0,1978,2015-06-06,,
-E00109,Florian Schmitt,Finanzen,Kassel,Professional,Vollzeit,1.0,1958,2006-10-03,2023-06-30,Kündigung Arbeitnehmer
+E00109,Florian Schmitt,Finanzen,Kassel,Professional,Vollzeit,1.0,1958,2006-10-03,2023-06-30,Eigenkündigung
 E00110,Thomas Weber,Qualitätssicherung,Erfurt,Professional,Vollzeit,1.0,1989,2020-10-19,,
 E00111,Florian Nowak,Personal,Fulda,Einstieg,Vollzeit,1.0,1996,2022-08-10,,
 E00112,Anna Braun,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1994,2022-10-10,,
@@ -122,7 +122,7 @@ E00120,Petra Horvath,Produktion,Fulda,Einstieg,Werkstudent,0.5,1994,2019-10-08,2
 E00121,Anna Bauer,Produktion,Fulda,Einstieg,Vollzeit,1.0,1993,2020-11-28,,
 E00122,Michael Maier,Vertrieb,Fulda,Bereichsleitung,Vollzeit,1.0,1954,1998-08-08,2023-04-30,Ruhestand
 E00123,Christina Krause,Logistik,Erfurt,Professional,Vollzeit,1.0,1995,2021-03-24,,
-E00124,Katharina Dimitrov,Finanzen,Fulda,Professional,Vollzeit,1.0,1975,2004-02-23,2024-05-31,Kündigung Arbeitgeber
+E00124,Katharina Dimitrov,Finanzen,Fulda,Professional,Vollzeit,1.0,1975,2004-02-23,2024-05-31,Arbeitgeberkündigung
 E00125,Hannah Popescu,Produktion,Fulda,Professional,Vollzeit,1.0,1992,2022-11-02,,
 E00126,Tobias Richter,Entwicklung,Fulda,Professional,Vollzeit,1.0,1980,2012-06-22,,
 E00127,Thomas Lehmann,Produktion,Erfurt,Teamleitung,Vollzeit,1.0,1985,2021-12-25,,
@@ -131,10 +131,10 @@ E00129,Petra Fischer,Logistik,Kassel,Professional,Vollzeit,1.0,1972,2001-03-27,,
 E00130,Mehmet Yilmaz,Produktion,Kassel,Einstieg,Vollzeit,1.0,1986,2009-08-17,,
 E00131,Ayse Kowalski,Produktion,Fulda,Professional,Vollzeit,1.0,1989,2020-10-22,,
 E00132,Mia Bauer,Personal,Kassel,Einstieg,Vollzeit,1.0,1994,2020-10-09,,
-E00133,Niklas Schröder,Produktion,Kassel,Teamleitung,Vollzeit,1.0,1961,2005-08-01,2024-04-30,Kündigung Arbeitnehmer
-E00134,Michael Hoffmann,Vertrieb,Fulda,Professional,Vollzeit,1.0,1978,2002-04-06,2024-04-30,Kündigung Arbeitnehmer
+E00133,Niklas Schröder,Produktion,Kassel,Teamleitung,Vollzeit,1.0,1961,2005-08-01,2024-04-30,Eigenkündigung
+E00134,Michael Hoffmann,Vertrieb,Fulda,Professional,Vollzeit,1.0,1978,2002-04-06,2024-04-30,Eigenkündigung
 E00135,Emma Braun,Personal,Kassel,Senior,Teilzeit,0.6,1967,2003-03-16,,
-E00136,Lena Schulz,Produktion,Kassel,Professional,Vollzeit,1.0,1994,2022-01-19,2024-06-30,Kündigung Arbeitgeber
+E00136,Lena Schulz,Produktion,Kassel,Professional,Vollzeit,1.0,1994,2022-01-19,2024-06-30,Arbeitgeberkündigung
 E00137,Laura Meyer,Produktion,Fulda,Senior,Vollzeit,1.0,1955,1999-01-28,2023-05-31,Ruhestand
 E00138,David Krause,Personal,Fulda,Einstieg,Vollzeit,1.0,1980,2014-10-21,,
 E00139,Paul Lehmann,Produktion,Fulda,Professional,Teilzeit,0.6,1966,1996-12-15,,
@@ -142,14 +142,14 @@ E00140,Michael Meier,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1981,20
 E00141,Tim Neumann,Entwicklung,Fulda,Einstieg,Werkstudent,0.5,1973,1998-06-02,,
 E00142,Mehmet Wolf,Logistik,Kassel,Senior,Teilzeit,0.6,1992,2022-06-17,,
 E00143,Ayse Fischer,Vertrieb,Erfurt,Einstieg,Befristet,1.0,1992,2018-02-10,,
-E00144,Emma Schmidt,Produktion,Fulda,Professional,Vollzeit,1.0,1993,2021-01-03,2024-08-31,Kündigung Arbeitgeber
+E00144,Emma Schmidt,Produktion,Fulda,Professional,Vollzeit,1.0,1993,2021-01-03,2024-08-31,Arbeitgeberkündigung
 E00145,Marie Walter,Produktion,Fulda,Senior,Teilzeit,0.6,1961,1994-08-09,,
 E00146,Andreas Neumann,Produktion,Kassel,Professional,Teilzeit,0.6,1988,2017-08-02,,
 E00147,Felix Wagner,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1998,2022-04-19,,
-E00148,Sophie Nowak,Produktion,Kassel,Professional,Vollzeit,1.0,1975,2005-09-18,2023-07-31,Kündigung Arbeitnehmer
+E00148,Sophie Nowak,Produktion,Kassel,Professional,Vollzeit,1.0,1975,2005-09-18,2023-07-31,Eigenkündigung
 E00149,Anna Lange,Produktion,Fulda,Professional,Vollzeit,1.0,1997,2017-01-01,,
 E00150,Daniel Hoffmann,Produktion,Fulda,Professional,Vollzeit,1.0,1971,1989-10-19,,
-E00151,Felix Koch,Vertrieb,Erfurt,Professional,Vollzeit,1.0,1989,2021-01-21,2023-04-30,Kündigung Arbeitnehmer
+E00151,Felix Koch,Vertrieb,Erfurt,Professional,Vollzeit,1.0,1989,2021-01-21,2023-04-30,Eigenkündigung
 E00152,Claudia Wagner,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1972,2012-08-08,,
 E00153,Marie Becker,Finanzen,Fulda,Einstieg,Vollzeit,1.0,1958,1996-04-12,2024-12-31,Ruhestand
 E00154,Christina Yilmaz,Produktion,Fulda,Einstieg,Vollzeit,1.0,1971,1996-08-10,,
@@ -162,33 +162,33 @@ E00160,Max Neumann,Finanzen,Kassel,Professional,Befristet,1.0,2002,2022-03-13,20
 E00161,Tobias Fischer,Vertrieb,Kassel,Professional,Vollzeit,1.0,1983,2012-07-28,,
 E00162,Tobias Walter,Produktion,Fulda,Senior,Vollzeit,1.0,1984,2018-06-01,2023-01-31,Aufhebungsvertrag
 E00163,Ayse Schmitt,Produktion,Kassel,Professional,Befristet,1.0,1971,2002-06-14,,
-E00164,Laura Braun,Vertrieb,Kassel,Senior,Vollzeit,1.0,2000,2022-11-21,2024-03-31,Kündigung Arbeitnehmer
+E00164,Laura Braun,Vertrieb,Kassel,Senior,Vollzeit,1.0,2000,2022-11-21,2024-03-31,Eigenkündigung
 E00165,Mia Schäfer,Logistik,Erfurt,Professional,Teilzeit,0.6,1988,2022-12-03,,
 E00166,Claudia Yilmaz,Vertrieb,Fulda,Einstieg,Werkstudent,0.5,1991,2011-01-01,2024-08-31,Befristung ausgelaufen
 E00167,Laura Lange,Logistik,Erfurt,Senior,Vollzeit,1.0,1974,2014-05-22,,
 E00168,Paul Walter,Logistik,Fulda,Einstieg,Vollzeit,1.0,1982,2013-12-23,,
-E00169,Florian Wagner,Produktion,Erfurt,Professional,Vollzeit,1.0,1983,2019-11-14,2024-09-30,Kündigung Arbeitgeber
+E00169,Florian Wagner,Produktion,Erfurt,Professional,Vollzeit,1.0,1983,2019-11-14,2024-09-30,Arbeitgeberkündigung
 E00170,Jan Meyer,Produktion,Fulda,Professional,Vollzeit,1.0,1988,2007-02-27,2025-09-30,Aufhebungsvertrag
 E00171,Laura Fischer,Personal,Fulda,Senior,Vollzeit,1.0,1975,2021-01-18,,
 E00172,Sarah Dimitrov,Qualitätssicherung,Fulda,Einstieg,Vollzeit,1.0,1966,1989-01-01,,
-E00173,Thomas Walter,Logistik,Kassel,Einstieg,Befristet,1.0,1975,2004-09-18,2025-11-30,Kündigung Arbeitnehmer
+E00173,Thomas Walter,Logistik,Kassel,Einstieg,Befristet,1.0,1975,2004-09-18,2025-11-30,Eigenkündigung
 E00174,Andreas Wolf,Produktion,Erfurt,Teamleitung,Vollzeit,1.0,1986,2022-08-12,,
 E00175,Sophie Fischer,Logistik,Erfurt,Professional,Vollzeit,1.0,2000,2022-07-28,,
-E00176,Ayse Herrmann,Personal,Kassel,Teamleitung,Teilzeit,0.6,1962,2000-04-14,2024-01-31,Kündigung Arbeitnehmer
+E00176,Ayse Herrmann,Personal,Kassel,Teamleitung,Teilzeit,0.6,1962,2000-04-14,2024-01-31,Eigenkündigung
 E00177,Stefan Klein,Personal,Erfurt,Professional,Teilzeit,0.6,1994,2021-03-05,,
 E00178,Petra Krause,Produktion,Fulda,Professional,Teilzeit,0.6,1994,2019-04-05,,
-E00179,Sandra Dimitrov,Personal,Fulda,Professional,Vollzeit,1.0,1990,2022-05-12,2023-02-28,Kündigung Arbeitgeber
+E00179,Sandra Dimitrov,Personal,Fulda,Professional,Vollzeit,1.0,1990,2022-05-12,2023-02-28,Arbeitgeberkündigung
 E00180,Max Hofmann,Produktion,Fulda,Professional,Vollzeit,1.0,1991,2022-11-22,,
 E00181,Emma Fischer,Vertrieb,Kassel,Teamleitung,Teilzeit,0.6,1957,2003-05-28,2023-06-30,Ruhestand
 E00182,Daniel Bauer,Logistik,Erfurt,Professional,Teilzeit,0.6,1988,2019-12-21,,
 E00183,Thomas Becker,Produktion,Fulda,Einstieg,Teilzeit,0.6,1989,2013-05-20,,
 E00184,Nele Braun,Vertrieb,Kassel,Bereichsleitung,Vollzeit,1.0,1979,2014-11-28,,
-E00185,Anna Neumann,Produktion,Kassel,Einstieg,Vollzeit,1.0,1982,2022-08-10,2023-02-28,Kündigung Arbeitnehmer
-E00186,Marie Meier,IT,Fulda,Senior,Vollzeit,1.0,1967,2011-02-26,2023-10-31,Kündigung Arbeitnehmer
+E00185,Anna Neumann,Produktion,Kassel,Einstieg,Vollzeit,1.0,1982,2022-08-10,2023-02-28,Eigenkündigung
+E00186,Marie Meier,IT,Fulda,Senior,Vollzeit,1.0,1967,2011-02-26,2023-10-31,Eigenkündigung
 E00187,Johanna Schröder,Entwicklung,Fulda,Teamleitung,Vollzeit,1.0,1973,2006-05-14,,
 E00188,David Becker,Qualitätssicherung,Kassel,Senior,Vollzeit,1.0,1970,2006-09-21,,
 E00189,Lena Becker,Produktion,Erfurt,Teamleitung,Vollzeit,1.0,1981,2017-01-01,,
-E00190,Claudia Braun,Entwicklung,Erfurt,Einstieg,Teilzeit,0.6,1989,2020-09-07,2023-09-30,Kündigung Arbeitnehmer
+E00190,Claudia Braun,Entwicklung,Erfurt,Einstieg,Teilzeit,0.6,1989,2020-09-07,2023-09-30,Eigenkündigung
 E00191,Lisa Braun,Produktion,Fulda,Senior,Vollzeit,1.0,1989,2022-10-27,,
 E00192,Felix Wagner,Qualitätssicherung,Erfurt,Einstieg,Teilzeit,0.6,1981,2015-01-20,,
 E00193,Anna Schröder,Entwicklung,Fulda,Professional,Vollzeit,1.0,1993,2022-03-15,,
@@ -200,7 +200,7 @@ E00198,Nadine Schneider,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1990,2008-08-28,,
 E00199,Piotr Schäfer,Entwicklung,Kassel,Einstieg,Vollzeit,1.0,1978,2009-07-24,,
 E00200,Katharina Schäfer,IT,Kassel,Professional,Vollzeit,1.0,1984,2006-01-09,,
 E00201,Stefan Schulz,Entwicklung,Fulda,Professional,Teilzeit,0.6,1991,2011-05-09,,
-E00202,Thomas Fischer,Produktion,Erfurt,Professional,Vollzeit,1.0,1987,2019-02-18,2024-10-31,Kündigung Arbeitnehmer
+E00202,Thomas Fischer,Produktion,Erfurt,Professional,Vollzeit,1.0,1987,2019-02-18,2024-10-31,Eigenkündigung
 E00203,Nadine Yilmaz,Produktion,Fulda,Professional,Vollzeit,1.0,1998,2019-01-28,,
 E00204,Piotr Schulze,Logistik,Kassel,Teamleitung,Vollzeit,1.0,1965,2012-02-10,,
 E00205,Sophie Herrmann,Produktion,Fulda,Professional,Vollzeit,1.0,1967,1999-01-27,,
@@ -208,11 +208,11 @@ E00206,Nele Wolf,Produktion,Fulda,Einstieg,Vollzeit,1.0,1987,2009-09-09,,
 E00207,Felix Schulz,Produktion,Fulda,Professional,Vollzeit,1.0,1977,2011-01-01,,
 E00208,Emma Krause,Produktion,Kassel,Senior,Vollzeit,1.0,1971,1999-01-28,,
 E00209,Sophie Hofmann,Finanzen,Kassel,Professional,Teilzeit,0.6,1978,2007-02-14,,
-E00210,Sebastian Werner,Produktion,Kassel,Einstieg,Vollzeit,1.0,1977,2003-06-25,2024-10-31,Kündigung Arbeitnehmer
+E00210,Sebastian Werner,Produktion,Kassel,Einstieg,Vollzeit,1.0,1977,2003-06-25,2024-10-31,Eigenkündigung
 E00211,Max Werner,Finanzen,Kassel,Senior,Vollzeit,1.0,1975,2008-04-02,,
 E00212,Niklas Meier,Entwicklung,Erfurt,Bereichsleitung,Befristet,1.0,1985,2020-02-25,,
 E00213,Johanna Klein,Logistik,Fulda,Professional,Teilzeit,0.6,1987,2012-09-28,,
-E00214,Mehmet Walter,Entwicklung,Fulda,Professional,Vollzeit,1.0,1975,2006-01-21,2023-02-28,Kündigung Arbeitnehmer
+E00214,Mehmet Walter,Entwicklung,Fulda,Professional,Vollzeit,1.0,1975,2006-01-21,2023-02-28,Eigenkündigung
 E00215,Petra Yilmaz,Vertrieb,Kassel,Einstieg,Vollzeit,1.0,1989,2019-01-04,,
 E00216,Paul Maier,Produktion,Erfurt,Einstieg,Teilzeit,0.6,1999,2017-10-04,,
 E00217,Julia Horvath,Entwicklung,Kassel,Einstieg,Vollzeit,1.0,1988,2015-09-28,,
@@ -221,8 +221,8 @@ E00219,Sebastian Popescu,Vertrieb,Fulda,Bereichsleitung,Vollzeit,1.0,1968,2011-0
 E00220,Jonas Schneider,Produktion,Fulda,Einstieg,Vollzeit,1.0,1983,2021-11-12,,
 E00221,Jan Werner,Entwicklung,Kassel,Teamleitung,Vollzeit,1.0,1978,2016-03-04,,
 E00222,Lisa Meyer,Qualitätssicherung,Fulda,Senior,Vollzeit,1.0,1974,2010-08-14,,
-E00223,Paul Koch,Entwicklung,Fulda,Einstieg,Teilzeit,0.6,1992,2020-02-21,2024-08-31,Kündigung Arbeitnehmer
-E00224,Lena Krause,Produktion,Kassel,Professional,Vollzeit,1.0,1979,2012-05-19,2024-09-30,Kündigung Arbeitnehmer
+E00223,Paul Koch,Entwicklung,Fulda,Einstieg,Teilzeit,0.6,1992,2020-02-21,2024-08-31,Eigenkündigung
+E00224,Lena Krause,Produktion,Kassel,Professional,Vollzeit,1.0,1979,2012-05-19,2024-09-30,Eigenkündigung
 E00225,Thomas Schröder,Entwicklung,Fulda,Senior,Vollzeit,1.0,1985,2014-03-21,,
 E00226,Marie Hofmann,Qualitätssicherung,Fulda,Einstieg,Teilzeit,0.6,1997,2021-07-26,,
 E00227,Christina Schmitt,Vertrieb,Fulda,Professional,Befristet,1.0,1986,2016-01-26,2023-01-31,Befristung ausgelaufen
@@ -236,7 +236,7 @@ E00234,Jonas Lange,IT,Kassel,Professional,Vollzeit,1.0,1982,2013-02-18,,
 E00235,Lisa Becker,Entwicklung,Fulda,Professional,Vollzeit,1.0,1991,2020-03-28,,
 E00236,Emma Wagner,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1986,2016-03-05,,
 E00237,Emma Meyer,Produktion,Fulda,Einstieg,Vollzeit,1.0,1977,2009-02-05,,
-E00238,Katharina Wagner,Produktion,Fulda,Teamleitung,Teilzeit,0.6,1963,2002-05-28,2025-10-31,Kündigung Arbeitnehmer
+E00238,Katharina Wagner,Produktion,Fulda,Teamleitung,Teilzeit,0.6,1963,2002-05-28,2025-10-31,Eigenkündigung
 E00239,Elena Horvath,Produktion,Fulda,Senior,Vollzeit,1.0,1981,2009-08-06,,
 E00240,Simon Schulze,Logistik,Fulda,Einstieg,Vollzeit,1.0,1985,2020-12-20,,
 E00241,Mia Fischer,Vertrieb,Kassel,Senior,Teilzeit,0.6,1984,2022-02-01,,
@@ -245,38 +245,38 @@ E00243,Nele Müller,Finanzen,Fulda,Teamleitung,Vollzeit,1.0,1979,2010-11-19,,
 E00244,Mia Krause,Personal,Kassel,Einstieg,Vollzeit,1.0,1992,2010-04-17,,
 E00245,Sophie Yilmaz,Produktion,Fulda,Einstieg,Teilzeit,0.6,1979,2011-04-26,,
 E00246,Sarah Schulz,Personal,Fulda,Professional,Teilzeit,0.6,1986,2019-03-07,,
-E00247,Claudia Hoffmann,Produktion,Kassel,Professional,Teilzeit,0.6,1996,2018-02-02,2024-02-29,Kündigung Arbeitnehmer
+E00247,Claudia Hoffmann,Produktion,Kassel,Professional,Teilzeit,0.6,1996,2018-02-02,2024-02-29,Eigenkündigung
 E00248,Jan Fischer,Entwicklung,Fulda,Einstieg,Werkstudent,0.5,1993,2015-12-04,2023-05-31,Befristung ausgelaufen
 E00249,Lukas Yilmaz,Qualitätssicherung,Fulda,Professional,Teilzeit,0.6,1995,2013-05-14,,
 E00250,Melanie Braun,Personal,Fulda,Einstieg,Vollzeit,1.0,1989,2016-02-24,,
-E00251,Melanie Wolf,Produktion,Kassel,Einstieg,Vollzeit,1.0,1999,2022-08-22,2024-09-30,Kündigung Arbeitgeber
+E00251,Melanie Wolf,Produktion,Kassel,Einstieg,Vollzeit,1.0,1999,2022-08-22,2024-09-30,Arbeitgeberkündigung
 E00252,Lisa Müller,Vertrieb,Fulda,Professional,Vollzeit,1.0,2004,2022-04-18,,
 E00253,Hannah Müller,IT,Fulda,Professional,Vollzeit,1.0,1994,2018-08-08,,
-E00254,Piotr Schmitt,Produktion,Fulda,Teamleitung,Teilzeit,0.6,1981,2020-05-04,2024-08-31,Kündigung Arbeitgeber
+E00254,Piotr Schmitt,Produktion,Fulda,Teamleitung,Teilzeit,0.6,1981,2020-05-04,2024-08-31,Arbeitgeberkündigung
 E00255,Sarah Schröder,Entwicklung,Kassel,Bereichsleitung,Befristet,1.0,1965,2004-04-04,,
 E00256,Nele Bauer,Personal,Fulda,Professional,Vollzeit,1.0,1985,2021-06-13,2024-09-30,Aufhebungsvertrag
 E00257,Claudia Werner,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1977,2016-02-18,,
 E00258,Sandra Werner,Vertrieb,Erfurt,Einstieg,Werkstudent,0.5,1995,2018-06-24,2025-04-30,Befristung ausgelaufen
 E00259,Paul Becker,IT,Fulda,Professional,Vollzeit,1.0,1980,2017-01-01,,
-E00260,Sarah Schäfer,Produktion,Fulda,Einstieg,Vollzeit,1.0,2002,2022-07-04,2025-01-31,Kündigung Arbeitnehmer
+E00260,Sarah Schäfer,Produktion,Fulda,Einstieg,Vollzeit,1.0,2002,2022-07-04,2025-01-31,Eigenkündigung
 E00261,Max Schulz,Qualitätssicherung,Kassel,Senior,Vollzeit,1.0,1981,2020-11-25,,
 E00262,Tim Herrmann,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1986,2014-11-12,,
-E00263,Tobias Wagner,Entwicklung,Kassel,Einstieg,Werkstudent,0.5,1991,2017-01-01,2023-02-28,Kündigung Arbeitgeber
+E00263,Tobias Wagner,Entwicklung,Kassel,Einstieg,Werkstudent,0.5,1991,2017-01-01,2023-02-28,Arbeitgeberkündigung
 E00264,Max Schmidt,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1983,2020-05-24,,
 E00265,Lisa Klein,Produktion,Fulda,Einstieg,Vollzeit,1.0,1995,2021-09-02,,
-E00266,Niklas Popescu,Produktion,Fulda,Senior,Vollzeit,1.0,1980,2021-05-02,2025-04-30,Kündigung Arbeitgeber
+E00266,Niklas Popescu,Produktion,Fulda,Senior,Vollzeit,1.0,1980,2021-05-02,2025-04-30,Arbeitgeberkündigung
 E00267,Felix Schröder,Entwicklung,Fulda,Senior,Teilzeit,0.6,1982,2018-05-28,,
 E00268,Lukas Fischer,Finanzen,Fulda,Bereichsleitung,Vollzeit,1.0,1957,2001-07-05,2023-09-30,Ruhestand
 E00269,Thomas Schäfer,IT,Kassel,Senior,Vollzeit,1.0,1971,2001-08-07,,
 E00270,Sophie Schäfer,Produktion,Fulda,Professional,Vollzeit,1.0,1993,2022-11-03,,
 E00271,Mia Meyer,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1975,2001-08-05,,
 E00272,Simon Horvath,IT,Fulda,Teamleitung,Vollzeit,1.0,1982,2018-08-20,,
-E00273,Felix Popescu,Produktion,Fulda,Professional,Teilzeit,0.6,1981,2009-06-18,2024-07-31,Kündigung Arbeitnehmer
+E00273,Felix Popescu,Produktion,Fulda,Professional,Teilzeit,0.6,1981,2009-06-18,2024-07-31,Eigenkündigung
 E00274,Nele Werner,Produktion,Kassel,Senior,Vollzeit,1.0,1988,2021-01-24,,
 E00275,Leon Schmitt,Finanzen,Fulda,Einstieg,Befristet,1.0,1990,2018-03-28,2023-07-31,Befristung ausgelaufen
 E00276,Tim Nowak,Produktion,Fulda,Einstieg,Werkstudent,0.5,1988,2012-03-17,2023-01-31,Aufhebungsvertrag
 E00277,Julia Richter,Produktion,Fulda,Teamleitung,Befristet,1.0,1985,2019-05-08,,
-E00278,Johanna Schmidt,Finanzen,Fulda,Senior,Vollzeit,1.0,1979,2017-06-06,2024-02-29,Kündigung Arbeitnehmer
+E00278,Johanna Schmidt,Finanzen,Fulda,Senior,Vollzeit,1.0,1979,2017-06-06,2024-02-29,Eigenkündigung
 E00279,Simon Meyer,Produktion,Fulda,Senior,Befristet,1.0,1957,1992-02-26,2023-11-30,Ruhestand
 E00280,Sebastian Klein,Produktion,Kassel,Professional,Vollzeit,1.0,1993,2022-05-07,,
 E00281,Anna Klein,Logistik,Kassel,Professional,Vollzeit,1.0,1993,2021-08-01,,
@@ -290,21 +290,21 @@ E00288,Lena Schmitt,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1972,200
 E00289,Lena Wagner,Logistik,Fulda,Professional,Vollzeit,1.0,1983,2017-01-01,,
 E00290,Lena Hoffmann,Produktion,Erfurt,Professional,Vollzeit,1.0,1983,2017-01-01,,
 E00291,Tim Walter,Vertrieb,Fulda,Professional,Vollzeit,1.0,1986,2015-12-13,,
-E00292,Julia Wagner,Finanzen,Kassel,Professional,Vollzeit,1.0,1998,2018-09-25,2024-12-31,Kündigung Arbeitnehmer
+E00292,Julia Wagner,Finanzen,Kassel,Professional,Vollzeit,1.0,1998,2018-09-25,2024-12-31,Eigenkündigung
 E00293,Jonas Fischer,Entwicklung,Fulda,Senior,Vollzeit,1.0,1988,2018-04-14,,
 E00294,Markus Braun,Produktion,Erfurt,Professional,Vollzeit,1.0,1996,2022-03-25,,
 E00295,Emma Lehmann,IT,Fulda,Professional,Vollzeit,1.0,1990,2019-03-27,,
 E00296,Melanie Koch,Logistik,Fulda,Professional,Vollzeit,1.0,1972,2009-01-08,,
 E00297,Elena Yilmaz,Finanzen,Fulda,Einstieg,Vollzeit,1.0,1987,2019-08-25,,
 E00298,Julia Maier,Produktion,Fulda,Bereichsleitung,Teilzeit,0.6,1975,2022-11-03,,
-E00299,Elena Hoffmann,Logistik,Kassel,Professional,Vollzeit,1.0,1993,2016-03-11,2023-01-31,Kündigung Arbeitnehmer
+E00299,Elena Hoffmann,Logistik,Kassel,Professional,Vollzeit,1.0,1993,2016-03-11,2023-01-31,Eigenkündigung
 E00300,David Herrmann,Vertrieb,Kassel,Senior,Teilzeit,0.6,1986,2022-11-04,,
 E00301,Simon Wolf,Logistik,Fulda,Senior,Befristet,1.0,1982,2011-01-01,2024-07-31,Befristung ausgelaufen
 E00302,Thomas Weber,Produktion,Fulda,Einstieg,Vollzeit,1.0,1989,2020-10-28,,
-E00303,Stefan Meier,Finanzen,Fulda,Einstieg,Teilzeit,0.6,1997,2019-05-20,2025-10-31,Kündigung Arbeitnehmer
+E00303,Stefan Meier,Finanzen,Fulda,Einstieg,Teilzeit,0.6,1997,2019-05-20,2025-10-31,Eigenkündigung
 E00304,Mia Schmitt,Vertrieb,Kassel,Senior,Vollzeit,1.0,1977,2008-12-01,,
 E00305,Julia Braun,Personal,Kassel,Einstieg,Vollzeit,1.0,1971,1999-02-21,,
-E00306,Sophie Meier,Vertrieb,Fulda,Professional,Vollzeit,1.0,1975,2010-02-04,2023-07-31,Kündigung Arbeitnehmer
+E00306,Sophie Meier,Vertrieb,Fulda,Professional,Vollzeit,1.0,1975,2010-02-04,2023-07-31,Eigenkündigung
 E00307,Julia Fischer,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1978,2013-01-23,,
 E00308,Andreas Schröder,IT,Kassel,Professional,Vollzeit,1.0,1992,2017-01-01,,
 E00309,Felix Klein,Logistik,Kassel,Einstieg,Vollzeit,1.0,1984,2017-01-01,,
@@ -314,7 +314,7 @@ E00312,Andreas Schäfer,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1974,2017-09-0
 E00313,Sandra Weber,Vertrieb,Erfurt,Professional,Vollzeit,1.0,1992,2017-03-18,,
 E00314,Niklas Wagner,Produktion,Erfurt,Professional,Vollzeit,1.0,1998,2022-05-22,,
 E00315,Mehmet Walter,Finanzen,Fulda,Teamleitung,Vollzeit,1.0,1960,2002-05-15,2024-06-30,Ruhestand
-E00316,Felix Köhler,Entwicklung,Kassel,Teamleitung,Vollzeit,1.0,1984,2017-01-01,2025-09-30,Kündigung Arbeitnehmer
+E00316,Felix Köhler,Entwicklung,Kassel,Teamleitung,Vollzeit,1.0,1984,2017-01-01,2025-09-30,Eigenkündigung
 E00317,Mia Horvath,Vertrieb,Kassel,Professional,Vollzeit,1.0,1993,2022-12-03,,
 E00318,Julia Schäfer,Vertrieb,Fulda,Professional,Vollzeit,1.0,2004,2022-08-15,,
 E00319,Leon Maier,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1968,2003-02-17,,
@@ -324,10 +324,10 @@ E00322,Sandra Bauer,Produktion,Kassel,Einstieg,Vollzeit,1.0,1984,2008-07-01,,
 E00323,Nadine Kowalski,Entwicklung,Fulda,Professional,Befristet,1.0,1986,2021-02-17,,
 E00324,Andreas Maier,Personal,Erfurt,Senior,Vollzeit,1.0,1981,2021-03-22,,
 E00325,Ayse Walter,Produktion,Kassel,Professional,Vollzeit,1.0,1992,2020-04-26,,
-E00326,Ayse Kowalski,Vertrieb,Fulda,Senior,Vollzeit,1.0,1969,2013-12-07,2023-03-31,Kündigung Arbeitnehmer
+E00326,Ayse Kowalski,Vertrieb,Fulda,Senior,Vollzeit,1.0,1969,2013-12-07,2023-03-31,Eigenkündigung
 E00327,Niklas Richter,Finanzen,Fulda,Professional,Vollzeit,1.0,1965,1997-09-15,,
 E00328,Sophie Schröder,Vertrieb,Fulda,Professional,Befristet,1.0,1991,2022-07-17,2023-01-31,Befristung ausgelaufen
-E00329,Lena Yilmaz,Produktion,Erfurt,Senior,Teilzeit,0.6,1985,2022-09-01,2023-03-31,Kündigung Arbeitnehmer
+E00329,Lena Yilmaz,Produktion,Erfurt,Senior,Teilzeit,0.6,1985,2022-09-01,2023-03-31,Eigenkündigung
 E00330,Felix Wolf,IT,Kassel,Senior,Vollzeit,1.0,1969,2017-03-15,,
 E00331,Thomas Schulz,Finanzen,Fulda,Professional,Vollzeit,1.0,1982,2017-01-01,,
 E00332,Johanna Schneider,Produktion,Fulda,Senior,Vollzeit,1.0,1973,2007-08-14,,
@@ -339,13 +339,13 @@ E00337,Tim Schulz,IT,Fulda,Professional,Teilzeit,0.6,1974,2002-11-18,,
 E00338,Elena Schulz,Produktion,Erfurt,Einstieg,Vollzeit,1.0,1986,2020-04-14,,
 E00339,Lisa Wagner,Vertrieb,Fulda,Professional,Teilzeit,0.6,1986,2011-01-01,,
 E00340,Sophie Lange,Logistik,Fulda,Einstieg,Befristet,1.0,1987,2009-12-17,2024-02-29,Befristung ausgelaufen
-E00341,Piotr Fischer,Produktion,Fulda,Senior,Vollzeit,1.0,1978,2016-10-28,2024-07-31,Kündigung Arbeitnehmer
-E00342,Thomas Braun,Logistik,Kassel,Einstieg,Teilzeit,0.6,1971,1998-05-16,2024-05-31,Kündigung Arbeitnehmer
+E00341,Piotr Fischer,Produktion,Fulda,Senior,Vollzeit,1.0,1978,2016-10-28,2024-07-31,Eigenkündigung
+E00342,Thomas Braun,Logistik,Kassel,Einstieg,Teilzeit,0.6,1971,1998-05-16,2024-05-31,Eigenkündigung
 E00343,Markus Nowak,IT,Kassel,Teamleitung,Vollzeit,1.0,1985,2021-07-05,,
 E00344,Lukas Schneider,Entwicklung,Fulda,Einstieg,Befristet,1.0,1984,2003-07-15,,
 E00345,Tim Herrmann,IT,Kassel,Einstieg,Werkstudent,0.5,1981,2005-07-11,2023-03-31,Befristung ausgelaufen
 E00346,Tobias Meyer,Logistik,Kassel,Professional,Vollzeit,1.0,1972,2002-01-21,,
-E00347,Andreas Hofmann,Logistik,Kassel,Senior,Vollzeit,1.0,1990,2021-07-03,2025-07-31,Kündigung Arbeitnehmer
+E00347,Andreas Hofmann,Logistik,Kassel,Senior,Vollzeit,1.0,1990,2021-07-03,2025-07-31,Eigenkündigung
 E00348,Jonas Schmitt,Produktion,Kassel,Bereichsleitung,Teilzeit,0.6,1956,2008-03-10,2023-10-31,Ruhestand
 E00349,Johanna Schneider,Entwicklung,Kassel,Einstieg,Werkstudent,0.5,1983,2009-10-27,,
 E00350,Anna Schmidt,Logistik,Fulda,Einstieg,Teilzeit,0.6,1989,2012-10-27,,
@@ -354,10 +354,10 @@ E00352,Ayse Maier,Produktion,Kassel,Einstieg,Werkstudent,0.5,1984,2004-09-06,,
 E00353,Sophie Walter,Entwicklung,Erfurt,Professional,Vollzeit,1.0,1986,2020-02-28,,
 E00354,Sarah Schröder,Produktion,Kassel,Einstieg,Vollzeit,1.0,1985,2008-09-17,,
 E00355,Andreas Klein,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1995,2022-09-02,,
-E00356,Elena Schröder,Logistik,Erfurt,Teamleitung,Teilzeit,0.6,1981,2016-09-28,2024-03-31,Kündigung Arbeitnehmer
+E00356,Elena Schröder,Logistik,Erfurt,Teamleitung,Teilzeit,0.6,1981,2016-09-28,2024-03-31,Eigenkündigung
 E00357,Petra Weber,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1987,2011-01-05,,
 E00358,Jan Hoffmann,Produktion,Erfurt,Professional,Vollzeit,1.0,1988,2019-12-01,,
-E00359,Sophie Fischer,Logistik,Fulda,Einstieg,Vollzeit,1.0,1998,2021-12-26,2025-05-31,Kündigung Arbeitnehmer
+E00359,Sophie Fischer,Logistik,Fulda,Einstieg,Vollzeit,1.0,1998,2021-12-26,2025-05-31,Eigenkündigung
 E00360,Andreas Weber,Produktion,Kassel,Teamleitung,Vollzeit,1.0,1990,2022-09-09,,
 E00361,David Dimitrov,Vertrieb,Kassel,Einstieg,Werkstudent,0.5,1997,2018-10-26,2024-06-30,Befristung ausgelaufen
 E00362,Simon Klein,Logistik,Fulda,Einstieg,Befristet,1.0,1985,2018-03-11,,
@@ -366,21 +366,21 @@ E00364,Claudia Dimitrov,Produktion,Fulda,Einstieg,Teilzeit,0.6,1979,2000-03-03,,
 E00365,Marie Richter,Produktion,Kassel,Senior,Vollzeit,1.0,1992,2022-06-20,,
 E00366,Nadine Bauer,Vertrieb,Fulda,Senior,Befristet,1.0,1991,2015-10-21,,
 E00367,Sebastian Schäfer,Personal,Fulda,Senior,Vollzeit,1.0,1992,2022-04-10,,
-E00368,Sophie Meyer,Personal,Erfurt,Einstieg,Teilzeit,0.6,1992,2021-09-28,2025-03-31,Kündigung Arbeitnehmer
+E00368,Sophie Meyer,Personal,Erfurt,Einstieg,Teilzeit,0.6,1992,2021-09-28,2025-03-31,Eigenkündigung
 E00369,Hannah Herrmann,Produktion,Fulda,Einstieg,Vollzeit,1.0,1987,2009-04-28,,
 E00370,Hannah Lange,Produktion,Kassel,Professional,Vollzeit,1.0,1989,2015-06-23,,
 E00371,Sophie Meier,Produktion,Kassel,Professional,Befristet,1.0,1997,2019-06-26,,
 E00372,Sophie Schneider,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1958,1993-10-15,2023-04-30,Ruhestand
-E00373,Hannah Koch,Produktion,Kassel,Senior,Vollzeit,1.0,1991,2022-08-03,2025-02-28,Kündigung Arbeitnehmer
+E00373,Hannah Koch,Produktion,Kassel,Senior,Vollzeit,1.0,1991,2022-08-03,2025-02-28,Eigenkündigung
 E00374,Daniel Walter,Entwicklung,Fulda,Bereichsleitung,Vollzeit,1.0,1972,2021-02-09,,
-E00375,Julia Fischer,Produktion,Kassel,Professional,Teilzeit,0.6,1978,2017-01-01,2024-11-30,Kündigung Arbeitgeber
+E00375,Julia Fischer,Produktion,Kassel,Professional,Teilzeit,0.6,1978,2017-01-01,2024-11-30,Arbeitgeberkündigung
 E00376,Thomas Horvath,Entwicklung,Kassel,Professional,Vollzeit,1.0,1976,2009-01-21,,
 E00377,Felix Koch,Logistik,Fulda,Professional,Teilzeit,0.6,1999,2022-09-02,2023-06-30,Aufhebungsvertrag
 E00378,Sarah Hoffmann,Vertrieb,Erfurt,Senior,Vollzeit,1.0,1989,2020-03-24,,
 E00379,Sebastian Köhler,Produktion,Fulda,Professional,Vollzeit,1.0,1995,2020-05-14,,
 E00380,Paul Nowak,Qualitätssicherung,Kassel,Teamleitung,Vollzeit,1.0,1959,2011-01-01,2024-07-31,Ruhestand
 E00381,Stefan Schulz,Vertrieb,Erfurt,Professional,Vollzeit,1.0,1989,2019-11-20,,
-E00382,Ayse Wolf,Produktion,Fulda,Professional,Befristet,1.0,1994,2020-07-26,2023-01-31,Kündigung Arbeitnehmer
+E00382,Ayse Wolf,Produktion,Fulda,Professional,Befristet,1.0,1994,2020-07-26,2023-01-31,Eigenkündigung
 E00383,Tobias Schulze,Produktion,Fulda,Einstieg,Werkstudent,0.5,1989,2013-12-18,2025-03-31,Befristung ausgelaufen
 E00384,Paul Weber,Vertrieb,Fulda,Professional,Vollzeit,1.0,1975,2008-11-10,,
 E00385,Michael Kowalski,Logistik,Kassel,Professional,Vollzeit,1.0,1974,2009-12-13,,
@@ -388,7 +388,7 @@ E00386,Julia Klein,Personal,Kassel,Einstieg,Vollzeit,1.0,1989,2010-09-21,,
 E00387,Lena Meier,Produktion,Erfurt,Einstieg,Werkstudent,0.5,1998,2022-02-17,2023-09-30,Befristung ausgelaufen
 E00388,Sarah Schulze,Produktion,Kassel,Professional,Befristet,1.0,1987,2015-08-11,,
 E00389,Christina Wagner,Produktion,Fulda,Professional,Vollzeit,1.0,1971,1998-03-09,,
-E00390,Daniel Schmid,Produktion,Fulda,Professional,Vollzeit,1.0,1992,2021-10-02,2025-04-30,Kündigung Arbeitnehmer
+E00390,Daniel Schmid,Produktion,Fulda,Professional,Vollzeit,1.0,1992,2021-10-02,2025-04-30,Eigenkündigung
 E00391,Florian Yilmaz,Produktion,Kassel,Senior,Vollzeit,1.0,1974,2010-02-04,,
 E00392,Max Walter,Logistik,Fulda,Bereichsleitung,Vollzeit,1.0,1982,2019-02-10,,
 E00393,Tim Richter,IT,Kassel,Einstieg,Vollzeit,1.0,1999,2017-01-01,2023-07-31,Aufhebungsvertrag
@@ -401,23 +401,23 @@ E00399,Florian Popescu,Logistik,Kassel,Einstieg,Vollzeit,1.0,1988,2015-09-28,,
 E00400,Laura Schneider,Entwicklung,Kassel,Professional,Befristet,1.0,1975,2004-02-11,,
 E00401,Stefan Maier,Entwicklung,Fulda,Professional,Teilzeit,0.6,1994,2022-10-01,,
 E00402,Lena Schmid,Logistik,Fulda,Senior,Vollzeit,1.0,1988,2022-12-03,,
-E00403,Sarah Fischer,Qualitätssicherung,Kassel,Einstieg,Vollzeit,1.0,1998,2022-11-28,2023-05-31,Kündigung Arbeitgeber
+E00403,Sarah Fischer,Qualitätssicherung,Kassel,Einstieg,Vollzeit,1.0,1998,2022-11-28,2023-05-31,Arbeitgeberkündigung
 E00404,Mehmet Lange,Produktion,Erfurt,Professional,Vollzeit,1.0,1990,2021-04-01,,
 E00405,Tim Neumann,Vertrieb,Fulda,Senior,Vollzeit,1.0,1978,2013-06-05,,
 E00406,Michael Koch,Qualitätssicherung,Fulda,Senior,Vollzeit,1.0,1974,2000-12-17,,
 E00407,Mia Schulz,Entwicklung,Fulda,Professional,Vollzeit,1.0,1981,2002-03-04,,
 E00408,Felix Meier,Produktion,Erfurt,Einstieg,Werkstudent,0.5,2002,2022-08-21,2023-11-30,Befristung ausgelaufen
 E00409,Daniel Lehmann,Qualitätssicherung,Kassel,Professional,Vollzeit,1.0,1977,2009-12-06,,
-E00410,Lukas Fischer,Produktion,Fulda,Professional,Vollzeit,1.0,1989,2022-08-18,2024-07-31,Kündigung Arbeitgeber
+E00410,Lukas Fischer,Produktion,Fulda,Professional,Vollzeit,1.0,1989,2022-08-18,2024-07-31,Arbeitgeberkündigung
 E00411,Elena Braun,Qualitätssicherung,Fulda,Einstieg,Werkstudent,0.5,1996,2019-01-09,2023-01-31,Befristung ausgelaufen
-E00412,Julia Schmidt,Logistik,Erfurt,Bereichsleitung,Vollzeit,1.0,1988,2022-11-27,2023-03-31,Kündigung Arbeitnehmer
+E00412,Julia Schmidt,Logistik,Erfurt,Bereichsleitung,Vollzeit,1.0,1988,2022-11-27,2023-03-31,Eigenkündigung
 E00413,Claudia Krause,Produktion,Kassel,Teamleitung,Befristet,1.0,1981,2022-10-10,,
-E00414,Elena Schröder,Produktion,Kassel,Professional,Vollzeit,1.0,1991,2022-04-15,2024-03-31,Kündigung Arbeitnehmer
+E00414,Elena Schröder,Produktion,Kassel,Professional,Vollzeit,1.0,1991,2022-04-15,2024-03-31,Eigenkündigung
 E00415,Florian Schulz,IT,Fulda,Senior,Vollzeit,1.0,1977,2012-11-28,,
 E00416,Katharina Nowak,Produktion,Fulda,Professional,Vollzeit,1.0,1982,2009-08-05,,
 E00417,Jan Lehmann,IT,Fulda,Einstieg,Vollzeit,1.0,1994,2020-10-27,,
-E00418,Lukas Bauer,Logistik,Kassel,Einstieg,Vollzeit,1.0,1980,1999-06-08,2025-12-31,Kündigung Arbeitnehmer
-E00419,Felix Richter,Qualitätssicherung,Kassel,Senior,Vollzeit,1.0,1979,2022-03-10,2024-09-30,Kündigung Arbeitnehmer
+E00418,Lukas Bauer,Logistik,Kassel,Einstieg,Vollzeit,1.0,1980,1999-06-08,2025-12-31,Eigenkündigung
+E00419,Felix Richter,Qualitätssicherung,Kassel,Senior,Vollzeit,1.0,1979,2022-03-10,2024-09-30,Eigenkündigung
 E00420,Sarah Schröder,Logistik,Fulda,Professional,Vollzeit,1.0,1985,2016-07-07,,
 E00421,Christina Kowalski,Produktion,Kassel,Professional,Vollzeit,1.0,1981,2011-01-28,,
 E00422,Katharina Schmid,Finanzen,Fulda,Professional,Befristet,1.0,1986,2019-04-18,,
@@ -425,7 +425,7 @@ E00423,Christina Schmidt,Produktion,Fulda,Senior,Vollzeit,1.0,1971,2011-01-01,,
 E00424,Tobias Walter,Produktion,Fulda,Professional,Vollzeit,1.0,1965,1999-01-21,2025-10-31,Aufhebungsvertrag
 E00425,Andreas Fischer,IT,Erfurt,Einstieg,Vollzeit,1.0,1993,2019-02-06,,
 E00426,Mia Köhler,Produktion,Fulda,Einstieg,Vollzeit,1.0,1988,2006-08-11,,
-E00427,Niklas Hofmann,Logistik,Erfurt,Professional,Vollzeit,1.0,1991,2021-06-27,2025-10-31,Kündigung Arbeitgeber
+E00427,Niklas Hofmann,Logistik,Erfurt,Professional,Vollzeit,1.0,1991,2021-06-27,2025-10-31,Arbeitgeberkündigung
 E00428,Jan Hoffmann,IT,Erfurt,Professional,Vollzeit,1.0,2001,2019-03-10,,
 E00429,Thomas Becker,Logistik,Fulda,Professional,Vollzeit,1.0,1991,2021-09-02,,
 E00430,Mehmet Walter,Logistik,Erfurt,Senior,Vollzeit,1.0,1988,2021-03-01,,
@@ -453,41 +453,41 @@ E00451,Florian Schmid,Logistik,Kassel,Teamleitung,Vollzeit,1.0,1973,2020-06-06,,
 E00452,Hannah Walter,Personal,Fulda,Professional,Vollzeit,1.0,1988,2022-10-28,2024-08-31,Aufhebungsvertrag
 E00453,Thomas Horvath,Entwicklung,Kassel,Einstieg,Vollzeit,1.0,1968,2004-07-16,,
 E00454,Nele Hofmann,Produktion,Fulda,Einstieg,Teilzeit,0.6,1971,2003-01-09,,
-E00455,Laura Klein,Produktion,Erfurt,Senior,Vollzeit,1.0,1995,2022-10-20,2023-02-28,Kündigung Arbeitnehmer
+E00455,Laura Klein,Produktion,Erfurt,Senior,Vollzeit,1.0,1995,2022-10-20,2023-02-28,Eigenkündigung
 E00456,Sandra Fischer,Produktion,Fulda,Einstieg,Vollzeit,1.0,1987,2017-02-05,,
 E00457,Laura Lehmann,Produktion,Erfurt,Teamleitung,Vollzeit,1.0,1980,2019-12-03,,
 E00458,Stefan Krause,Produktion,Fulda,Professional,Vollzeit,1.0,1980,2021-04-17,,
-E00459,Sandra Schneider,Finanzen,Erfurt,Professional,Vollzeit,1.0,1988,2020-04-24,2024-01-31,Kündigung Arbeitnehmer
+E00459,Sandra Schneider,Finanzen,Erfurt,Professional,Vollzeit,1.0,1988,2020-04-24,2024-01-31,Eigenkündigung
 E00460,Sarah Horvath,Qualitätssicherung,Fulda,Einstieg,Vollzeit,1.0,1968,2009-12-28,,
 E00461,Piotr Schröder,Vertrieb,Fulda,Professional,Vollzeit,1.0,1977,2006-07-06,,
-E00462,Piotr Schmid,Qualitätssicherung,Fulda,Einstieg,Befristet,1.0,1991,2022-08-12,2024-01-31,Kündigung Arbeitnehmer
-E00463,Sophie Maier,Entwicklung,Fulda,Senior,Vollzeit,1.0,1980,2021-12-28,2023-01-31,Kündigung Arbeitnehmer
+E00462,Piotr Schmid,Qualitätssicherung,Fulda,Einstieg,Befristet,1.0,1991,2022-08-12,2024-01-31,Eigenkündigung
+E00463,Sophie Maier,Entwicklung,Fulda,Senior,Vollzeit,1.0,1980,2021-12-28,2023-01-31,Eigenkündigung
 E00464,Florian Braun,IT,Kassel,Senior,Teilzeit,0.6,1964,2006-09-05,,
 E00465,Johanna Hoffmann,Qualitätssicherung,Kassel,Senior,Teilzeit,0.6,1981,2008-03-15,,
 E00466,Nadine Dimitrov,Finanzen,Kassel,Professional,Vollzeit,1.0,1980,2007-08-20,,
 E00467,Michael Werner,Qualitätssicherung,Erfurt,Einstieg,Vollzeit,1.0,1993,2021-11-17,,
 E00468,Nadine Werner,Finanzen,Fulda,Einstieg,Vollzeit,1.0,1993,2021-03-21,,
 E00469,Laura Wagner,Logistik,Fulda,Professional,Vollzeit,1.0,1986,2018-06-11,,
-E00470,Paul Bauer,Produktion,Fulda,Senior,Vollzeit,1.0,1981,2016-07-12,2024-03-31,Kündigung Arbeitgeber
+E00470,Paul Bauer,Produktion,Fulda,Senior,Vollzeit,1.0,1981,2016-07-12,2024-03-31,Arbeitgeberkündigung
 E00471,Niklas Braun,Personal,Kassel,Senior,Vollzeit,1.0,1968,2006-01-17,,
 E00472,Lisa Schulz,Personal,Kassel,Senior,Vollzeit,1.0,1971,2001-12-22,,
-E00473,Melanie Bauer,Produktion,Erfurt,Senior,Vollzeit,1.0,1987,2017-09-27,2024-07-31,Kündigung Arbeitgeber
+E00473,Melanie Bauer,Produktion,Erfurt,Senior,Vollzeit,1.0,1987,2017-09-27,2024-07-31,Arbeitgeberkündigung
 E00474,Anna Schäfer,Entwicklung,Kassel,Senior,Vollzeit,1.0,1982,2021-11-04,,
 E00475,Claudia Krause,Produktion,Fulda,Einstieg,Vollzeit,1.0,1994,2022-07-01,,
 E00476,Tim Klein,Produktion,Fulda,Einstieg,Vollzeit,1.0,1970,2000-06-16,,
 E00477,Katharina Schmidt,IT,Kassel,Professional,Teilzeit,0.6,1994,2020-05-22,,
 E00478,Lisa Krause,Logistik,Fulda,Professional,Befristet,1.0,1978,2011-09-18,,
 E00479,Jan Schäfer,Qualitätssicherung,Fulda,Einstieg,Vollzeit,1.0,1998,2020-05-17,,
-E00480,Sarah Schulze,Vertrieb,Kassel,Einstieg,Werkstudent,0.5,1985,2008-08-05,2024-03-31,Kündigung Arbeitnehmer
+E00480,Sarah Schulze,Vertrieb,Kassel,Einstieg,Werkstudent,0.5,1985,2008-08-05,2024-03-31,Eigenkündigung
 E00481,Jan Schmitt,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1988,2017-01-01,,
 E00482,Markus Lehmann,Entwicklung,Fulda,Professional,Vollzeit,1.0,1983,2015-01-20,,
 E00483,Hannah Klein,Vertrieb,Fulda,Professional,Vollzeit,1.0,1989,2020-06-02,,
 E00484,Hannah Müller,Personal,Fulda,Einstieg,Vollzeit,1.0,1985,2022-04-10,,
-E00485,Florian Dimitrov,Entwicklung,Erfurt,Bereichsleitung,Vollzeit,1.0,1968,2014-09-01,2024-06-30,Kündigung Arbeitnehmer
-E00486,Petra Popescu,Produktion,Fulda,Professional,Vollzeit,1.0,1970,2001-02-16,2025-10-31,Kündigung Arbeitnehmer
+E00485,Florian Dimitrov,Entwicklung,Erfurt,Bereichsleitung,Vollzeit,1.0,1968,2014-09-01,2024-06-30,Eigenkündigung
+E00486,Petra Popescu,Produktion,Fulda,Professional,Vollzeit,1.0,1970,2001-02-16,2025-10-31,Eigenkündigung
 E00487,Thomas Schmid,Produktion,Fulda,Einstieg,Vollzeit,1.0,1988,2012-10-28,,
 E00488,Hannah Werner,IT,Kassel,Professional,Befristet,1.0,1982,2020-08-28,2023-03-31,Befristung ausgelaufen
-E00489,David Lehmann,Logistik,Fulda,Professional,Vollzeit,1.0,1983,2017-06-22,2023-05-31,Kündigung Arbeitnehmer
+E00489,David Lehmann,Logistik,Fulda,Professional,Vollzeit,1.0,1983,2017-06-22,2023-05-31,Eigenkündigung
 E00490,Laura Hofmann,Logistik,Erfurt,Einstieg,Befristet,1.0,1987,2022-06-02,,
 E00491,Johanna Braun,Vertrieb,Kassel,Professional,Vollzeit,1.0,1976,2007-12-20,,
 E00492,Petra Becker,Vertrieb,Kassel,Einstieg,Vollzeit,1.0,1991,2021-11-16,,
@@ -495,64 +495,64 @@ E00493,Leon Schröder,Produktion,Kassel,Teamleitung,Vollzeit,1.0,1973,2009-06-10
 E00494,Sebastian Weber,Produktion,Kassel,Bereichsleitung,Vollzeit,1.0,1957,2002-01-02,2024-07-31,Ruhestand
 E00495,Lisa Braun,Entwicklung,Fulda,Professional,Vollzeit,1.0,2001,2022-09-28,,
 E00496,Florian Schneider,Personal,Fulda,Professional,Vollzeit,1.0,1983,2020-07-20,,
-E00497,Mia Schmitt,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,2000,2022-09-18,2023-01-31,Kündigung Arbeitnehmer
+E00497,Mia Schmitt,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,2000,2022-09-18,2023-01-31,Eigenkündigung
 E00498,Sandra Dimitrov,Produktion,Fulda,Bereichsleitung,Vollzeit,1.0,1968,2021-10-27,,
-E00499,Andreas Bauer,Produktion,Fulda,Einstieg,Vollzeit,1.0,1981,2022-03-16,2023-07-31,Kündigung Arbeitgeber
-E00500,Mia Braun,IT,Fulda,Professional,Vollzeit,1.0,1998,2019-05-11,2025-01-31,Kündigung Arbeitnehmer
+E00499,Andreas Bauer,Produktion,Fulda,Einstieg,Vollzeit,1.0,1981,2022-03-16,2023-07-31,Arbeitgeberkündigung
+E00500,Mia Braun,IT,Fulda,Professional,Vollzeit,1.0,1998,2019-05-11,2025-01-31,Eigenkündigung
 E00501,Lisa Lange,Produktion,Kassel,Teamleitung,Vollzeit,1.0,1986,2022-03-24,,
 E00502,Lisa Koch,Produktion,Fulda,Einstieg,Teilzeit,0.6,1998,2019-12-09,,
 E00503,David Werner,Entwicklung,Kassel,Professional,Vollzeit,1.0,1972,2004-07-17,,
-E00504,Tobias Klein,Produktion,Kassel,Professional,Vollzeit,1.0,1984,2020-10-02,2024-07-31,Kündigung Arbeitnehmer
+E00504,Tobias Klein,Produktion,Kassel,Professional,Vollzeit,1.0,1984,2020-10-02,2024-07-31,Eigenkündigung
 E00505,Sebastian Hoffmann,Produktion,Kassel,Professional,Befristet,1.0,1988,2017-01-01,,
 E00506,Christina Walter,Personal,Kassel,Professional,Vollzeit,1.0,1995,2019-05-08,,
 E00507,Thomas Wagner,Logistik,Kassel,Teamleitung,Teilzeit,0.6,1971,2003-05-21,,
 E00508,Thomas Klein,Produktion,Erfurt,Teamleitung,Vollzeit,1.0,1977,2017-01-01,,
 E00509,Mia Meyer,Produktion,Fulda,Professional,Vollzeit,1.0,1980,2001-10-16,,
-E00510,Tim Hofmann,Entwicklung,Fulda,Professional,Vollzeit,1.0,1998,2021-03-13,2023-06-30,Kündigung Arbeitnehmer
-E00511,Hannah Schulz,Produktion,Fulda,Senior,Teilzeit,0.6,1975,2002-10-16,2024-08-31,Kündigung Arbeitgeber
+E00510,Tim Hofmann,Entwicklung,Fulda,Professional,Vollzeit,1.0,1998,2021-03-13,2023-06-30,Eigenkündigung
+E00511,Hannah Schulz,Produktion,Fulda,Senior,Teilzeit,0.6,1975,2002-10-16,2024-08-31,Arbeitgeberkündigung
 E00512,Jan Lange,Entwicklung,Kassel,Professional,Befristet,1.0,1989,2021-01-14,,
 E00513,Tim Bauer,Entwicklung,Fulda,Teamleitung,Teilzeit,0.6,1982,2019-07-18,,
 E00514,Elena Bauer,Entwicklung,Fulda,Professional,Vollzeit,1.0,1989,2009-04-01,,
 E00515,Lukas Werner,Finanzen,Erfurt,Bereichsleitung,Vollzeit,1.0,1981,2020-10-01,,
 E00516,Hannah Werner,Entwicklung,Erfurt,Professional,Vollzeit,1.0,1992,2020-09-05,,
 E00517,Michael Schmidt,Entwicklung,Erfurt,Professional,Teilzeit,0.6,1995,2021-09-24,,
-E00518,Piotr Hoffmann,Produktion,Fulda,Professional,Vollzeit,1.0,1991,2022-08-01,2025-03-31,Kündigung Arbeitgeber
+E00518,Piotr Hoffmann,Produktion,Fulda,Professional,Vollzeit,1.0,1991,2022-08-01,2025-03-31,Arbeitgeberkündigung
 E00519,Sebastian Neumann,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1978,2022-05-06,,
 E00520,Andreas Müller,Finanzen,Fulda,Professional,Vollzeit,1.0,2003,2021-03-01,,
 E00521,Andreas Köhler,Personal,Fulda,Bereichsleitung,Teilzeit,0.6,1977,2016-02-25,,
 E00522,Sandra Schmid,Entwicklung,Kassel,Senior,Befristet,1.0,1964,1999-04-01,,
-E00523,Laura Fischer,Produktion,Erfurt,Einstieg,Vollzeit,1.0,2001,2020-09-19,2025-03-31,Kündigung Arbeitnehmer
-E00524,Sebastian Wagner,Produktion,Kassel,Einstieg,Vollzeit,1.0,1976,2003-02-24,2024-05-31,Kündigung Arbeitgeber
+E00523,Laura Fischer,Produktion,Erfurt,Einstieg,Vollzeit,1.0,2001,2020-09-19,2025-03-31,Eigenkündigung
+E00524,Sebastian Wagner,Produktion,Kassel,Einstieg,Vollzeit,1.0,1976,2003-02-24,2024-05-31,Arbeitgeberkündigung
 E00525,Laura Becker,Produktion,Erfurt,Senior,Vollzeit,1.0,1986,2021-06-23,,
 E00526,Katharina Lange,Entwicklung,Fulda,Professional,Vollzeit,1.0,1986,2021-12-09,,
-E00527,Nadine Bauer,Personal,Fulda,Einstieg,Vollzeit,1.0,1992,2017-05-25,2024-02-29,Kündigung Arbeitnehmer
+E00527,Nadine Bauer,Personal,Fulda,Einstieg,Vollzeit,1.0,1992,2017-05-25,2024-02-29,Eigenkündigung
 E00528,Nadine Dimitrov,Vertrieb,Erfurt,Professional,Vollzeit,1.0,1991,2020-03-28,,
 E00529,Daniel Meier,Produktion,Kassel,Professional,Vollzeit,1.0,1970,2020-02-07,,
 E00530,Tim Müller,Vertrieb,Fulda,Professional,Teilzeit,0.6,1978,1997-01-23,,
 E00531,Sebastian Schneider,Produktion,Fulda,Professional,Vollzeit,1.0,1981,2018-02-23,,
 E00532,Jan Schäfer,Produktion,Erfurt,Einstieg,Werkstudent,0.5,1991,2014-12-18,2023-11-30,Befristung ausgelaufen
 E00533,Nele Dimitrov,Qualitätssicherung,Kassel,Senior,Teilzeit,0.6,1979,2014-03-04,,
-E00534,Markus Schäfer,Produktion,Erfurt,Professional,Vollzeit,1.0,2000,2018-10-19,2025-01-31,Kündigung Arbeitnehmer
-E00535,Markus Kowalski,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1966,2006-06-13,2024-06-30,Kündigung Arbeitnehmer
-E00536,Lisa Wolf,Produktion,Fulda,Professional,Vollzeit,1.0,1991,2015-12-20,2023-05-31,Kündigung Arbeitnehmer
-E00537,Tim Richter,Entwicklung,Kassel,Senior,Vollzeit,1.0,1971,2019-08-11,2025-06-30,Kündigung Arbeitnehmer
+E00534,Markus Schäfer,Produktion,Erfurt,Professional,Vollzeit,1.0,2000,2018-10-19,2025-01-31,Eigenkündigung
+E00535,Markus Kowalski,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1966,2006-06-13,2024-06-30,Eigenkündigung
+E00536,Lisa Wolf,Produktion,Fulda,Professional,Vollzeit,1.0,1991,2015-12-20,2023-05-31,Eigenkündigung
+E00537,Tim Richter,Entwicklung,Kassel,Senior,Vollzeit,1.0,1971,2019-08-11,2025-06-30,Eigenkündigung
 E00538,Sandra Herrmann,Logistik,Kassel,Professional,Befristet,1.0,1991,2022-10-22,2023-03-31,Befristung ausgelaufen
-E00539,Thomas Wolf,Vertrieb,Fulda,Senior,Befristet,1.0,1976,2021-04-18,2024-10-31,Kündigung Arbeitgeber
+E00539,Thomas Wolf,Vertrieb,Fulda,Senior,Befristet,1.0,1976,2021-04-18,2024-10-31,Arbeitgeberkündigung
 E00540,Anna Maier,Produktion,Fulda,Professional,Vollzeit,1.0,1972,2003-03-16,,
 E00541,Sebastian Schneider,Finanzen,Fulda,Professional,Vollzeit,1.0,1964,2000-09-01,,
-E00542,Jonas Schulz,IT,Kassel,Einstieg,Vollzeit,1.0,2003,2022-11-28,2024-03-31,Kündigung Arbeitnehmer
+E00542,Jonas Schulz,IT,Kassel,Einstieg,Vollzeit,1.0,2003,2022-11-28,2024-03-31,Eigenkündigung
 E00543,Piotr Schneider,Finanzen,Kassel,Senior,Vollzeit,1.0,1981,2012-04-07,,
 E00544,Melanie Braun,Entwicklung,Kassel,Einstieg,Werkstudent,0.5,1985,2010-01-14,2025-11-30,Befristung ausgelaufen
 E00545,Sarah Braun,Entwicklung,Fulda,Einstieg,Werkstudent,0.5,1974,1996-06-04,2024-03-31,Befristung ausgelaufen
-E00546,Mehmet Schmitt,Produktion,Fulda,Professional,Vollzeit,1.0,1989,2010-05-07,2024-05-31,Kündigung Arbeitnehmer
+E00546,Mehmet Schmitt,Produktion,Fulda,Professional,Vollzeit,1.0,1989,2010-05-07,2024-05-31,Eigenkündigung
 E00547,Tim Schulz,Finanzen,Fulda,Professional,Vollzeit,1.0,1992,2019-11-11,2025-02-28,Aufhebungsvertrag
 E00548,Tobias Becker,Logistik,Erfurt,Senior,Vollzeit,1.0,1989,2020-03-27,,
 E00549,Julia Meyer,Logistik,Kassel,Einstieg,Vollzeit,1.0,1978,2004-02-08,,
 E00550,Katharina Kowalski,Produktion,Kassel,Professional,Vollzeit,1.0,1986,2011-08-15,,
 E00551,Daniel Hoffmann,Logistik,Fulda,Senior,Vollzeit,1.0,1976,2013-09-28,,
 E00552,Nele Krause,Produktion,Fulda,Professional,Vollzeit,1.0,1978,2004-05-28,,
-E00553,Elena Koch,Produktion,Fulda,Einstieg,Vollzeit,1.0,1995,2018-06-06,2024-03-31,Kündigung Arbeitnehmer
-E00554,Tim Koch,Vertrieb,Fulda,Senior,Vollzeit,1.0,1962,2003-01-09,2023-09-30,Kündigung Arbeitnehmer
+E00553,Elena Koch,Produktion,Fulda,Einstieg,Vollzeit,1.0,1995,2018-06-06,2024-03-31,Eigenkündigung
+E00554,Tim Koch,Vertrieb,Fulda,Senior,Vollzeit,1.0,1962,2003-01-09,2023-09-30,Eigenkündigung
 E00555,Melanie Klein,Finanzen,Fulda,Einstieg,Befristet,1.0,1989,2022-10-06,2023-01-31,Befristung ausgelaufen
 E00556,Markus Lehmann,IT,Fulda,Einstieg,Werkstudent,0.5,1996,2020-03-28,,
 E00557,Christina Wolf,Vertrieb,Fulda,Senior,Vollzeit,1.0,1981,2021-03-26,,
@@ -566,14 +566,14 @@ E00564,Sandra Koch,Produktion,Kassel,Professional,Vollzeit,1.0,1972,2005-04-16,2
 E00565,Lukas Lange,Logistik,Fulda,Senior,Teilzeit,0.6,1971,2013-01-26,,
 E00566,Stefan Braun,Vertrieb,Fulda,Professional,Teilzeit,0.6,1983,2011-11-15,,
 E00567,Sophie Schmidt,Finanzen,Kassel,Professional,Vollzeit,1.0,1988,2022-03-10,,
-E00568,Leon Schulze,Produktion,Fulda,Einstieg,Werkstudent,0.5,1993,2016-10-14,2024-06-30,Kündigung Arbeitgeber
+E00568,Leon Schulze,Produktion,Fulda,Einstieg,Werkstudent,0.5,1993,2016-10-14,2024-06-30,Arbeitgeberkündigung
 E00569,Stefan Köhler,Produktion,Kassel,Einstieg,Vollzeit,1.0,2000,2021-10-03,,
 E00570,Emma Wagner,Personal,Kassel,Professional,Vollzeit,1.0,1978,2004-02-28,,
-E00571,Petra Wagner,Vertrieb,Fulda,Professional,Vollzeit,1.0,1978,2007-05-18,2025-02-28,Kündigung Arbeitnehmer
+E00571,Petra Wagner,Vertrieb,Fulda,Professional,Vollzeit,1.0,1978,2007-05-18,2025-02-28,Eigenkündigung
 E00572,Sebastian Lehmann,IT,Fulda,Professional,Vollzeit,1.0,1991,2016-05-26,,
 E00573,Jonas Meier,Entwicklung,Kassel,Professional,Teilzeit,0.6,1978,2010-08-14,,
 E00574,Sandra Schröder,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1974,2011-06-28,,
-E00575,Sarah Schmid,Vertrieb,Fulda,Bereichsleitung,Befristet,1.0,1978,2021-04-20,2024-09-30,Kündigung Arbeitnehmer
+E00575,Sarah Schmid,Vertrieb,Fulda,Bereichsleitung,Befristet,1.0,1978,2021-04-20,2024-09-30,Eigenkündigung
 E00576,Lisa Koch,Produktion,Fulda,Einstieg,Werkstudent,0.5,1991,2017-07-26,,
 E00577,Christina Werner,Produktion,Fulda,Professional,Vollzeit,1.0,1988,2013-06-03,,
 E00578,Sandra Bauer,Finanzen,Fulda,Professional,Vollzeit,1.0,1978,2012-10-18,,
@@ -582,16 +582,16 @@ E00580,Jan Schmidt,Produktion,Fulda,Einstieg,Vollzeit,1.0,1987,2015-05-14,,
 E00581,Sebastian Weber,Qualitätssicherung,Fulda,Senior,Teilzeit,0.6,1987,2022-03-05,,
 E00582,Petra Kowalski,Produktion,Erfurt,Einstieg,Vollzeit,1.0,1995,2017-06-26,,
 E00583,Jan Koch,Logistik,Kassel,Professional,Teilzeit,0.6,1989,2022-05-28,,
-E00584,Claudia Nowak,Produktion,Kassel,Einstieg,Vollzeit,1.0,1989,2019-03-28,2025-01-31,Kündigung Arbeitnehmer
+E00584,Claudia Nowak,Produktion,Kassel,Einstieg,Vollzeit,1.0,1989,2019-03-28,2025-01-31,Eigenkündigung
 E00585,Lukas Schäfer,Entwicklung,Kassel,Einstieg,Werkstudent,0.5,1983,2003-11-18,,
-E00586,Lisa Wolf,Qualitätssicherung,Kassel,Senior,Vollzeit,1.0,1977,2017-08-11,2024-08-31,Kündigung Arbeitgeber
+E00586,Lisa Wolf,Qualitätssicherung,Kassel,Senior,Vollzeit,1.0,1977,2017-08-11,2024-08-31,Arbeitgeberkündigung
 E00587,Thomas Richter,Vertrieb,Fulda,Bereichsleitung,Teilzeit,0.6,1954,2005-12-17,2023-01-31,Ruhestand
-E00588,Max Krause,Produktion,Fulda,Einstieg,Vollzeit,1.0,1990,2021-10-09,2024-09-30,Kündigung Arbeitgeber
+E00588,Max Krause,Produktion,Fulda,Einstieg,Vollzeit,1.0,1990,2021-10-09,2024-09-30,Arbeitgeberkündigung
 E00589,Lisa Schröder,Logistik,Fulda,Professional,Vollzeit,1.0,1975,2004-09-09,,
 E00590,Mia Schmitt,Produktion,Kassel,Senior,Vollzeit,1.0,1985,2021-04-18,,
 E00591,Thomas Lehmann,Logistik,Erfurt,Teamleitung,Vollzeit,1.0,1966,2020-06-26,,
 E00592,Katharina Schneider,Produktion,Kassel,Senior,Vollzeit,1.0,1989,2021-04-08,,
-E00593,Lukas Richter,Finanzen,Kassel,Einstieg,Vollzeit,1.0,1991,2019-02-23,2023-07-31,Kündigung Arbeitnehmer
+E00593,Lukas Richter,Finanzen,Kassel,Einstieg,Vollzeit,1.0,1991,2019-02-23,2023-07-31,Eigenkündigung
 E00594,Ayse Popescu,Logistik,Fulda,Einstieg,Werkstudent,0.5,1989,2011-01-01,,
 E00595,Jonas Lange,Vertrieb,Erfurt,Professional,Vollzeit,1.0,1990,2018-11-27,,
 E00596,Claudia Schneider,Logistik,Kassel,Professional,Vollzeit,1.0,1987,2016-03-20,,
@@ -601,36 +601,36 @@ E00599,Katharina Maier,Produktion,Fulda,Professional,Vollzeit,1.0,1982,2021-05-0
 E00600,Nadine Schmitt,Qualitätssicherung,Fulda,Senior,Teilzeit,0.6,1987,2021-05-27,,
 E00601,Lukas Müller,Entwicklung,Fulda,Teamleitung,Vollzeit,1.0,1969,2011-01-01,,
 E00602,Sarah Schmid,Vertrieb,Kassel,Professional,Teilzeit,0.6,1989,2022-04-11,,
-E00603,Emma Koch,Logistik,Fulda,Teamleitung,Teilzeit,0.6,1975,2020-11-27,2023-10-31,Kündigung Arbeitnehmer
+E00603,Emma Koch,Logistik,Fulda,Teamleitung,Teilzeit,0.6,1975,2020-11-27,2023-10-31,Eigenkündigung
 E00604,Petra Meyer,IT,Fulda,Einstieg,Vollzeit,1.0,1977,1995-07-20,,
 E00605,Leon Meier,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1978,2009-07-01,,
-E00606,Leon Horvath,Entwicklung,Fulda,Einstieg,Teilzeit,0.6,1999,2020-12-14,2023-12-31,Kündigung Arbeitnehmer
+E00606,Leon Horvath,Entwicklung,Fulda,Einstieg,Teilzeit,0.6,1999,2020-12-14,2023-12-31,Eigenkündigung
 E00607,Mehmet Köhler,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1981,2018-01-23,,
 E00608,Tobias Hoffmann,Produktion,Fulda,Professional,Vollzeit,1.0,1983,2015-08-13,,
 E00609,Markus Richter,Vertrieb,Fulda,Senior,Vollzeit,1.0,1975,2011-04-07,,
 E00610,Emma Schmid,Logistik,Kassel,Senior,Teilzeit,0.6,1995,2021-12-19,,
-E00611,Piotr Werner,Produktion,Fulda,Professional,Vollzeit,1.0,1997,2018-10-24,2024-04-30,Kündigung Arbeitnehmer
-E00612,Piotr Lange,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1980,2009-06-10,2025-12-31,Kündigung Arbeitnehmer
+E00611,Piotr Werner,Produktion,Fulda,Professional,Vollzeit,1.0,1997,2018-10-24,2024-04-30,Eigenkündigung
+E00612,Piotr Lange,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1980,2009-06-10,2025-12-31,Eigenkündigung
 E00613,Ayse Popescu,Produktion,Fulda,Professional,Vollzeit,1.0,1965,1993-02-18,,
 E00614,Nadine Schäfer,Entwicklung,Kassel,Professional,Befristet,1.0,1989,2018-03-02,2024-04-30,Befristung ausgelaufen
-E00615,Tobias Maier,Produktion,Fulda,Senior,Vollzeit,1.0,1968,2000-03-08,2024-05-31,Kündigung Arbeitgeber
+E00615,Tobias Maier,Produktion,Fulda,Senior,Vollzeit,1.0,1968,2000-03-08,2024-05-31,Arbeitgeberkündigung
 E00616,Piotr Meier,Entwicklung,Fulda,Professional,Vollzeit,1.0,1969,2009-09-16,,
-E00617,Katharina Herrmann,Vertrieb,Fulda,Einstieg,Werkstudent,0.5,1993,2015-10-23,2023-04-30,Kündigung Arbeitnehmer
+E00617,Katharina Herrmann,Vertrieb,Fulda,Einstieg,Werkstudent,0.5,1993,2015-10-23,2023-04-30,Eigenkündigung
 E00618,Sandra Dimitrov,Entwicklung,Kassel,Senior,Vollzeit,1.0,1987,2010-03-04,,
-E00619,Melanie Wagner,Produktion,Erfurt,Senior,Vollzeit,1.0,1984,2021-09-27,2024-08-31,Kündigung Arbeitgeber
-E00620,Daniel Krause,Produktion,Fulda,Professional,Vollzeit,1.0,1987,2020-12-17,2023-05-31,Kündigung Arbeitgeber
-E00621,Nele Becker,Finanzen,Fulda,Professional,Vollzeit,1.0,1973,2009-04-02,2024-05-31,Kündigung Arbeitnehmer
+E00619,Melanie Wagner,Produktion,Erfurt,Senior,Vollzeit,1.0,1984,2021-09-27,2024-08-31,Arbeitgeberkündigung
+E00620,Daniel Krause,Produktion,Fulda,Professional,Vollzeit,1.0,1987,2020-12-17,2023-05-31,Arbeitgeberkündigung
+E00621,Nele Becker,Finanzen,Fulda,Professional,Vollzeit,1.0,1973,2009-04-02,2024-05-31,Eigenkündigung
 E00622,Sophie Bauer,Produktion,Kassel,Einstieg,Vollzeit,1.0,1981,2010-09-15,,
 E00623,Simon Richter,Produktion,Kassel,Senior,Vollzeit,1.0,1977,2013-04-19,,
 E00624,Nele Lehmann,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1992,2014-04-16,,
-E00625,Michael Wolf,Qualitätssicherung,Fulda,Professional,Teilzeit,0.6,1972,2011-05-27,2023-04-30,Kündigung Arbeitnehmer
+E00625,Michael Wolf,Qualitätssicherung,Fulda,Professional,Teilzeit,0.6,1972,2011-05-27,2023-04-30,Eigenkündigung
 E00626,Claudia Braun,Entwicklung,Fulda,Professional,Vollzeit,1.0,1988,2016-09-13,,
 E00627,Julia Krause,IT,Kassel,Professional,Teilzeit,0.6,1974,2004-11-05,,
-E00628,Claudia Werner,Produktion,Kassel,Senior,Vollzeit,1.0,1984,2022-08-21,2024-09-30,Kündigung Arbeitnehmer
+E00628,Claudia Werner,Produktion,Kassel,Senior,Vollzeit,1.0,1984,2022-08-21,2024-09-30,Eigenkündigung
 E00629,Paul Meyer,Produktion,Kassel,Senior,Befristet,1.0,1957,1998-08-17,2025-01-31,Ruhestand
 E00630,Christina Dimitrov,Personal,Fulda,Senior,Vollzeit,1.0,1984,2021-08-04,,
 E00631,Melanie Hofmann,Produktion,Kassel,Professional,Teilzeit,0.6,1995,2020-02-16,,
-E00632,Lena Werner,Produktion,Fulda,Einstieg,Vollzeit,1.0,1981,2002-02-08,2024-01-31,Kündigung Arbeitgeber
+E00632,Lena Werner,Produktion,Fulda,Einstieg,Vollzeit,1.0,1981,2002-02-08,2024-01-31,Arbeitgeberkündigung
 E00633,Mehmet Werner,Vertrieb,Fulda,Professional,Vollzeit,1.0,1973,1997-04-22,,
 E00634,Lisa Schmitt,Produktion,Fulda,Senior,Vollzeit,1.0,1969,1999-02-21,,
 E00635,Petra Koch,Logistik,Erfurt,Professional,Teilzeit,0.6,2000,2022-09-13,,
@@ -639,105 +639,105 @@ E00637,Nadine Walter,Vertrieb,Kassel,Einstieg,Vollzeit,1.0,1985,2003-01-26,,
 E00638,Thomas Maier,Vertrieb,Fulda,Einstieg,Teilzeit,0.6,2004,2022-10-25,2023-02-28,Aufhebungsvertrag
 E00639,Melanie Krause,Vertrieb,Kassel,Einstieg,Teilzeit,0.6,1985,2011-09-28,,
 E00640,Claudia Kowalski,Vertrieb,Kassel,Professional,Vollzeit,1.0,2000,2019-10-07,,
-E00641,Laura Koch,Produktion,Kassel,Professional,Teilzeit,0.6,1993,2023-01-01,2025-12-31,Kündigung Arbeitnehmer
+E00641,Laura Koch,Produktion,Kassel,Professional,Teilzeit,0.6,1993,2023-01-01,2025-12-31,Eigenkündigung
 E00642,Sophie Weber,Logistik,Fulda,Senior,Vollzeit,1.0,1998,2023-01-01,,
-E00643,Nele Herrmann,Logistik,Fulda,Einstieg,Vollzeit,1.0,1999,2023-01-01,2023-04-30,Kündigung Arbeitnehmer
+E00643,Nele Herrmann,Logistik,Fulda,Einstieg,Vollzeit,1.0,1999,2023-01-01,2023-04-30,Eigenkündigung
 E00644,Sebastian Kowalski,Produktion,Fulda,Professional,Vollzeit,1.0,1998,2023-01-01,,
 E00645,Johanna Schäfer,Vertrieb,Fulda,Professional,Vollzeit,1.0,2000,2023-01-15,,
 E00646,Katharina Horvath,Qualitätssicherung,Erfurt,Einstieg,Befristet,1.0,2005,2023-01-01,,
-E00647,Daniel Walter,Personal,Erfurt,Einstieg,Vollzeit,1.0,2000,2023-01-15,2023-05-31,Kündigung Arbeitnehmer
+E00647,Daniel Walter,Personal,Erfurt,Einstieg,Vollzeit,1.0,2000,2023-01-15,2023-05-31,Eigenkündigung
 E00648,Florian Schäfer,Vertrieb,Kassel,Professional,Vollzeit,1.0,1993,2023-01-15,,
-E00649,Leon Weber,Entwicklung,Kassel,Senior,Vollzeit,1.0,2001,2023-01-01,2025-09-30,Kündigung Arbeitnehmer
-E00650,Sophie Weber,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1993,2023-01-01,2023-02-28,Kündigung Arbeitgeber
+E00649,Leon Weber,Entwicklung,Kassel,Senior,Vollzeit,1.0,2001,2023-01-01,2025-09-30,Eigenkündigung
+E00650,Sophie Weber,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1993,2023-01-01,2023-02-28,Arbeitgeberkündigung
 E00651,Paul Schulz,Vertrieb,Fulda,Professional,Teilzeit,0.6,1990,2023-01-01,,
-E00652,Claudia Maier,Personal,Fulda,Professional,Vollzeit,1.0,1992,2023-01-01,2023-07-31,Kündigung Arbeitnehmer
-E00653,Tobias Schmidt,Produktion,Erfurt,Professional,Vollzeit,1.0,1999,2023-01-15,2024-06-30,Kündigung Arbeitgeber
+E00652,Claudia Maier,Personal,Fulda,Professional,Vollzeit,1.0,1992,2023-01-01,2023-07-31,Eigenkündigung
+E00653,Tobias Schmidt,Produktion,Erfurt,Professional,Vollzeit,1.0,1999,2023-01-15,2024-06-30,Arbeitgeberkündigung
 E00654,Claudia Hofmann,Produktion,Erfurt,Einstieg,Vollzeit,1.0,1985,2023-01-01,,
-E00655,Hannah Krause,Produktion,Erfurt,Teamleitung,Vollzeit,1.0,1984,2023-01-01,2023-08-31,Kündigung Arbeitnehmer
+E00655,Hannah Krause,Produktion,Erfurt,Teamleitung,Vollzeit,1.0,1984,2023-01-01,2023-08-31,Eigenkündigung
 E00656,Lena Krause,Produktion,Erfurt,Professional,Vollzeit,1.0,1993,2023-01-01,,
 E00657,Tobias Neumann,Vertrieb,Erfurt,Senior,Teilzeit,0.6,1995,2023-01-01,,
-E00658,Anna Schulze,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1989,2023-01-01,2023-02-28,Kündigung Arbeitnehmer
+E00658,Anna Schulze,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1989,2023-01-01,2023-02-28,Eigenkündigung
 E00659,Stefan Koch,Finanzen,Fulda,Einstieg,Werkstudent,0.5,2002,2023-01-15,,
 E00660,Laura Horvath,Produktion,Kassel,Professional,Vollzeit,1.0,1997,2023-01-01,,
-E00661,Piotr Schmitt,Produktion,Fulda,Einstieg,Teilzeit,0.6,1995,2023-02-01,2025-04-30,Kündigung Arbeitgeber
+E00661,Piotr Schmitt,Produktion,Fulda,Einstieg,Teilzeit,0.6,1995,2023-02-01,2025-04-30,Arbeitgeberkündigung
 E00662,Piotr Meier,Produktion,Fulda,Einstieg,Vollzeit,1.0,1995,2023-02-15,,
 E00663,Florian Meier,Produktion,Kassel,Einstieg,Vollzeit,1.0,1997,2023-02-01,,
 E00664,Mia Klein,IT,Fulda,Senior,Vollzeit,1.0,1984,2023-02-01,,
 E00665,Lukas Müller,IT,Fulda,Professional,Vollzeit,1.0,2005,2023-02-01,,
 E00666,Daniel Lehmann,Produktion,Erfurt,Senior,Vollzeit,1.0,1978,2023-02-01,,
-E00667,Tobias Hoffmann,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1979,2023-02-01,2023-07-31,Kündigung Arbeitnehmer
-E00668,Andreas Schulze,Logistik,Erfurt,Senior,Vollzeit,1.0,1988,2023-02-01,2023-09-30,Kündigung Arbeitgeber
+E00667,Tobias Hoffmann,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1979,2023-02-01,2023-07-31,Eigenkündigung
+E00668,Andreas Schulze,Logistik,Erfurt,Senior,Vollzeit,1.0,1988,2023-02-01,2023-09-30,Arbeitgeberkündigung
 E00669,Michael Meier,Qualitätssicherung,Fulda,Professional,Teilzeit,0.6,1989,2023-02-15,,
-E00670,Christina Schmidt,Qualitätssicherung,Kassel,Professional,Vollzeit,1.0,1992,2023-02-01,2024-12-31,Kündigung Arbeitgeber
-E00671,Marie Bauer,Entwicklung,Erfurt,Senior,Vollzeit,1.0,1995,2023-02-01,2023-11-30,Kündigung Arbeitnehmer
-E00672,Claudia Schneider,Personal,Erfurt,Professional,Vollzeit,1.0,1988,2023-02-01,2023-07-31,Kündigung Arbeitgeber
-E00673,Hannah Fischer,Qualitätssicherung,Kassel,Senior,Befristet,1.0,1992,2023-03-01,2025-05-31,Kündigung Arbeitnehmer
+E00670,Christina Schmidt,Qualitätssicherung,Kassel,Professional,Vollzeit,1.0,1992,2023-02-01,2024-12-31,Arbeitgeberkündigung
+E00671,Marie Bauer,Entwicklung,Erfurt,Senior,Vollzeit,1.0,1995,2023-02-01,2023-11-30,Eigenkündigung
+E00672,Claudia Schneider,Personal,Erfurt,Professional,Vollzeit,1.0,1988,2023-02-01,2023-07-31,Arbeitgeberkündigung
+E00673,Hannah Fischer,Qualitätssicherung,Kassel,Senior,Befristet,1.0,1992,2023-03-01,2025-05-31,Eigenkündigung
 E00674,Felix Nowak,IT,Erfurt,Professional,Befristet,1.0,2000,2023-03-15,2023-11-30,Befristung ausgelaufen
 E00675,Lisa Schröder,IT,Kassel,Einstieg,Vollzeit,1.0,1992,2023-03-01,,
 E00676,Niklas Schulz,Logistik,Fulda,Einstieg,Befristet,1.0,1989,2023-03-01,,
 E00677,Sophie Müller,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1996,2023-03-15,,
 E00678,Paul Schmitt,Entwicklung,Erfurt,Professional,Befristet,1.0,1999,2023-03-01,2025-10-31,Befristung ausgelaufen
 E00679,Paul Hofmann,Entwicklung,Kassel,Professional,Vollzeit,1.0,1995,2023-03-15,2024-05-31,Aufhebungsvertrag
-E00680,Thomas Müller,Produktion,Fulda,Einstieg,Werkstudent,0.5,1998,2023-04-01,2024-03-31,Kündigung Arbeitgeber
+E00680,Thomas Müller,Produktion,Fulda,Einstieg,Werkstudent,0.5,1998,2023-04-01,2024-03-31,Arbeitgeberkündigung
 E00681,Laura Meier,Personal,Erfurt,Professional,Vollzeit,1.0,2002,2023-04-15,,
 E00682,Laura Fischer,Produktion,Erfurt,Einstieg,Befristet,1.0,1987,2023-04-01,2024-06-30,Befristung ausgelaufen
 E00683,Julia Müller,Produktion,Fulda,Einstieg,Werkstudent,0.5,2001,2023-04-01,2024-11-30,Befristung ausgelaufen
 E00684,Nadine Wagner,Produktion,Kassel,Teamleitung,Vollzeit,1.0,1982,2023-04-15,,
-E00685,Nadine Becker,Entwicklung,Kassel,Einstieg,Vollzeit,1.0,2005,2023-04-01,2024-08-31,Kündigung Arbeitgeber
+E00685,Nadine Becker,Entwicklung,Kassel,Einstieg,Vollzeit,1.0,2005,2023-04-01,2024-08-31,Arbeitgeberkündigung
 E00686,Ayse Weber,Vertrieb,Fulda,Teamleitung,Vollzeit,1.0,1971,2023-04-01,,
-E00687,Laura Krause,Produktion,Erfurt,Senior,Vollzeit,1.0,1978,2023-05-01,2024-10-31,Kündigung Arbeitgeber
+E00687,Laura Krause,Produktion,Erfurt,Senior,Vollzeit,1.0,1978,2023-05-01,2024-10-31,Arbeitgeberkündigung
 E00688,Sebastian Lange,Logistik,Erfurt,Senior,Befristet,1.0,1984,2023-05-01,,
 E00689,Tim Wolf,Vertrieb,Kassel,Professional,Vollzeit,1.0,1994,2023-05-01,,
 E00690,Felix Köhler,Produktion,Fulda,Senior,Vollzeit,1.0,1990,2023-05-01,,
 E00691,Niklas Schmitt,IT,Erfurt,Senior,Befristet,1.0,1995,2023-05-01,,
 E00692,Elena Schulze,Personal,Fulda,Senior,Teilzeit,0.6,1991,2023-05-01,,
-E00693,Florian Nowak,Logistik,Fulda,Senior,Vollzeit,1.0,1988,2023-05-15,2025-03-31,Kündigung Arbeitnehmer
+E00693,Florian Nowak,Logistik,Fulda,Senior,Vollzeit,1.0,1988,2023-05-15,2025-03-31,Eigenkündigung
 E00694,Andreas Lehmann,Personal,Fulda,Einstieg,Werkstudent,0.5,2002,2023-05-01,2024-05-31,Befristung ausgelaufen
-E00695,Lena Schulze,Produktion,Kassel,Einstieg,Vollzeit,1.0,1996,2023-05-01,2023-07-31,Kündigung Arbeitnehmer
+E00695,Lena Schulze,Produktion,Kassel,Einstieg,Vollzeit,1.0,1996,2023-05-01,2023-07-31,Eigenkündigung
 E00696,Felix Bauer,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,1993,2023-05-15,,
-E00697,Lena Klein,Vertrieb,Erfurt,Senior,Vollzeit,1.0,1999,2023-05-15,2024-03-31,Kündigung Arbeitnehmer
+E00697,Lena Klein,Vertrieb,Erfurt,Senior,Vollzeit,1.0,1999,2023-05-15,2024-03-31,Eigenkündigung
 E00698,Hannah Müller,Produktion,Kassel,Einstieg,Vollzeit,1.0,1998,2023-05-01,,
 E00699,Ayse Fischer,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,2005,2023-06-15,,
 E00700,Simon Horvath,Produktion,Erfurt,Professional,Vollzeit,1.0,1993,2023-06-01,,
-E00701,Simon Schulz,Finanzen,Fulda,Einstieg,Teilzeit,0.6,2005,2023-06-01,2024-08-31,Kündigung Arbeitnehmer
+E00701,Simon Schulz,Finanzen,Fulda,Einstieg,Teilzeit,0.6,2005,2023-06-01,2024-08-31,Eigenkündigung
 E00702,Lukas Schäfer,Personal,Erfurt,Professional,Vollzeit,1.0,2005,2023-06-01,,
 E00703,Sebastian Wagner,Entwicklung,Kassel,Teamleitung,Vollzeit,1.0,1997,2023-06-01,,
-E00704,Felix Werner,Produktion,Fulda,Professional,Vollzeit,1.0,1993,2023-06-01,2024-07-31,Kündigung Arbeitgeber
+E00704,Felix Werner,Produktion,Fulda,Professional,Vollzeit,1.0,1993,2023-06-01,2024-07-31,Arbeitgeberkündigung
 E00705,Sebastian Dimitrov,Entwicklung,Fulda,Professional,Vollzeit,1.0,1996,2023-06-01,2023-11-30,Aufhebungsvertrag
 E00706,Anna Meier,Produktion,Erfurt,Professional,Vollzeit,1.0,2000,2023-06-01,2025-01-31,Aufhebungsvertrag
 E00707,Lisa Neumann,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,2000,2023-06-01,,
 E00708,Markus Weber,Logistik,Fulda,Senior,Befristet,1.0,1991,2023-07-01,,
-E00709,Nele Herrmann,Produktion,Fulda,Professional,Vollzeit,1.0,1990,2023-07-01,2025-04-30,Kündigung Arbeitgeber
+E00709,Nele Herrmann,Produktion,Fulda,Professional,Vollzeit,1.0,1990,2023-07-01,2025-04-30,Arbeitgeberkündigung
 E00710,Paul Koch,Entwicklung,Erfurt,Professional,Vollzeit,1.0,2000,2023-07-01,,
-E00711,Laura Yilmaz,Entwicklung,Fulda,Bereichsleitung,Vollzeit,1.0,1983,2023-07-01,2024-03-31,Kündigung Arbeitnehmer
+E00711,Laura Yilmaz,Entwicklung,Fulda,Bereichsleitung,Vollzeit,1.0,1983,2023-07-01,2024-03-31,Eigenkündigung
 E00712,Jan Schäfer,Personal,Fulda,Teamleitung,Vollzeit,1.0,1986,2023-07-15,,
-E00713,Michael Schneider,Produktion,Fulda,Senior,Teilzeit,0.6,1995,2023-07-01,2025-03-31,Kündigung Arbeitgeber
+E00713,Michael Schneider,Produktion,Fulda,Senior,Teilzeit,0.6,1995,2023-07-01,2025-03-31,Arbeitgeberkündigung
 E00714,Sebastian Wolf,Entwicklung,Fulda,Bereichsleitung,Vollzeit,1.0,1978,2023-07-01,,
 E00715,Paul Schmid,Vertrieb,Erfurt,Professional,Vollzeit,1.0,1980,2023-07-01,,
 E00716,Leon Fischer,Produktion,Fulda,Bereichsleitung,Vollzeit,1.0,1971,2023-07-01,,
 E00717,Markus Herrmann,Logistik,Kassel,Einstieg,Werkstudent,0.5,2000,2023-07-15,2023-10-31,Befristung ausgelaufen
 E00718,Julia Weber,Produktion,Fulda,Senior,Vollzeit,1.0,1995,2023-08-01,,
-E00719,Piotr Hofmann,Produktion,Erfurt,Senior,Vollzeit,1.0,1994,2023-08-01,2025-01-31,Kündigung Arbeitnehmer
+E00719,Piotr Hofmann,Produktion,Erfurt,Senior,Vollzeit,1.0,1994,2023-08-01,2025-01-31,Eigenkündigung
 E00720,Felix Kowalski,IT,Erfurt,Senior,Vollzeit,1.0,1989,2023-08-01,,
 E00721,Daniel Nowak,Logistik,Fulda,Professional,Teilzeit,0.6,2000,2023-09-01,,
-E00722,Marie Braun,Entwicklung,Fulda,Professional,Vollzeit,1.0,1991,2023-09-01,2024-09-30,Kündigung Arbeitnehmer
+E00722,Marie Braun,Entwicklung,Fulda,Professional,Vollzeit,1.0,1991,2023-09-01,2024-09-30,Eigenkündigung
 E00723,Mehmet Wolf,Produktion,Fulda,Professional,Befristet,1.0,2004,2023-09-01,2024-12-31,Befristung ausgelaufen
 E00724,Jan Klein,Finanzen,Erfurt,Senior,Teilzeit,0.6,1993,2023-09-15,,
-E00725,Johanna Hoffmann,Vertrieb,Kassel,Senior,Vollzeit,1.0,1996,2023-09-01,2024-03-31,Kündigung Arbeitnehmer
+E00725,Johanna Hoffmann,Vertrieb,Kassel,Senior,Vollzeit,1.0,1996,2023-09-01,2024-03-31,Eigenkündigung
 E00726,Tim Dimitrov,IT,Kassel,Senior,Vollzeit,1.0,1999,2023-09-01,,
 E00727,Emma Werner,IT,Fulda,Einstieg,Vollzeit,1.0,1994,2023-09-01,,
 E00728,Tim Köhler,Produktion,Fulda,Einstieg,Vollzeit,1.0,2005,2023-10-01,,
 E00729,Max Werner,IT,Fulda,Professional,Teilzeit,0.6,1999,2023-10-01,,
 E00730,Niklas Werner,Produktion,Kassel,Senior,Teilzeit,0.6,1996,2023-10-01,,
-E00731,Thomas Schulze,Produktion,Fulda,Einstieg,Vollzeit,1.0,1985,2023-10-01,2024-12-31,Kündigung Arbeitnehmer
+E00731,Thomas Schulze,Produktion,Fulda,Einstieg,Vollzeit,1.0,1985,2023-10-01,2024-12-31,Eigenkündigung
 E00732,Sandra Schulze,Entwicklung,Erfurt,Professional,Vollzeit,1.0,1999,2023-10-01,,
 E00733,Tobias Schulze,Produktion,Kassel,Senior,Vollzeit,1.0,1986,2023-10-01,,
 E00734,Sandra Müller,Personal,Kassel,Einstieg,Werkstudent,0.5,2000,2023-10-15,2024-03-31,Befristung ausgelaufen
-E00735,Christina Dimitrov,Produktion,Fulda,Professional,Vollzeit,1.0,1995,2023-10-15,2024-11-30,Kündigung Arbeitgeber
+E00735,Christina Dimitrov,Produktion,Fulda,Professional,Vollzeit,1.0,1995,2023-10-15,2024-11-30,Arbeitgeberkündigung
 E00736,Mia Hoffmann,Produktion,Kassel,Bereichsleitung,Befristet,1.0,1977,2023-10-01,2025-06-30,Befristung ausgelaufen
-E00737,Hannah Richter,Logistik,Fulda,Professional,Vollzeit,1.0,2003,2023-11-15,2024-02-29,Kündigung Arbeitnehmer
+E00737,Hannah Richter,Logistik,Fulda,Professional,Vollzeit,1.0,2003,2023-11-15,2024-02-29,Eigenkündigung
 E00738,Nadine Richter,IT,Fulda,Einstieg,Teilzeit,0.6,2002,2023-11-01,,
-E00739,Leon Horvath,Produktion,Fulda,Senior,Vollzeit,1.0,1990,2023-11-01,2024-09-30,Kündigung Arbeitgeber
+E00739,Leon Horvath,Produktion,Fulda,Senior,Vollzeit,1.0,1990,2023-11-01,2024-09-30,Arbeitgeberkündigung
 E00740,Tobias Walter,Vertrieb,Fulda,Professional,Vollzeit,1.0,1998,2023-11-01,,
 E00741,Nele Meier,Produktion,Kassel,Professional,Vollzeit,1.0,2002,2023-11-15,,
 E00742,Michael Klein,Logistik,Kassel,Teamleitung,Vollzeit,1.0,1996,2023-11-01,,
@@ -745,8 +745,8 @@ E00743,Melanie Maier,Produktion,Erfurt,Einstieg,Teilzeit,0.6,2000,2023-11-01,,
 E00744,David Wagner,Produktion,Erfurt,Professional,Vollzeit,1.0,2004,2023-11-15,,
 E00745,Nele Schulz,Personal,Kassel,Professional,Teilzeit,0.6,1996,2023-12-15,,
 E00746,Leon Richter,Finanzen,Fulda,Einstieg,Teilzeit,0.6,1999,2023-12-15,,
-E00747,Christina Herrmann,Logistik,Fulda,Einstieg,Vollzeit,1.0,1999,2023-12-01,2025-01-31,Kündigung Arbeitnehmer
-E00748,Leon Werner,Entwicklung,Erfurt,Professional,Teilzeit,0.6,1994,2023-12-15,2024-07-31,Kündigung Arbeitnehmer
+E00747,Christina Herrmann,Logistik,Fulda,Einstieg,Vollzeit,1.0,1999,2023-12-01,2025-01-31,Eigenkündigung
+E00748,Leon Werner,Entwicklung,Erfurt,Professional,Teilzeit,0.6,1994,2023-12-15,2024-07-31,Eigenkündigung
 E00749,Sandra Koch,Vertrieb,Kassel,Einstieg,Vollzeit,1.0,2004,2024-01-01,,
 E00750,Tim Krause,Produktion,Erfurt,Einstieg,Werkstudent,0.5,2001,2024-01-01,,
 E00751,Nadine Schmitt,Finanzen,Fulda,Einstieg,Vollzeit,1.0,2004,2024-01-15,,
@@ -762,25 +762,25 @@ E00760,Marie Wagner,Produktion,Fulda,Professional,Befristet,1.0,1994,2024-02-01,
 E00761,Anna Schröder,Logistik,Fulda,Einstieg,Vollzeit,1.0,2004,2024-02-01,2025-11-30,Aufhebungsvertrag
 E00762,Felix Herrmann,Produktion,Kassel,Teamleitung,Vollzeit,1.0,1992,2024-02-15,,
 E00763,Piotr Becker,Finanzen,Fulda,Einstieg,Werkstudent,0.5,2001,2024-03-01,2024-10-31,Befristung ausgelaufen
-E00764,Andreas Popescu,Produktion,Fulda,Senior,Vollzeit,1.0,1992,2024-03-01,2025-03-31,Kündigung Arbeitnehmer
+E00764,Andreas Popescu,Produktion,Fulda,Senior,Vollzeit,1.0,1992,2024-03-01,2025-03-31,Eigenkündigung
 E00765,David Schmitt,Qualitätssicherung,Fulda,Einstieg,Werkstudent,0.5,2002,2024-03-01,2024-06-30,Befristung ausgelaufen
-E00766,Simon Schmid,Vertrieb,Erfurt,Senior,Vollzeit,1.0,1993,2024-03-01,2024-06-30,Kündigung Arbeitnehmer
+E00766,Simon Schmid,Vertrieb,Erfurt,Senior,Vollzeit,1.0,1993,2024-03-01,2024-06-30,Eigenkündigung
 E00767,Michael Köhler,Logistik,Fulda,Einstieg,Vollzeit,1.0,2003,2024-03-01,,
-E00768,Laura Becker,Vertrieb,Kassel,Professional,Vollzeit,1.0,2001,2024-03-01,2024-08-31,Kündigung Arbeitnehmer
+E00768,Laura Becker,Vertrieb,Kassel,Professional,Vollzeit,1.0,2001,2024-03-01,2024-08-31,Eigenkündigung
 E00769,Niklas Dimitrov,Vertrieb,Fulda,Senior,Vollzeit,1.0,1984,2024-03-01,,
 E00770,Felix Schäfer,Entwicklung,Erfurt,Teamleitung,Vollzeit,1.0,1994,2024-03-01,,
 E00771,Markus Weber,Personal,Kassel,Teamleitung,Vollzeit,1.0,1990,2024-03-15,,
 E00772,Tim Müller,Produktion,Erfurt,Professional,Vollzeit,1.0,1996,2024-03-15,,
 E00773,Petra Meier,Personal,Fulda,Professional,Vollzeit,1.0,1989,2024-03-01,,
-E00774,Marie Meier,Logistik,Erfurt,Senior,Teilzeit,0.6,1993,2024-03-15,2025-08-31,Kündigung Arbeitnehmer
+E00774,Marie Meier,Logistik,Erfurt,Senior,Teilzeit,0.6,1993,2024-03-15,2025-08-31,Eigenkündigung
 E00775,Jan Maier,Entwicklung,Fulda,Einstieg,Werkstudent,0.5,2000,2024-03-15,2024-05-31,Befristung ausgelaufen
-E00776,Thomas Schmid,Qualitätssicherung,Kassel,Professional,Vollzeit,1.0,1987,2024-03-01,2024-07-31,Kündigung Arbeitnehmer
+E00776,Thomas Schmid,Qualitätssicherung,Kassel,Professional,Vollzeit,1.0,1987,2024-03-01,2024-07-31,Eigenkündigung
 E00777,Katharina Schmidt,Personal,Fulda,Professional,Teilzeit,0.6,2000,2024-03-01,,
 E00778,Lisa Walter,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1996,2024-03-15,,
 E00779,Lukas Yilmaz,Produktion,Fulda,Senior,Vollzeit,1.0,1993,2024-03-01,,
 E00780,Thomas Meier,Vertrieb,Fulda,Professional,Vollzeit,1.0,1992,2024-03-01,,
 E00781,Anna Klein,Personal,Fulda,Teamleitung,Vollzeit,1.0,1982,2024-03-01,,
-E00782,Niklas Krause,Finanzen,Kassel,Professional,Vollzeit,1.0,2000,2024-04-01,2025-01-31,Kündigung Arbeitnehmer
+E00782,Niklas Krause,Finanzen,Kassel,Professional,Vollzeit,1.0,2000,2024-04-01,2025-01-31,Eigenkündigung
 E00783,Stefan Müller,Produktion,Fulda,Professional,Vollzeit,1.0,2005,2024-04-01,,
 E00784,Thomas Schmitt,Entwicklung,Fulda,Professional,Vollzeit,1.0,1992,2024-04-01,,
 E00785,Melanie Horvath,Vertrieb,Kassel,Professional,Vollzeit,1.0,1988,2024-04-15,,
@@ -788,15 +788,15 @@ E00786,Tim Krause,Qualitätssicherung,Fulda,Einstieg,Teilzeit,0.6,1994,2024-04-0
 E00787,Mia Schmidt,Entwicklung,Fulda,Teamleitung,Befristet,1.0,1973,2024-04-01,,
 E00788,Laura Walter,Qualitätssicherung,Erfurt,Professional,Vollzeit,1.0,1990,2024-05-01,,
 E00789,Jan Schulz,Entwicklung,Fulda,Einstieg,Teilzeit,0.6,2002,2024-05-01,,
-E00790,Florian Koch,Logistik,Kassel,Professional,Vollzeit,1.0,1995,2024-05-01,2025-10-31,Kündigung Arbeitnehmer
+E00790,Florian Koch,Logistik,Kassel,Professional,Vollzeit,1.0,1995,2024-05-01,2025-10-31,Eigenkündigung
 E00791,Melanie Yilmaz,IT,Fulda,Professional,Vollzeit,1.0,1990,2024-05-01,2024-07-31,Aufhebungsvertrag
 E00792,David Müller,Personal,Erfurt,Professional,Vollzeit,1.0,1989,2024-05-01,,
 E00793,Sebastian Becker,Produktion,Fulda,Senior,Vollzeit,1.0,1980,2024-05-15,,
 E00794,Tobias Schulz,Entwicklung,Erfurt,Professional,Vollzeit,1.0,1998,2024-05-01,,
-E00795,David Klein,Produktion,Fulda,Professional,Teilzeit,0.6,1994,2024-05-01,2025-01-31,Kündigung Arbeitnehmer
+E00795,David Klein,Produktion,Fulda,Professional,Teilzeit,0.6,1994,2024-05-01,2025-01-31,Eigenkündigung
 E00796,Leon Richter,Logistik,Fulda,Einstieg,Vollzeit,1.0,1998,2024-05-01,,
-E00797,Tobias Krause,Produktion,Kassel,Senior,Vollzeit,1.0,1989,2024-05-15,2024-07-31,Kündigung Arbeitgeber
-E00798,Johanna Popescu,Logistik,Fulda,Einstieg,Vollzeit,1.0,1994,2024-05-01,2025-01-31,Kündigung Arbeitnehmer
+E00797,Tobias Krause,Produktion,Kassel,Senior,Vollzeit,1.0,1989,2024-05-15,2024-07-31,Arbeitgeberkündigung
+E00798,Johanna Popescu,Logistik,Fulda,Einstieg,Vollzeit,1.0,1994,2024-05-01,2025-01-31,Eigenkündigung
 E00799,Petra Yilmaz,Produktion,Kassel,Professional,Teilzeit,0.6,1996,2024-05-01,,
 E00800,Anna Müller,Vertrieb,Fulda,Bereichsleitung,Vollzeit,1.0,1980,2024-05-15,,
 E00801,Jan Schulz,Entwicklung,Fulda,Einstieg,Vollzeit,1.0,2001,2024-06-01,,
@@ -806,7 +806,7 @@ E00804,Stefan Yilmaz,Entwicklung,Fulda,Senior,Vollzeit,1.0,1988,2024-06-01,,
 E00805,Simon Koch,Logistik,Erfurt,Bereichsleitung,Vollzeit,1.0,1984,2024-06-01,,
 E00806,Max Becker,Logistik,Erfurt,Senior,Vollzeit,1.0,1989,2024-06-01,,
 E00807,Nele Köhler,Entwicklung,Kassel,Professional,Vollzeit,1.0,1997,2024-06-01,,
-E00808,Jan Schmid,Produktion,Fulda,Einstieg,Vollzeit,1.0,1994,2024-06-01,2024-09-30,Kündigung Arbeitgeber
+E00808,Jan Schmid,Produktion,Fulda,Einstieg,Vollzeit,1.0,1994,2024-06-01,2024-09-30,Arbeitgeberkündigung
 E00809,Anna Richter,Personal,Fulda,Teamleitung,Vollzeit,1.0,1989,2024-06-01,,
 E00810,Florian Schäfer,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,1993,2024-06-15,,
 E00811,Julia Meier,Produktion,Kassel,Bereichsleitung,Vollzeit,1.0,1982,2024-06-01,,
@@ -818,10 +818,10 @@ E00816,Anna Müller,Vertrieb,Fulda,Professional,Vollzeit,1.0,2001,2024-07-01,,
 E00817,Petra Nowak,Personal,Fulda,Professional,Vollzeit,1.0,1994,2024-07-15,,
 E00818,Nele Koch,Personal,Hamburg,Einstieg,Werkstudent,0.5,2001,2024-07-15,,
 E00819,Sophie Schulze,Entwicklung,Fulda,Professional,Vollzeit,1.0,2004,2024-07-01,,
-E00820,Laura Horvath,Logistik,Kassel,Professional,Vollzeit,1.0,1987,2024-07-01,2024-10-31,Kündigung Arbeitgeber
-E00821,Mia Braun,Produktion,Kassel,Professional,Vollzeit,1.0,1986,2024-07-15,2024-09-30,Kündigung Arbeitnehmer
+E00820,Laura Horvath,Logistik,Kassel,Professional,Vollzeit,1.0,1987,2024-07-01,2024-10-31,Arbeitgeberkündigung
+E00821,Mia Braun,Produktion,Kassel,Professional,Vollzeit,1.0,1986,2024-07-15,2024-09-30,Eigenkündigung
 E00822,Lukas Lehmann,Produktion,Fulda,Professional,Vollzeit,1.0,1998,2024-07-15,,
-E00823,Hannah Meier,Vertrieb,Erfurt,Einstieg,Vollzeit,1.0,1985,2024-07-01,2025-02-28,Kündigung Arbeitnehmer
+E00823,Hannah Meier,Vertrieb,Erfurt,Einstieg,Vollzeit,1.0,1985,2024-07-01,2025-02-28,Eigenkündigung
 E00824,Simon Kowalski,Produktion,Hamburg,Professional,Vollzeit,1.0,1999,2024-07-01,,
 E00825,Niklas Meyer,Produktion,Hamburg,Einstieg,Vollzeit,1.0,2005,2024-07-01,,
 E00826,Lena Horvath,Entwicklung,Fulda,Senior,Teilzeit,0.6,1990,2024-07-15,,
@@ -839,8 +839,8 @@ E00837,Marie Dimitrov,IT,Kassel,Einstieg,Vollzeit,1.0,2002,2024-08-01,,
 E00838,Piotr Becker,Personal,Fulda,Bereichsleitung,Vollzeit,1.0,1971,2024-08-01,,
 E00839,Elena Müller,Produktion,Fulda,Senior,Vollzeit,1.0,1978,2024-08-15,,
 E00840,Anna Nowak,Finanzen,Hamburg,Teamleitung,Vollzeit,1.0,1995,2024-08-15,,
-E00841,Petra Horvath,Produktion,Kassel,Professional,Vollzeit,1.0,1995,2024-08-15,2024-09-30,Kündigung Arbeitgeber
-E00842,Elena Lehmann,Personal,Fulda,Professional,Vollzeit,1.0,2000,2024-09-15,2025-01-31,Kündigung Arbeitgeber
+E00841,Petra Horvath,Produktion,Kassel,Professional,Vollzeit,1.0,1995,2024-08-15,2024-09-30,Arbeitgeberkündigung
+E00842,Elena Lehmann,Personal,Fulda,Professional,Vollzeit,1.0,2000,2024-09-15,2025-01-31,Arbeitgeberkündigung
 E00843,Felix Dimitrov,Produktion,Fulda,Professional,Vollzeit,1.0,2000,2024-09-01,,
 E00844,Daniel Schneider,IT,Fulda,Senior,Teilzeit,0.6,1992,2024-09-01,,
 E00845,Hannah Braun,Logistik,Hamburg,Professional,Befristet,1.0,1996,2024-09-01,2025-10-31,Befristung ausgelaufen
@@ -851,23 +851,23 @@ E00849,Mehmet Köhler,Vertrieb,Fulda,Senior,Vollzeit,1.0,1990,2024-09-15,,
 E00850,Jonas Nowak,Personal,Fulda,Professional,Vollzeit,1.0,2003,2024-09-01,,
 E00851,Thomas Popescu,Finanzen,Kassel,Professional,Vollzeit,1.0,1996,2024-09-01,,
 E00852,Sebastian Richter,Personal,Kassel,Professional,Vollzeit,1.0,2003,2024-09-01,,
-E00853,Anna Braun,Personal,Hamburg,Senior,Vollzeit,1.0,1992,2024-09-01,2024-11-30,Kündigung Arbeitnehmer
+E00853,Anna Braun,Personal,Hamburg,Senior,Vollzeit,1.0,1992,2024-09-01,2024-11-30,Eigenkündigung
 E00854,Melanie Lange,Produktion,Fulda,Bereichsleitung,Teilzeit,0.6,1983,2024-09-01,,
 E00855,Thomas Klein,Produktion,Fulda,Professional,Vollzeit,1.0,1992,2024-09-01,,
 E00856,Piotr Richter,IT,Fulda,Senior,Teilzeit,0.6,1988,2024-09-01,,
 E00857,Julia Wagner,Qualitätssicherung,Erfurt,Professional,Vollzeit,1.0,1984,2024-09-01,,
 E00858,Hannah Horvath,Personal,Hamburg,Einstieg,Vollzeit,1.0,1992,2024-09-15,,
-E00859,Melanie Kowalski,Personal,Fulda,Professional,Vollzeit,1.0,1991,2024-09-15,2025-01-31,Kündigung Arbeitnehmer
-E00860,Melanie Weber,Finanzen,Fulda,Senior,Vollzeit,1.0,1988,2024-10-15,2024-11-30,Kündigung Arbeitnehmer
+E00859,Melanie Kowalski,Personal,Fulda,Professional,Vollzeit,1.0,1991,2024-09-15,2025-01-31,Eigenkündigung
+E00860,Melanie Weber,Finanzen,Fulda,Senior,Vollzeit,1.0,1988,2024-10-15,2024-11-30,Eigenkündigung
 E00861,Emma Becker,Vertrieb,Hamburg,Senior,Teilzeit,0.6,1984,2024-10-01,,
-E00862,Sarah Weber,Produktion,Hamburg,Professional,Teilzeit,0.6,1999,2024-10-01,2025-08-31,Kündigung Arbeitnehmer
+E00862,Sarah Weber,Produktion,Hamburg,Professional,Teilzeit,0.6,1999,2024-10-01,2025-08-31,Eigenkündigung
 E00863,Sophie Richter,IT,Erfurt,Professional,Vollzeit,1.0,1997,2024-10-01,,
-E00864,Marie Köhler,Vertrieb,Fulda,Einstieg,Teilzeit,0.6,1995,2024-10-15,2025-11-30,Kündigung Arbeitnehmer
+E00864,Marie Köhler,Vertrieb,Fulda,Einstieg,Teilzeit,0.6,1995,2024-10-15,2025-11-30,Eigenkündigung
 E00865,Tim Popescu,Logistik,Kassel,Bereichsleitung,Befristet,1.0,1977,2024-11-01,2025-01-31,Befristung ausgelaufen
 E00866,Johanna Horvath,Produktion,Fulda,Senior,Vollzeit,1.0,1988,2024-11-15,,
 E00867,Sophie Schneider,Personal,Kassel,Einstieg,Teilzeit,0.6,2000,2024-11-01,,
 E00868,Lena Meier,Produktion,Kassel,Einstieg,Vollzeit,1.0,1997,2024-11-01,,
-E00869,Tim Walter,Finanzen,Hamburg,Einstieg,Vollzeit,1.0,2003,2024-11-01,2025-09-30,Kündigung Arbeitnehmer
+E00869,Tim Walter,Finanzen,Hamburg,Einstieg,Vollzeit,1.0,2003,2024-11-01,2025-09-30,Eigenkündigung
 E00870,Michael Schulz,Produktion,Kassel,Senior,Vollzeit,1.0,1984,2024-11-01,,
 E00871,Leon Herrmann,Entwicklung,Hamburg,Senior,Vollzeit,1.0,1987,2024-11-01,,
 E00872,Leon Lange,Entwicklung,Fulda,Professional,Vollzeit,1.0,1991,2024-11-15,,
@@ -879,7 +879,7 @@ E00877,David Schulze,Produktion,Erfurt,Professional,Vollzeit,1.0,1999,2024-12-01
 E00878,Melanie Becker,Produktion,Kassel,Einstieg,Vollzeit,1.0,2001,2024-12-01,,
 E00879,Florian Köhler,Qualitätssicherung,Fulda,Professional,Vollzeit,1.0,2003,2024-12-01,,
 E00880,Lukas Becker,IT,Erfurt,Professional,Vollzeit,1.0,2005,2024-12-15,,
-E00881,Niklas Lange,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1991,2024-12-01,2025-09-30,Kündigung Arbeitnehmer
+E00881,Niklas Lange,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1991,2024-12-01,2025-09-30,Eigenkündigung
 E00882,Johanna Dimitrov,Produktion,Fulda,Bereichsleitung,Teilzeit,0.6,1985,2025-01-01,,
 E00883,Claudia Klein,Produktion,Fulda,Teamleitung,Vollzeit,1.0,1987,2025-01-01,,
 E00884,Sebastian Schröder,Personal,Fulda,Professional,Befristet,1.0,1993,2025-01-01,,
@@ -905,7 +905,7 @@ E00903,Sandra Schulz,IT,Fulda,Einstieg,Werkstudent,0.5,2003,2025-02-01,,
 E00904,Florian Braun,Produktion,Fulda,Teamleitung,Teilzeit,0.6,1988,2025-02-15,,
 E00905,Lukas Wagner,Produktion,Hamburg,Professional,Vollzeit,1.0,2001,2025-03-01,,
 E00906,Tobias Krause,Logistik,Fulda,Bereichsleitung,Teilzeit,0.6,1974,2025-03-01,2025-05-31,Aufhebungsvertrag
-E00907,Anna Hoffmann,Produktion,Erfurt,Professional,Vollzeit,1.0,2002,2025-03-01,2025-07-31,Kündigung Arbeitgeber
+E00907,Anna Hoffmann,Produktion,Erfurt,Professional,Vollzeit,1.0,2002,2025-03-01,2025-07-31,Arbeitgeberkündigung
 E00908,Claudia Richter,Produktion,Kassel,Einstieg,Werkstudent,0.5,2000,2025-03-01,2025-05-31,Befristung ausgelaufen
 E00909,Christina Kowalski,Logistik,Hamburg,Senior,Vollzeit,1.0,1987,2025-03-01,,
 E00910,Mia Schneider,Personal,Kassel,Professional,Befristet,1.0,1994,2025-03-01,2025-08-31,Befristung ausgelaufen
@@ -917,11 +917,11 @@ E00915,Thomas Schmitt,Vertrieb,Kassel,Einstieg,Teilzeit,0.6,2001,2025-03-01,,
 E00916,Johanna Kowalski,Finanzen,Kassel,Teamleitung,Vollzeit,1.0,1987,2025-04-15,,
 E00917,David Müller,Entwicklung,Kassel,Teamleitung,Vollzeit,1.0,1986,2025-04-01,,
 E00918,Ayse Weber,Produktion,Kassel,Einstieg,Vollzeit,1.0,2007,2025-04-01,,
-E00919,Thomas Lehmann,Produktion,Hamburg,Professional,Vollzeit,1.0,1992,2025-04-01,2025-11-30,Kündigung Arbeitnehmer
+E00919,Thomas Lehmann,Produktion,Hamburg,Professional,Vollzeit,1.0,1992,2025-04-01,2025-11-30,Eigenkündigung
 E00920,Sarah Richter,IT,Hamburg,Professional,Vollzeit,1.0,1983,2025-04-15,,
 E00921,Marie Dimitrov,Entwicklung,Hamburg,Einstieg,Vollzeit,1.0,1995,2025-04-01,,
 E00922,Leon Koch,Vertrieb,Fulda,Einstieg,Vollzeit,1.0,1991,2025-04-01,,
-E00923,Andreas Krause,Logistik,Fulda,Professional,Vollzeit,1.0,1990,2025-04-15,2025-09-30,Kündigung Arbeitnehmer
+E00923,Andreas Krause,Logistik,Fulda,Professional,Vollzeit,1.0,1990,2025-04-15,2025-09-30,Eigenkündigung
 E00924,Tobias Hofmann,Produktion,Hamburg,Teamleitung,Teilzeit,0.6,1996,2025-04-15,,
 E00925,Tim Wolf,IT,Fulda,Professional,Vollzeit,1.0,2002,2025-05-01,,
 E00926,Claudia Koch,Produktion,Hamburg,Senior,Teilzeit,0.6,1988,2025-05-01,,

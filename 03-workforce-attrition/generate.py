@@ -73,9 +73,9 @@ LAST_NAMES = [
     "Yilmaz", "Nowak", "Kowalski", "Popescu", "Horvath", "Dimitrov",
 ]
 
-REASONS_VOLUNTARY = ["Kündigung Arbeitnehmer", "Aufhebungsvertrag"]
+REASONS_VOLUNTARY = ["Eigenkündigung", "Aufhebungsvertrag"]
 REASON_END_OF_TERM = "Befristung ausgelaufen"
-REASON_EMPLOYER = "Kündigung Arbeitgeber"
+REASON_EMPLOYER = "Arbeitgeberkündigung"
 REASON_RETIREMENT = "Ruhestand"
 
 # low bound in months, high bound exclusive, label, sort
