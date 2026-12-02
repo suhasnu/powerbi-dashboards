@@ -1,0 +1,7 @@
+expression DataFolder = "C:\Users\suhas\powerbi-dashboards\02-budget-vs-actual\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d16023e1-1b21-4cac-a21a-884a631b6d21
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,12 @@
+relationship 479c46f2-efce-466d-a28d-808e621acac6
+	fromColumn: fct_postings.posting_date
+	toColumn: dim_date.date
+
+relationship 57fe0d3c-bc11-4f26-810c-70e54b5ff461
+	fromColumn: fct_postings.cost_center_id
+	toColumn: dim_cost_center.cost_center_id
+
+relationship 8f740a9f-5a35-4946-9ca6-d9deda1fb96e
+	fromColumn: fct_postings.account_id
+	toColumn: dim_account.account_id
+
