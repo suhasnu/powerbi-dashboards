@@ -1,27 +1,49 @@
 table _Measures
-	lineageTag: 887be0ef-29ee-4c19-944a-e65ab7306379
+	lineageTag: 7e1c4a9b-5d02-4f31-8a67-2bc9f3e48d10
 
+	/// Euro amount of the selected scenario. Use it together with the Scenario field, otherwise it adds Actual, Budget and Forecast together.
 	measure Amount = SUM ( fct_postings[amount] )
 		formatString: #,##0
-		isHidden
-		lineageTag: 4dbd0565-2b32-4852-9edb-5259195acdec
+		lineageTag: 1f8a2d47-9c63-4e05-b218-6ad470e39f52
 
-		changedProperty = IsHidden
-
-	measure Actual = CALCULATE ( [Amount], fct_postings[scenario] = "Actual" )
+	/// Number of rows in the selected scenario. Only Actual rows are real documents; Budget and Forecast are one row per month.
+	measure 'Posting Count' = COUNTROWS ( fct_postings )
 		formatString: #,##0
-		lineageTag: cef6053f-2ba6-4ea1-94c9-6259e7865611
+		lineageTag: 3b6e9015-47fa-4c88-9d31-05e8b7126cad
 
-	measure 'Posting Count' = CALCULATE ( COUNTROWS ( fct_postings ), fct_postings[scenario] = "Actual" )
+	/// Cost centres whose own cost accounts came out above budget. Cost centres with no budget at all are left out rather than counted as overspending.
+	measure 'Cost Centres over Budget' =
+			VAR Summary =
+				ADDCOLUMNS (
+					VALUES ( dim_cost_center[cost_center_id] ),
+					"@actual", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Actual", dim_account[account_type] = "Cost" ),
+					"@budget", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Budget", dim_account[account_type] = "Cost" )
+				)
+			RETURN
+				COUNTROWS ( FILTER ( Summary, NOT ISBLANK ( [@budget] ) && [@actual] > [@budget] ) )
 		formatString: #,##0
-		lineageTag: 2a545cb6-10cf-4374-92f7-0a5ca069a65f
+		lineageTag: 5c47e2f8-6b19-4a73-bc50-9e2817d4f6ab
+
+	/// Accounts that were posted to but never planned. Anything above zero means a variance cannot be worked out for part of the figures.
+	measure 'Accounts without Budget' =
+			VAR Checked =
+				ADDCOLUMNS (
+					VALUES ( dim_account[account_id] ),
+					"@actual", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Actual" ),
+					"@budget", CALCULATE ( SUM ( fct_postings[amount] ), fct_postings[scenario] = "Budget" )
+				)
+			RETURN
+				COUNTROWS ( FILTER ( Checked, NOT ISBLANK ( [@actual] ) && ISBLANK ( [@budget] ) ) )
+		formatString: #,##0
+		lineageTag: 8d30f6c1-2e85-4b97-a641-7fb52c0e9318
 
 	column dummy
 		dataType: int64
 		isHidden
 		formatString: 0
-		lineageTag: 4f097d41-d641-4733-b9ca-6042f79f562e
+		lineageTag: 9a52b7e4-0c38-4d16-852f-3e4c81b6da07
 		summarizeBy: none
+		isNameInferred
 		sourceColumn: [dummy]
 
 		changedProperty = IsHidden
@@ -32,5 +54,5 @@ table _Measures
 		mode: import
 		source = ROW ( "dummy", 1 )
 
-	annotation PBI_Id = 50d92ce9b75046b3
+	annotation PBI_Id = 4c7e91a2b5d03f68
 
