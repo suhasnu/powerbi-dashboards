@@ -58,13 +58,6 @@
       "categoryAxis": [
         {
           "properties": {
-            "concatenateLabels": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
             "maxMarginFactor": {
               "expr": {
                 "Literal": {
