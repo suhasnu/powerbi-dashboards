@@ -10,3 +10,11 @@ relationship 5213c676-a6ab-4a4c-9a88-ef09bbf6d734
 	fromColumn: dim_employee.department
 	toColumn: dim_department.department
 
+relationship c9bf3643-ca8c-4603-95a7-12b9ab4a8b4f
+	fromColumn: fct_headcount.tenure_band
+	toColumn: dim_tenure_band.tenure_band
+
+relationship e2716623-ed0c-43af-96c7-a6e088cb28ce
+	fromColumn: fct_headcount.age_band
+	toColumn: dim_age_band.age_band
+

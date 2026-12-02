@@ -78,6 +78,23 @@ REASON_END_OF_TERM = "Befristung ausgelaufen"
 REASON_EMPLOYER = "Kündigung Arbeitgeber"
 REASON_RETIREMENT = "Ruhestand"
 
+# low bound in months, high bound exclusive, label, sort
+TENURE_BANDS = [
+    (0, 12, "unter 1 Jahr", 1),
+    (12, 24, "1 bis 2 Jahre", 2),
+    (24, 60, "2 bis 5 Jahre", 3),
+    (60, 120, "5 bis 10 Jahre", 4),
+    (120, 240, "10 bis 20 Jahre", 5),
+    (240, 10 ** 6, "über 20 Jahre", 6),
+]
+AGE_BANDS = [
+    (0, 30, "unter 30", 1),
+    (30, 40, "30 bis 39", 2),
+    (40, 50, "40 bis 49", 3),
+    (50, 60, "50 bis 59", 4),
+    (60, 200, "60 und älter", 5),
+]
+
 RETIREMENT_AGE = 64
 RETIREMENT_HAZARD = 0.10
 BASE_MONTHLY_HAZARD = 0.0085
@@ -104,6 +121,10 @@ def pick(rng, options):
 
 def months_between(a: date, b: date) -> int:
     return (b.year - a.year) * 12 + (b.month - a.month)
+
+
+def band(value: int, bands) -> str:
+    return next(label for lo, hi, label, _sort in bands if lo <= value < hi)
 
 
 def hazard(emp: dict, ms: date) -> float:
@@ -231,6 +252,8 @@ def build(seed: int = SEED) -> dict[str, pd.DataFrame]:
             snapshots.append({
                 "month_start": ms,
                 "employee_id": emp["employee_id"],
+                "tenure_band": band(max(0, months_between(emp["hire_date"], ms)), TENURE_BANDS),
+                "age_band": band(max(0, ms.year - emp["birth_year"]), AGE_BANDS),
                 "fte": emp["fte"],
                 "is_joiner": emp["employee_id"] in joiners,
                 "is_leaver": emp["employee_id"] in leavers_this_month,
@@ -262,9 +285,15 @@ def build(seed: int = SEED) -> dict[str, pd.DataFrame]:
     ], ignore_index=True)
 
     fct = pd.DataFrame(snapshots)
+    tenure_band_dim = pd.DataFrame(
+        [{"tenure_band": label, "tenure_band_sort": sort} for _lo, _hi, label, sort in TENURE_BANDS])
+    age_band_dim = pd.DataFrame(
+        [{"age_band": label, "age_band_sort": sort} for _lo, _hi, label, sort in AGE_BANDS])
 
     return {
         "dim_date": build_dim_date(),
+        "dim_tenure_band": tenure_band_dim,
+        "dim_age_band": age_band_dim,
         "dim_employee": employees,
         "dim_department": departments,
         "dim_security": security,
