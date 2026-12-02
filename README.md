@@ -6,7 +6,7 @@ short README. One shared theme in `theme/`.
 | # | Project | What it exercises |
 |---|---|---|
 | 01 | [Sales and profitability](01-sales-profitability/) | Star schema, time intelligence, Pareto |
-| 02 | Budget versus actual | Variance, calculation groups |
+| 02 | [Budget versus actual](02-budget-vs-actual/) | Variance, calculation groups |
 | 03 | Workforce and attrition | Cohorts, row-level security |
 | 04 | Logistics and delivery | What-if parameters |
 
