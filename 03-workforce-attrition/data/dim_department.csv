@@ -1,0 +1,9 @@
+department,division,head_of_department,head_email
+Produktion,Operations,Jonas Schäfer,jonas.schaefer@example.de
+Logistik,Operations,Sophie Wagner,sophie.wagner@example.de
+Qualitätssicherung,Operations,Marie Herrmann,marie.herrmann@example.de
+Vertrieb,Markt,Melanie Schäfer,melanie.schaefer@example.de
+Entwicklung,Technik,Lisa Neumann,lisa.neumann@example.de
+IT,Technik,David Horvath,david.horvath@example.de
+Finanzen,Verwaltung,Mehmet Dimitrov,mehmet.dimitrov@example.de
+Personal,Verwaltung,Lisa Herrmann,lisa.herrmann@example.de
