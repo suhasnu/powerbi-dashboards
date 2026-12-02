@@ -40,7 +40,7 @@ table dim_channel
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\dim_channel.csv"),[Delimiter=",", Columns=4, Encoding=1252, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"channel_id", Int64.Type}, {"channel_name", type text}, {"channel_type", type text}, {"description", type text}})
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"channel_id", Int64.Type}, {"channel_name", type text}, {"channel_type", type text}, {"description", type text}}, "en-US")
 				in
 				    #"Changed Type"
 

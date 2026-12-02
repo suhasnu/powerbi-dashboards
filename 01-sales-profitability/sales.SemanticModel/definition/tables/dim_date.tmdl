@@ -155,7 +155,7 @@ table dim_date
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\dim_date.csv"),[Delimiter=",", Columns=16, Encoding=1252, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"date_key", Int64.Type}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"year_quarter", type text}, {"month", Int64.Type}, {"month_name", type text}, {"month_short", type text}, {"year_month", type date}, {"iso_year", Int64.Type}, {"iso_week", Int64.Type}, {"weekday", Int64.Type}, {"weekday_name", type text}, {"is_weekend", type logical}, {"is_holiday", type logical}, {"holiday_name", type text}})
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"date_key", Int64.Type}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"year_quarter", type text}, {"month", Int64.Type}, {"month_name", type text}, {"month_short", type text}, {"year_month", type date}, {"iso_year", Int64.Type}, {"iso_week", Int64.Type}, {"weekday", Int64.Type}, {"weekday_name", type text}, {"is_weekend", type logical}, {"is_holiday", type logical}, {"holiday_name", type text}}, "en-US")
 				in
 				    #"Changed Type"
 
