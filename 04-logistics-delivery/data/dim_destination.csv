@@ -1,0 +1,15 @@
+destination_id,country,region,distance_band,base_transit_days
+D01,Deutschland,Mitte,Inland kurz,1.2
+D02,Deutschland,Süd,Inland lang,1.9
+D03,Deutschland,West,Inland kurz,1.4
+D04,Deutschland,Nord,Inland lang,2.0
+D05,Deutschland,Ost,Inland lang,2.1
+D06,Niederlande,Benelux,EU nah,2.6
+D07,Belgien,Benelux,EU nah,2.7
+D08,Frankreich,Westeuropa,EU nah,3.1
+D09,Österreich,Alpenraum,EU nah,2.9
+D10,Tschechien,Mitteleuropa,EU nah,2.8
+D11,Polen,Mitteleuropa,EU fern,3.6
+D12,Italien,Südeuropa,EU fern,4.2
+D13,Spanien,Südeuropa,EU fern,5.1
+D14,Schweden,Nordeuropa,EU fern,4.6

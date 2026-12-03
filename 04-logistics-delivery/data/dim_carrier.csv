@@ -1,0 +1,7 @@
+carrier_id,carrier_name,mode,cost_per_kg
+C01,Rheinfracht Spedition,Straße,0.42
+C02,Nordlinie Logistik,Straße,0.38
+C03,Südwest Transporte,Straße,0.4
+C04,BahnCargo Mitte,Schiene,0.26
+C05,Elbe See-Spedition,See,0.14
+C06,AeroExpress Frankfurt,Luft,2.1

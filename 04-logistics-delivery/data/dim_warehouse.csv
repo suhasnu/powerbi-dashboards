@@ -1,0 +1,5 @@
+warehouse_id,warehouse_name,site,opened_on
+W01,Zentrallager Fulda,Fulda,2015-01-01
+W02,Lager Kassel,Kassel,2015-01-01
+W03,Lager Erfurt,Erfurt,2018-01-01
+W04,Lager Hamburg,Hamburg,2024-07-01
