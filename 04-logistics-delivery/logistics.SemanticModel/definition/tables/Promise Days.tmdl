@@ -1,0 +1,20 @@
+table 'Promise Days'
+	lineageTag: 00a85513-adfd-404d-be2e-b9f61c6eea23
+
+	/// Not related to anything. It only gives the curve an axis, so the chart can show every
+	/// promise at once while the slicer picks the one the cards report on.
+	column Days
+		dataType: int64
+		formatString: 0
+		lineageTag: 216187e7-04a3-4089-86b7-c30ffda884dd
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Promise Days' = calculated
+		mode: import
+		source = GENERATESERIES ( 2, 14, 1 )
+
+	annotation PBI_Id = a1d8493a55fc40a5
+

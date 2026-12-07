@@ -1,0 +1,77 @@
+table dim_destination
+	lineageTag: 1b2d6f91-79d7-48ea-a899-f3380f887057
+
+	column destination_id
+		dataType: string
+		isHidden
+		lineageTag: a6bf55d9-099f-4bbd-b5ab-2813ae4ea150
+		summarizeBy: none
+		sourceColumn: destination_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: 8d97e3cd-3c1d-4cb9-8483-f2f82d69661d
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 497e3441-c02e-4a08-a9de-dec617adb3b0
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column distance_band
+		dataType: string
+		lineageTag: bc39565b-a947-4ae9-9d10-4e1d798757c6
+		summarizeBy: none
+		sourceColumn: distance_band
+		sortByColumn: band_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column band_sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2917df8e-9749-401d-9849-ec369fb50a2b
+		summarizeBy: none
+		sourceColumn: band_sort
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column base_transit_days
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: ca7e2835-40e1-42b1-a486-5c1295de493a
+		summarizeBy: none
+		sourceColumn: base_transit_days
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_destination = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_destination.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"destination_id", type text}, {"country", type text}, {"region", type text}, {"distance_band", type text}, {"band_sort", Int64.Type}, {"base_transit_days", type number}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

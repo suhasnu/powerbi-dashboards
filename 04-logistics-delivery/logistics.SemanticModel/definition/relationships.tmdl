@@ -1,0 +1,16 @@
+relationship e5292c90-fd49-4841-a8b7-84cf7fa89452
+	fromColumn: fct_shipment.order_date
+	toColumn: dim_date.date
+
+relationship 661a5592-e4e3-4554-ab9d-bb459a1337a4
+	fromColumn: fct_shipment.warehouse_id
+	toColumn: dim_warehouse.warehouse_id
+
+relationship f46402e3-0c8a-46c7-8534-9f3d951a97eb
+	fromColumn: fct_shipment.carrier_id
+	toColumn: dim_carrier.carrier_id
+
+relationship fb43d6e3-ab7d-46c7-ba5e-1f50d0bf767e
+	fromColumn: fct_shipment.destination_id
+	toColumn: dim_destination.destination_id
+

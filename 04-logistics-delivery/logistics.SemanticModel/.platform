@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "logistics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "25509ebe-4824-4e6b-9b18-153d57de115e"
+  }
+}

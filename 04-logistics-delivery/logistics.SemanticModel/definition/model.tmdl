@@ -1,0 +1,26 @@
+model Model
+	culture: de-DE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: de-DE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","dim_date","dim_warehouse","dim_carrier","dim_destination","fct_shipment"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_date
+ref table dim_warehouse
+ref table dim_carrier
+ref table dim_destination
+ref table fct_shipment
+ref table _Measures
+ref table 'Promised lead time'
+ref table 'On-time target'
+ref table 'Promise Days'
+
+ref cultureInfo de-DE
+

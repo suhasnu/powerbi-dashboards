@@ -1,0 +1,81 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "curve",
+  "position": {
+    "x": 16,
+    "y": 260,
+    "z": 40,
+    "height": 220,
+    "width": 784,
+    "tabOrder": 400
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Promise Days"
+                    }
+                  },
+                  "Property": "Days"
+                }
+              },
+              "queryRef": "Promise Days.Days",
+              "nativeQueryRef": "Days",
+              "active": true,
+              "displayName": "Promise, days"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "On-Time % at Day"
+                }
+              },
+              "queryRef": "_Measures.On-Time % at Day",
+              "nativeQueryRef": "On-Time % at Day",
+              "displayName": "On time"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'On-time delivery at every promise from 2 to 14 days'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

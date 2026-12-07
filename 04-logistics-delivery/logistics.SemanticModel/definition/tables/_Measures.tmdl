@@ -1,0 +1,123 @@
+table _Measures
+	lineageTag: c5b452fe-b1a4-404d-8388-5bb0a445d4fc
+
+	measure Shipments = COUNTROWS ( fct_shipment )
+		formatString: #,##0
+		lineageTag: a738b103-a183-454b-9d46-61899fc5279c
+
+	/// Share of shipments that arrived on or before the date the customer was promised.
+	measure 'On-Time %' =
+			DIVIDE (
+				CALCULATE ( COUNTROWS ( fct_shipment ), fct_shipment[on_time] = TRUE ),
+				COUNTROWS ( fct_shipment )
+			)
+		formatString: 0.0%
+		lineageTag: 8234dbd6-1e4d-49ea-a589-15ebf3f0bea5
+
+	measure 'Late Shipments' = CALCULATE ( COUNTROWS ( fct_shipment ), fct_shipment[on_time] = FALSE )
+		formatString: #,##0
+		lineageTag: a9c82d63-4d47-4090-9e39-e8193b6a9066
+
+	/// Days late on average. Negative means the average shipment arrives before it was promised.
+	measure 'Average Delay' = AVERAGE ( fct_shipment[delay_days] )
+		formatString: 0.0
+		lineageTag: adc23116-12fb-40bf-a9bd-aea1dc2a188e
+
+	measure 'Average Transit' = AVERAGE ( fct_shipment[transit_days] )
+		formatString: 0.0
+		lineageTag: fe71c20b-35e6-4ae8-9d91-4b1d838c16b5
+
+	measure 'Freight Cost' = SUM ( fct_shipment[freight_cost] )
+		formatString: #,##0
+		lineageTag: 686ba10b-9003-425d-b29b-258a2e849077
+
+	/// On-time share measured against the promise on the slider, not against the promise that was actually given.
+	measure 'On-Time % at Promise' =
+			VAR Promise = [Promised lead time Value]
+			RETURN
+				DIVIDE (
+					CALCULATE (
+						COUNTROWS ( fct_shipment ),
+						FILTER ( fct_shipment, fct_shipment[total_days] <= Promise )
+					),
+					COUNTROWS ( fct_shipment )
+				)
+		formatString: 0.0%
+		lineageTag: 2a9f61c3-0d47-4b58-96e1-7cf40b283d95
+
+	measure 'Shipments within Promise' =
+			VAR Promise = [Promised lead time Value]
+			RETURN
+				CALCULATE (
+					COUNTROWS ( fct_shipment ),
+					FILTER ( fct_shipment, fct_shipment[total_days] <= Promise )
+				)
+		formatString: #,##0
+		lineageTag: 6b14e8a7-52d0-4f39-ae27-91c3d5820f46
+
+	/// The goal on the slider, as a share rather than a whole number.
+	measure 'Target %' = DIVIDE ( [On-time target Value], 100 )
+		formatString: 0.0%
+		lineageTag: 8e05c2b1-73a6-4d14-bf58-20e9741a6c83
+
+	/// How far the actual on-time rate sits above or below the target.
+	measure 'Gap to Target' = [On-Time %] - [Target %]
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 4c7d90fe-16b3-4a82-85c0-3ef62ba17d09
+
+	/// The shortest promise that would reach the target. Blank if even 21 days would not.
+	measure 'Promise Days for Target' =
+			VAR Target = [Target %]
+			VAR Total = COUNTROWS ( fct_shipment )
+			VAR Rates =
+				ADDCOLUMNS (
+					GENERATESERIES ( 1, 21, 1 ),
+					"@rate",
+						VAR Days = [Value]
+						RETURN
+							DIVIDE (
+								CALCULATE (
+									COUNTROWS ( fct_shipment ),
+									FILTER ( fct_shipment, fct_shipment[total_days] <= Days )
+								),
+								Total
+							)
+				)
+			RETURN
+				MINX ( FILTER ( Rates, [@rate] >= Target ), [Value] )
+		formatString: 0
+		lineageTag: 9f3b47da-6c85-4e02-b713-5a0c8e92d471
+
+	/// The rate at each point on the curve. Reads its day from the axis, not from the slicer.
+	measure 'On-Time % at Day' =
+			VAR Days = SELECTEDVALUE ( 'Promise Days'[Days] )
+			RETURN
+				DIVIDE (
+					CALCULATE (
+						COUNTROWS ( fct_shipment ),
+						FILTER ( fct_shipment, fct_shipment[total_days] <= Days )
+					),
+					COUNTROWS ( fct_shipment )
+				)
+		formatString: 0.0%
+		lineageTag: 590482d4-ff8a-43b5-9142-0719c7c5cb2b
+
+	column dummy
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 66e139cc-1cbd-4216-af14-db8118e49f33
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [dummy]
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "dummy", 1 )
+
+	annotation PBI_Id = 2779bfc659a2443a
+

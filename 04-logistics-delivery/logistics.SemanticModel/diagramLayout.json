@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 862.60871127007317,
+            "y": 254.02734291685283
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "c5b452fe-b1a4-404d-8388-5bb0a445d4fc",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 628.60871127007317,
+            "y": 149.32235849496288
+          },
+          "nodeIndex": "dim_carrier",
+          "nodeLineageTag": "3f00699d-2f22-4c11-9fa8-7aeb2ef469af",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 228.54578657911742
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "b62f5364-ff98-45dc-aca9-0d6220873a8e",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 272.88669337414012,
+            "y": -50
+          },
+          "nodeIndex": "dim_destination",
+          "nodeLineageTag": "1b2d6f91-79d7-48ea-a899-f3380f887057",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 493.12411571480396,
+            "y": 582.05468583370578
+          },
+          "nodeIndex": "dim_warehouse",
+          "nodeLineageTag": "87b6520d-c86b-4ce9-a27a-cbfb3ce5cae0",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 339.55776275642779,
+            "y": 230.49997465697993
+          },
+          "nodeIndex": "fct_shipment",
+          "nodeLineageTag": "57885963-a03a-49d1-9188-3c1970ac79cb",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1096.6087112700732,
+            "y": 292.02734291685289
+          },
+          "nodeIndex": "Promised lead time",
+          "nodeLineageTag": "fc12c014-f23f-4cde-80e7-f98004070a1e",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1330.6087112700732,
+            "y": 292.02734291685289
+          },
+          "nodeIndex": "On-time target",
+          "nodeLineageTag": "278dfbf1-34f3-4164-be4d-0b73e30c5c65",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1564.6087112700732,
+            "y": 304.02734291685289
+          },
+          "nodeIndex": "Promise Days",
+          "nodeLineageTag": "00a85513-adfd-404d-be2e-b9f61c6eea23",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

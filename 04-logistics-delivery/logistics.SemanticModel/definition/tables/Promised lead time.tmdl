@@ -1,0 +1,26 @@
+table 'Promised lead time'
+	lineageTag: fc12c014-f23f-4cde-80e7-f98004070a1e
+
+	measure 'Promised lead time Value' = SELECTEDVALUE('Promised lead time'[Promised lead time], 7)
+		formatString: 0
+		lineageTag: c6c73a2f-fb95-4711-8be6-09a5a57b3659
+
+	column 'Promised lead time'
+		formatString: 0
+		lineageTag: 3a73b59a-00dd-4b26-b819-964ee475e12c
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Promised lead time' = calculated
+		mode: import
+		source = GENERATESERIES(2, 14, 1)
+
+	annotation PBI_Id = a64da0ef3fdc4ac3a65c014d40aafdfa
+

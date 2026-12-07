@@ -58,6 +58,8 @@ DESTINATIONS = [
     ("D14", "Schweden", "Nordeuropa", "EU fern", 4.6, 0.01),
 ]
 
+BAND_SORT = {"Inland kurz": 1, "Inland lang": 2, "EU nah": 3, "EU fern": 4}
+
 MODE_TRANSIT_FACTOR = {"Straße": 1.00, "Schiene": 1.35, "See": 1.90, "Luft": 0.45}
 MODE_HANDLING = {"Straße": 1.0, "Schiene": 1.4, "See": 2.0, "Luft": 0.8}
 
@@ -177,7 +179,7 @@ def build(seed: int = SEED) -> dict[str, pd.DataFrame]:
              for c, n, m, _sd, k, _share in CARRIERS]),
         "dim_destination": pd.DataFrame(
             [{"destination_id": i, "country": c, "region": r, "distance_band": b,
-              "base_transit_days": t}
+              "band_sort": BAND_SORT[b], "base_transit_days": t}
              for i, c, r, b, t, _share in DESTINATIONS]),
         "fct_shipment": fct,
     }

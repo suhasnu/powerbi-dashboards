@@ -1,0 +1,26 @@
+table 'On-time target'
+	lineageTag: 278dfbf1-34f3-4164-be4d-0b73e30c5c65
+
+	measure 'On-time target Value' = SELECTEDVALUE('On-time target'[On-time target], 92)
+		formatString: 0
+		lineageTag: 6c6e1c95-cddc-4cb1-85e3-1e9e5db6ce18
+
+	column 'On-time target'
+		formatString: 0
+		lineageTag: ee026477-4671-4a41-b52f-883eeba81bd0
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'On-time target' = calculated
+		mode: import
+		source = GENERATESERIES(80, 100, 1)
+
+	annotation PBI_Id = e58b5bb95ed144f4829bef691f3fff9d
+

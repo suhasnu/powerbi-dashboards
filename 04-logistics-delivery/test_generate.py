@@ -107,6 +107,13 @@ def test_one_carrier_declines_and_another_is_simply_variable(ship):
     assert by_year.max() - by_year.min() < 0.15
 
 
+def test_distance_bands_have_a_sort_order(t):
+    d = t["dim_destination"]
+    assert set(d["band_sort"]) == set(generate.BAND_SORT.values())
+    pairs = d[["distance_band", "band_sort"]].drop_duplicates()
+    assert len(pairs) == len(generate.BAND_SORT)
+
+
 def test_freight_cost_tracks_weight(ship):
     """Not a tight fit: the rate per kg and the distance both move the price too."""
     assert (ship["freight_cost"] > 0).all()

@@ -1,0 +1,189 @@
+table fct_shipment
+	lineageTag: 57885963-a03a-49d1-9188-3c1970ac79cb
+
+	column shipment_id
+		dataType: string
+		lineageTag: b3558a32-5acc-4a26-87af-c8f6125e9c26
+		summarizeBy: none
+		sourceColumn: shipment_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: eb5e1016-acc1-4fe5-9c2d-ac0a07fb2709
+		summarizeBy: none
+		sourceColumn: order_date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ship_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 5462f551-0347-4153-95ee-0974881f2831
+		summarizeBy: none
+		sourceColumn: ship_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column promised_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 8062ae22-9ec0-4074-b7c1-36823e1716ea
+		summarizeBy: none
+		sourceColumn: promised_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column delivery_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 3c91b05b-b7de-428e-acd2-c6c5abf25e5c
+		summarizeBy: none
+		sourceColumn: delivery_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column warehouse_id
+		dataType: string
+		isHidden
+		lineageTag: c70633c1-f8ea-4eb9-8f5d-19141b48a03c
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column carrier_id
+		dataType: string
+		isHidden
+		lineageTag: 17ba7350-1489-46ff-ac9d-51680fa04ecb
+		summarizeBy: none
+		sourceColumn: carrier_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column destination_id
+		dataType: string
+		isHidden
+		lineageTag: a97363e1-4a11-423a-9cce-8f78162ed5f1
+		summarizeBy: none
+		sourceColumn: destination_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column units
+		dataType: int64
+		formatString: #,##0
+		lineageTag: fea15653-1f9d-4efb-a05a-c2076f1db855
+		summarizeBy: sum
+		sourceColumn: units
+
+		annotation SummarizationSetBy = Automatic
+
+	column weight_kg
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 70e8f705-5607-4403-8534-51f7ac5f4fad
+		summarizeBy: sum
+		sourceColumn: weight_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column freight_cost
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 2d1ec6a6-3dd8-43e7-a428-d032e5a51517
+		summarizeBy: sum
+		sourceColumn: freight_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column handling_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 6eff2a42-c134-42b5-817f-5afc804e01d5
+		summarizeBy: none
+		sourceColumn: handling_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column transit_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 663d04e7-1b83-4926-9387-1c581e243ca6
+		summarizeBy: none
+		sourceColumn: transit_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 5563c8af-9071-476a-b327-83c2c5dea451
+		summarizeBy: none
+		sourceColumn: total_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column promised_days
+		dataType: int64
+		formatString: 0
+		lineageTag: feae6384-0645-4ad4-873b-b3ca41cfb347
+		summarizeBy: none
+		sourceColumn: promised_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column delay_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c28055c-9775-40d5-8c13-1c6be08efc10
+		summarizeBy: none
+		sourceColumn: delay_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column on_time
+		dataType: boolean
+		isHidden
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: ed9f9abf-a3d6-4b0a-a2a3-91d970e4fb3e
+		summarizeBy: none
+		sourceColumn: on_time
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fct_shipment = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fct_shipment.csv"),[Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"shipment_id", type text}, {"order_date", type date}, {"ship_date", type date}, {"promised_date", type date}, {"delivery_date", type date}, {"warehouse_id", type text}, {"carrier_id", type text}, {"destination_id", type text}, {"units", Int64.Type}, {"weight_kg", type number}, {"freight_cost", type number}, {"handling_days", Int64.Type}, {"transit_days", Int64.Type}, {"total_days", Int64.Type}, {"promised_days", Int64.Type}, {"delay_days", Int64.Type}, {"on_time", type logical}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

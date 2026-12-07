@@ -1,0 +1,55 @@
+table dim_warehouse
+	lineageTag: 87b6520d-c86b-4ce9-a27a-cbfb3ce5cae0
+
+	column warehouse_id
+		dataType: string
+		isHidden
+		lineageTag: 8cd930ef-ef19-4ad9-9e6b-0c2748127c2a
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column warehouse_name
+		dataType: string
+		lineageTag: 99f10e91-7855-4660-9e87-9bf5e9a6f164
+		summarizeBy: none
+		sourceColumn: warehouse_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column site
+		dataType: string
+		lineageTag: aefee567-9bfa-458d-a9d7-24d8ab84355e
+		summarizeBy: none
+		sourceColumn: site
+
+		annotation SummarizationSetBy = Automatic
+
+	column opened_on
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: a2cf9117-01f2-4ee6-ba00-56a231ab3b6b
+		summarizeBy: none
+		sourceColumn: opened_on
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_warehouse = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_warehouse.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"warehouse_id", type text}, {"warehouse_name", type text}, {"site", type text}, {"opened_on", type date}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
